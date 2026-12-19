@@ -74,6 +74,57 @@
    "tamanho": 3770040,
    "sinopse": "A Expedição Roosevelt-Rondon (1913-1914), do Pantanal ao Amazonas e pelo rio da Dúvida, hoje rio Roosevelt.",
    "desde": "2026-12-19"
+  },
+  {
+   "id": "through-the-brazilian-wilderness",
+   "titulo": "Through the Brazilian Wilderness",
+   "subtitulo": "",
+   "autor": "Theodore Roosevelt",
+   "tradutor": "",
+   "idioma": "en",
+   "traducao": "pelas-selvas-do-brasil",
+   "edicao": "Texto original em inglês (1914); ilustrações e apresentação da Fóvea Editorial, 2026",
+   "colecao": "Originais em inglês",
+   "arquivo": "livros/through-the-brazilian-wilderness-v1.fovea",
+   "capa": "capas/through-the-brazilian-wilderness.jpg",
+   "versao": 1,
+   "tamanho": 3761529,
+   "sinopse": "O original em inglês de “Pelas Selvas do Brasil”: a Expedição Roosevelt-Rondon (1913-1914), do Pantanal ao rio da Dúvida. Bom para estudar inglês junto com a tradução.",
+   "desde": "2026-12-19"
+  },
+  {
+   "id": "the-great-heresies",
+   "titulo": "The Great Heresies",
+   "subtitulo": "",
+   "autor": "Hilaire Belloc",
+   "tradutor": "",
+   "idioma": "en",
+   "traducao": "grandes-heresias",
+   "edicao": "Texto original em inglês (1938); ilustrações e apresentação da Fóvea Editorial, 2026",
+   "colecao": "Originais em inglês",
+   "arquivo": "livros/the-great-heresies-v1.fovea",
+   "capa": "capas/the-great-heresies.jpg",
+   "versao": 1,
+   "tamanho": 3933825,
+   "sinopse": "O original em inglês de “As Grandes Heresias”: os cinco grandes ataques à Igreja. Bom para estudar inglês junto com a tradução.",
+   "desde": "2026-12-19"
+  },
+  {
+   "id": "the-path-to-rome",
+   "titulo": "The Path to Rome",
+   "subtitulo": "",
+   "autor": "Hilaire Belloc",
+   "tradutor": "",
+   "idioma": "en",
+   "traducao": "caminho-para-roma",
+   "edicao": "Texto original em inglês (1902); ilustrações e apresentação da Fóvea Editorial, 2026",
+   "colecao": "Originais em inglês",
+   "arquivo": "livros/the-path-to-rome-v1.fovea",
+   "capa": "capas/the-path-to-rome.jpg",
+   "versao": 1,
+   "tamanho": 3840441,
+   "sinopse": "O original em inglês de “O Caminho para Roma”: a peregrinação a pé de Toul a Roma, em 1901. Bom para estudar inglês junto com a tradução.",
+   "desde": "2026-12-19"
   }
  ]
 }
