@@ -59,6 +59,21 @@
    "tamanho": 3951574,
    "sinopse": "Os cinco grandes ataques à Igreja, do arianismo ao mundo moderno (1938).",
    "desde": "2026-12-19"
+  },
+  {
+   "id": "pelas-selvas-do-brasil",
+   "titulo": "Pelas Selvas do Brasil",
+   "subtitulo": "Um ex-presidente americano na missão Rondon",
+   "autor": "Theodore Roosevelt",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1914; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "arquivo": "livros/pelas-selvas-do-brasil-v1.fovea",
+   "capa": "capas/pelas-selvas-do-brasil.jpg",
+   "versao": 1,
+   "tamanho": 3770040,
+   "sinopse": "A Expedição Roosevelt-Rondon (1913-1914), do Pantanal ao Amazonas e pelo rio da Dúvida, hoje rio Roosevelt.",
+   "desde": "2026-12-19"
   }
  ]
 }
