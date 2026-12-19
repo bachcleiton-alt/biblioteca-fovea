@@ -1,0 +1,34 @@
+{
+ "formato": 1,
+ "editora": "Fóvea Editorial",
+ "atualizado": "2026-12-19",
+ "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
+ "livros": [
+  {
+   "id": "medicina",
+   "titulo": "Medicina e Fé",
+   "subtitulo": "A Jornada do Médico Católico",
+   "autor": "Cleiton Cassio Bach e Pe. Geraldo Siqueira de Almeida",
+   "edicao": "2ª edição revisada, 2026",
+   "colecao": "Autores Fóvea",
+   "arquivo": "livros/medicina-e-fe-v7.fovea",
+   "capa": "capas/medicina-e-fe.jpg",
+   "versao": 7,
+   "sinopse": "A medicina como vocação: a cura na Escritura, os santos médicos, a ética católica e a vida espiritual de quem cuida.",
+   "tamanho": 4731842
+  },
+  {
+   "id": "dor",
+   "titulo": "Dor, Fé e Glória",
+   "subtitulo": "A Jornada Espiritual do Paciente Católico",
+   "autor": "Cleiton Cassio Bach e Pe. Geraldo Siqueira de Almeida",
+   "edicao": "2026",
+   "colecao": "Autores Fóvea",
+   "arquivo": "livros/dor-fe-e-gloria-v3.fovea",
+   "capa": "capas/dor-fe-e-gloria.jpg",
+   "versao": 3,
+   "sinopse": "Para quem atravessa a doença: o sentido do sofrimento, a oração, os sacramentos e a esperança.",
+   "tamanho": 4378364
+  }
+ ]
+}
