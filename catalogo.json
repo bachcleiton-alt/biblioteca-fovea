@@ -125,6 +125,38 @@
    "tamanho": 3840441,
    "sinopse": "O original em inglês de “O Caminho para Roma”: a peregrinação a pé de Toul a Roma, em 1901. Bom para estudar inglês junto com a tradução.",
    "desde": "2026-12-19"
+  },
+  {
+   "id": "o-homem-eterno",
+   "titulo": "O Homem Eterno",
+   "subtitulo": "",
+   "autor": "G. K. Chesterton",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1925; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "A história da humanidade, das pinturas das cavernas a Cristo e à Igreja, escrita por Chesterton em 1925 como resposta às histórias materialistas da sua época.",
+   "arquivo": "livros/o-homem-eterno-v1.fovea",
+   "capa": "capas/o-homem-eterno.jpg",
+   "versao": 1,
+   "tamanho": 3366383,
+   "desde": "2026-12-19"
+  },
+  {
+   "id": "the-everlasting-man",
+   "titulo": "The Everlasting Man",
+   "subtitulo": "",
+   "autor": "G. K. Chesterton",
+   "tradutor": "",
+   "idioma": "en",
+   "traducao": "o-homem-eterno",
+   "edicao": "Texto original em inglês (1925); ilustrações e apresentação da Fóvea Editorial, 2026",
+   "colecao": "Originais em inglês",
+   "sinopse": "O original em inglês de “O Homem Eterno”: das cavernas a Cristo e à Igreja. Bom para estudar inglês junto com a tradução.",
+   "arquivo": "livros/the-everlasting-man-v1.fovea",
+   "capa": "capas/the-everlasting-man.jpg",
+   "versao": 1,
+   "tamanho": 3323838,
+   "desde": "2026-12-19"
   }
  ]
 }

@@ -31,7 +31,7 @@ O que pedimos é apenas: **não venda, não altere e não redistribua os arquivo
 ## Direitos
 
 - *Medicina e Fé* e *Dor, Fé e Glória*: © 2026 Cleiton Cassio Bach e Pe. Geraldo Siqueira de Almeida. Leitura livre pelo app Fóvea.
-- Originais em inglês: o texto de Belloc e Roosevelt está em domínio público; as ilustrações e a apresentação são da Fóvea Editorial. Leia junto com a tradução para estudar inglês.
+- Originais em inglês: o texto de Belloc, Chesterton e Roosevelt está em domínio público; as ilustrações e a apresentação são da Fóvea Editorial. Leia junto com a tradução para estudar inglês.
 - Traduções da Fóvea Editorial: as obras originais estão em domínio público; a **tradução, as notas e as ilustrações** são da Fóvea Editorial, com leitura livre pelo app Fóvea. Trechos podem ser citados livremente com indicação da fonte.
 
 ## Para a editora
