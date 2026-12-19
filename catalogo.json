@@ -29,6 +29,34 @@
    "versao": 3,
    "sinopse": "Para quem atravessa a doença: o sentido do sofrimento, a oração, os sacramentos e a esperança.",
    "tamanho": 4378364
+  },
+  {
+   "id": "caminho-para-roma",
+   "titulo": "O Caminho para Roma",
+   "subtitulo": "",
+   "autor": "Hilaire Belloc",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1901; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "arquivo": "livros/caminho-para-roma-v1.fovea",
+   "capa": "capas/caminho-para-roma.jpg",
+   "versao": 1,
+   "tamanho": 3908268,
+   "sinopse": "Diário da peregrinação a pé que Belloc fez de Toul, na Lorena, até Roma, em 1901."
+  },
+  {
+   "id": "grandes-heresias",
+   "titulo": "As Grandes Heresias",
+   "subtitulo": "",
+   "autor": "Hilaire Belloc",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1938; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "arquivo": "livros/grandes-heresias-v1.fovea",
+   "capa": "capas/grandes-heresias.jpg",
+   "versao": 1,
+   "tamanho": 3951574,
+   "sinopse": "Os cinco grandes ataques à Igreja, do arianismo ao mundo moderno (1938)."
   }
  ]
 }
