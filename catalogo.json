@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "editora": "Fóvea Editorial",
- "atualizado": "2026-12-19",
+ "atualizado": "2026-12-20",
  "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
  "livros": [
   {
@@ -157,6 +157,38 @@
    "versao": 1,
    "tamanho": 3323838,
    "desde": "2026-12-19"
+  },
+  {
+   "id": "catecismo-sao-pio-x",
+   "titulo": "Catecismo de São Pio X",
+   "subtitulo": "Compêndio da Doutrina Cristã",
+   "autor": "São Pio X",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1905; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "O catecismo de perguntas e respostas de São Pio X, em português atual, com notas sobre a disciplina e o ensinamento atuais da Igreja.",
+   "arquivo": "livros/catecismo-sao-pio-x-v1.fovea",
+   "capa": "capas/catecismo-sao-pio-x.jpg",
+   "versao": 1,
+   "tamanho": 3447615,
+   "desde": "2026-12-20"
+  },
+  {
+   "id": "compendio-dottrina-cristiana",
+   "titulo": "Compendio della Dottrina Cristiana",
+   "subtitulo": "",
+   "autor": "San Pio X",
+   "tradutor": "",
+   "idioma": "it",
+   "traducao": "catecismo-sao-pio-x",
+   "edicao": "Texto original em italiano (1905); ilustrações da Fóvea Editorial, 2026",
+   "colecao": "Originais em italiano",
+   "sinopse": "O original em italiano do “Catecismo de São Pio X”. Bom para estudar italiano junto com a tradução.",
+   "arquivo": "livros/compendio-dottrina-cristiana-v1.fovea",
+   "capa": "capas/compendio-dottrina-cristiana.jpg",
+   "versao": 1,
+   "tamanho": 3445757,
+   "desde": "2026-12-20"
   }
  ]
 }
