@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "editora": "Fóvea Editorial",
- "atualizado": "2026-12-20",
+ "atualizado": "2026-12-21",
  "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
  "livros": [
   {
@@ -189,6 +189,36 @@
    "versao": 1,
    "tamanho": 3445757,
    "desde": "2026-12-20"
+  },
+  {
+   "id": "aequanimitas",
+   "titulo": "Aequanimitas",
+   "subtitulo": "Conferências a estudantes de medicina, enfermeiras e médicos",
+   "autor": "William Osler",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Segunda edição inglesa, de 1906; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "As vinte e duas conferências de Sir William Osler a estudantes, enfermeiras e médicos: a serenidade diante do sofrimento, o trabalho, os livros e a vocação médica.",
+   "arquivo": "livros/aequanimitas-v1.fovea",
+   "capa": "capas/aequanimitas.jpg",
+   "versao": 1,
+   "desde": "2026-12-21",
+   "tamanho": 3216748
+  },
+  {
+   "id": "apologia-pro-vita-sua",
+   "titulo": "Apologia pro Vita Sua",
+   "subtitulo": "Resposta a um panfleto intitulado “O que, então, quer dizer o Dr. Newman?”",
+   "autor": "John Henry Newman",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1864; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "A resposta de Newman, em 1864, a quem duvidava da sua honestidade: a história das suas convicções religiosas, do anglicanismo à Igreja Católica.",
+   "arquivo": "livros/apologia-pro-vita-sua-v1.fovea",
+   "capa": "capas/apologia-pro-vita-sua.jpg",
+   "versao": 1,
+   "desde": "2026-12-21",
+   "tamanho": 3183116
   }
  ]
 }
