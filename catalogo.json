@@ -219,6 +219,21 @@
    "versao": 1,
    "desde": "2026-12-21",
    "tamanho": 3183116
+  },
+  {
+   "id": "tudo-por-jesus",
+   "titulo": "Tudo por Jesus",
+   "subtitulo": "ou os caminhos fáceis do amor divino",
+   "autor": "Frederick William Faber",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1853; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "Guia de vida cristã que o Pe. Faber escreveu em 1853 para os fiéis do Oratório de Londres: amar a Deus no trabalho, na oração, na doença e nas pequenas tarefas do dia.",
+   "arquivo": "livros/tudo-por-jesus-v1.fovea",
+   "capa": "capas/tudo-por-jesus.jpg",
+   "versao": 1,
+   "desde": "2026-12-21",
+   "tamanho": 3235941
   }
  ]
 }
