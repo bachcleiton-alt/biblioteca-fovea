@@ -33,6 +33,7 @@ O que pedimos é apenas: **não venda, não altere e não redistribua os arquivo
 - *Medicina e Fé* e *Dor, Fé e Glória*: © 2026 Cleiton Cassio Bach e Pe. Geraldo Siqueira de Almeida. Leitura livre pelo app Fóvea.
 - Originais em inglês: o texto de Belloc, Chesterton e Roosevelt está em domínio público; as ilustrações e a apresentação são da Fóvea Editorial. Leia junto com a tradução para estudar inglês.
 - Original em italiano: o Compendio della Dottrina Cristiana (São Pio X, 1905) está em domínio público; as ilustrações são da Fóvea Editorial.
+- Originais em francês: o texto de Constant Fouard (Saint Paul, ses missions e Saint Paul, ses dernières années) está em domínio público; as notas e as ilustrações são da Fóvea Editorial.
 - Traduções da Fóvea Editorial: as obras originais estão em domínio público; a **tradução, as notas e as ilustrações** são da Fóvea Editorial, com leitura livre pelo app Fóvea. Trechos podem ser citados livremente com indicação da fonte.
 
 ## Para a editora
