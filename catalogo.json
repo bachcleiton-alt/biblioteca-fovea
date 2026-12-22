@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "editora": "Fóvea Editorial",
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-22",
  "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
  "livros": [
   {
@@ -214,11 +214,11 @@
    "edicao": "Original de 1864; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "A resposta de Newman, em 1864, a quem duvidava da sua honestidade: a história das suas convicções religiosas, do anglicanismo à Igreja Católica.",
-   "arquivo": "livros/apologia-pro-vita-sua-v1.fovea",
-   "capa": "capas/apologia-pro-vita-sua.jpg",
-   "versao": 1,
+   "arquivo": "livros/apologia-pro-vita-sua-v2.fovea",
+   "capa": "capas/apologia-pro-vita-sua-v2.jpg",
+   "versao": 2,
    "desde": "2026-12-21",
-   "tamanho": 3183116
+   "tamanho": 2888050
   },
   {
    "id": "tudo-por-jesus",
@@ -229,11 +229,11 @@
    "edicao": "Original de 1853; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "Guia de vida cristã que o Pe. Faber escreveu em 1853 para os fiéis do Oratório de Londres: amar a Deus no trabalho, na oração, na doença e nas pequenas tarefas do dia.",
-   "arquivo": "livros/tudo-por-jesus-v1.fovea",
-   "capa": "capas/tudo-por-jesus.jpg",
-   "versao": 1,
+   "arquivo": "livros/tudo-por-jesus-v2.fovea",
+   "capa": "capas/tudo-por-jesus-v2.jpg",
+   "versao": 2,
    "desde": "2026-12-21",
-   "tamanho": 3235941
+   "tamanho": 2963841
   },
   {
    "id": "sao-paulo-suas-missoes",
@@ -244,11 +244,11 @@
    "edicao": "Décima edição francesa, de 1908; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "As viagens missionárias de São Paulo, de Antioquia a Roma: Chipre, a Galácia, a Macedônia, Atenas, Corinto e Éfeso, até a prisão em Jerusalém e a viagem a Roma.",
-   "arquivo": "livros/sao-paulo-suas-missoes-v1.fovea",
-   "capa": "capas/sao-paulo-suas-missoes.jpg",
-   "versao": 1,
+   "arquivo": "livros/sao-paulo-suas-missoes-v2.fovea",
+   "capa": "capas/sao-paulo-suas-missoes-v2.jpg",
+   "versao": 2,
    "desde": "2026-12-21",
-   "tamanho": 3210696
+   "tamanho": 3231944
   },
   {
    "id": "sao-paulo-seus-ultimos-anos",
@@ -259,11 +259,11 @@
    "edicao": "Original de 1897; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "Os últimos anos de São Paulo: a prisão em Roma, a perseguição de Nero, a morte de São Pedro e de São Paulo e a ruína de Jerusalém.",
-   "arquivo": "livros/sao-paulo-seus-ultimos-anos-v1.fovea",
-   "capa": "capas/sao-paulo-seus-ultimos-anos.jpg",
-   "versao": 1,
+   "arquivo": "livros/sao-paulo-seus-ultimos-anos-v2.fovea",
+   "capa": "capas/sao-paulo-seus-ultimos-anos-v2.jpg",
+   "versao": 2,
    "desde": "2026-12-21",
-   "tamanho": 3423088
+   "tamanho": 3433366
   },
   {
    "id": "saint-paul-ses-missions",
@@ -276,11 +276,11 @@
    "edicao": "Texto original em francês (décima edição, 1908); notas e ilustrações da Fóvea Editorial, 2026",
    "colecao": "Originais em francês",
    "sinopse": "O original em francês de “São Paulo, suas missões”: as viagens missionárias do Apóstolo, de Antioquia a Roma. Bom para estudar francês junto com a tradução.",
-   "arquivo": "livros/saint-paul-ses-missions-v1.fovea",
-   "capa": "capas/saint-paul-ses-missions.jpg",
-   "versao": 1,
+   "arquivo": "livros/saint-paul-ses-missions-v2.fovea",
+   "capa": "capas/saint-paul-ses-missions-v2.jpg",
+   "versao": 2,
    "desde": "2026-12-21",
-   "tamanho": 3222683
+   "tamanho": 3242609
   },
   {
    "id": "saint-paul-ses-dernieres-annees",
@@ -293,11 +293,43 @@
    "edicao": "Texto original em francês (1897); notas e ilustrações da Fóvea Editorial, 2026",
    "colecao": "Originais em francês",
    "sinopse": "O original em francês de “São Paulo, seus últimos anos”: a prisão em Roma, Nero e a morte do Apóstolo. Bom para estudar francês junto com a tradução.",
-   "arquivo": "livros/saint-paul-ses-dernieres-annees-v1.fovea",
-   "capa": "capas/saint-paul-ses-dernieres-annees.jpg",
-   "versao": 1,
+   "arquivo": "livros/saint-paul-ses-dernieres-annees-v2.fovea",
+   "capa": "capas/saint-paul-ses-dernieres-annees-v2.jpg",
+   "versao": 2,
    "desde": "2026-12-21",
-   "tamanho": 3422353
+   "tamanho": 3444285
+  },
+  {
+   "id": "sao-pedro",
+   "titulo": "São Pedro",
+   "subtitulo": "",
+   "autor": "Constant Fouard",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Décima edição francesa, de 1908; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "São Pedro e os primeiros anos da Igreja, do Pentecostes a Roma: Jerusalém, a Samaria, Antioquia e a fundação da Igreja de Roma.",
+   "arquivo": "livros/sao-pedro-v1.fovea",
+   "capa": "capas/sao-pedro.jpg",
+   "versao": 1,
+   "desde": "2026-12-22",
+   "tamanho": 3830324
+  },
+  {
+   "id": "saint-pierre",
+   "titulo": "Saint Pierre",
+   "subtitulo": "",
+   "autor": "Constant Fouard",
+   "tradutor": "",
+   "idioma": "fr",
+   "traducao": "sao-pedro",
+   "edicao": "Texto original em francês (décima edição, 1908); notas e ilustrações da Fóvea Editorial, 2026",
+   "colecao": "Originais em francês",
+   "sinopse": "O original em francês de “São Pedro”: os primeiros anos da Igreja, do Pentecostes a Roma. Bom para estudar francês junto com a tradução.",
+   "arquivo": "livros/saint-pierre-v1.fovea",
+   "capa": "capas/saint-pierre.jpg",
+   "versao": 1,
+   "desde": "2026-12-22",
+   "tamanho": 3827869
   }
  ]
 }
