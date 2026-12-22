@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '17 9 * * *'   # todo dia, 05:17 em Porto Velho
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['estatisticas/ranking.py', '.github/workflows/ranking.yml']
 
 permissions:
   contents: write
