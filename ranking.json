@@ -1,0 +1,196 @@
+{
+ "atualizado": "2026-12-22",
+ "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
+ "criterio": "downloads nos últimos 30 dias; empate pelo total",
+ "livros": [
+  {
+   "id": "pelas-selvas-do-brasil",
+   "titulo": "Pelas Selvas do Brasil",
+   "colecao": "Traduções Fóvea",
+   "semana": 7,
+   "mes": 7,
+   "total": 7,
+   "posicao": 1
+  },
+  {
+   "id": "medicina",
+   "titulo": "Medicina e Fé",
+   "colecao": "Autores Fóvea",
+   "semana": 5,
+   "mes": 5,
+   "total": 5,
+   "posicao": 2
+  },
+  {
+   "id": "dor",
+   "titulo": "Dor, Fé e Glória",
+   "colecao": "Autores Fóvea",
+   "semana": 3,
+   "mes": 3,
+   "total": 3,
+   "posicao": 3
+  },
+  {
+   "id": "o-homem-eterno",
+   "titulo": "O Homem Eterno",
+   "colecao": "Traduções Fóvea",
+   "semana": 3,
+   "mes": 3,
+   "total": 3,
+   "posicao": 4
+  },
+  {
+   "id": "compendio-dottrina-cristiana",
+   "titulo": "Compendio della Dottrina Cristiana",
+   "colecao": "Originais em italiano",
+   "semana": 2,
+   "mes": 2,
+   "total": 2,
+   "posicao": 5
+  },
+  {
+   "id": "aequanimitas",
+   "titulo": "Aequanimitas",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "apologia-pro-vita-sua",
+   "titulo": "Apologia pro Vita Sua",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "grandes-heresias",
+   "titulo": "As Grandes Heresias",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "catecismo-sao-pio-x",
+   "titulo": "Catecismo de São Pio X",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "caminho-para-roma",
+   "titulo": "O Caminho para Roma",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "saint-paul-ses-dernieres-annees",
+   "titulo": "Saint Paul, ses dernières années",
+   "colecao": "Originais em francês",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "saint-paul-ses-missions",
+   "titulo": "Saint Paul, ses missions",
+   "colecao": "Originais em francês",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "saint-pierre",
+   "titulo": "Saint Pierre",
+   "colecao": "Originais em francês",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "sao-paulo-seus-ultimos-anos",
+   "titulo": "São Paulo, seus últimos anos",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "sao-paulo-suas-missoes",
+   "titulo": "São Paulo, suas missões",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "sao-pedro",
+   "titulo": "São Pedro",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "the-everlasting-man",
+   "titulo": "The Everlasting Man",
+   "colecao": "Originais em inglês",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "the-great-heresies",
+   "titulo": "The Great Heresies",
+   "colecao": "Originais em inglês",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "the-path-to-rome",
+   "titulo": "The Path to Rome",
+   "colecao": "Originais em inglês",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "through-the-brazilian-wilderness",
+   "titulo": "Through the Brazilian Wilderness",
+   "colecao": "Originais em inglês",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "tudo-por-jesus",
+   "titulo": "Tudo por Jesus",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  }
+ ]
+}
