@@ -49,6 +49,33 @@
    "posicao": 5
   },
   {
+   "id": "evolucao-da-medicina-moderna",
+   "titulo": "A Evolução da Medicina Moderna",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "vida-de-nosso-senhor-1",
+   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 1",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "vida-de-nosso-senhor-2",
+   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 2",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "aequanimitas",
    "titulo": "Aequanimitas",
    "colecao": "Traduções Fóvea",
@@ -85,6 +112,24 @@
    "posicao": null
   },
   {
+   "id": "vie-de-notre-seigneur-1",
+   "titulo": "La Vie de Notre-Seigneur Jésus-Christ, tome 1",
+   "colecao": "Originais em francês",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "vie-de-notre-seigneur-2",
+   "titulo": "La Vie de Notre-Seigneur Jésus-Christ, tome 2",
+   "colecao": "Originais em francês",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "caminho-para-roma",
    "titulo": "O Caminho para Roma",
    "colecao": "Traduções Fóvea",
@@ -113,7 +158,7 @@
   },
   {
    "id": "saint-pierre",
-   "titulo": "Saint Pierre",
+   "titulo": "Saint Pierre et les premières années du christianisme",
    "colecao": "Originais em francês",
    "semana": 0,
    "mes": 0,
@@ -140,7 +185,7 @@
   },
   {
    "id": "sao-pedro",
-   "titulo": "São Pedro",
+   "titulo": "São Pedro e os primeiros anos do cristianismo",
    "colecao": "Traduções Fóvea",
    "semana": 0,
    "mes": 0,
@@ -150,6 +195,15 @@
   {
    "id": "the-everlasting-man",
    "titulo": "The Everlasting Man",
+   "colecao": "Originais em inglês",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "the-evolution-of-modern-medicine",
+   "titulo": "The Evolution of Modern Medicine",
    "colecao": "Originais em inglês",
    "semana": 0,
    "mes": 0,

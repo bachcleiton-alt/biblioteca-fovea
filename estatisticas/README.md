@@ -9,18 +9,24 @@ Atualizado em 2026-12-22 (todo dia, sozinho). Números de downloads pelo jsDeliv
 | 3 | Dor, Fé e Glória <sub>Autores Fóvea</sub> | 3 | 3 | 3 | █████████ |
 | 4 | O Homem Eterno <sub>Traduções Fóvea</sub> | 3 | 3 | 3 | █████████ |
 | 5 | Compendio della Dottrina Cristiana <sub>Originais em italiano</sub> | 2 | 2 | 2 | ██████ |
+|  | A Evolução da Medicina Moderna <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
+|  | A Vida de Nosso Senhor Jesus Cristo, tomo 1 <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
+|  | A Vida de Nosso Senhor Jesus Cristo, tomo 2 <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
 |  | Aequanimitas <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
 |  | Apologia pro Vita Sua <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
 |  | As Grandes Heresias <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
 |  | Catecismo de São Pio X <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
+|  | La Vie de Notre-Seigneur Jésus-Christ, tome 1 <sub>Originais em francês</sub> | 0 | 0 | 0 |  |
+|  | La Vie de Notre-Seigneur Jésus-Christ, tome 2 <sub>Originais em francês</sub> | 0 | 0 | 0 |  |
 |  | O Caminho para Roma <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
 |  | Saint Paul, ses dernières années <sub>Originais em francês</sub> | 0 | 0 | 0 |  |
 |  | Saint Paul, ses missions <sub>Originais em francês</sub> | 0 | 0 | 0 |  |
-|  | Saint Pierre <sub>Originais em francês</sub> | 0 | 0 | 0 |  |
+|  | Saint Pierre et les premières années du christianisme <sub>Originais em francês</sub> | 0 | 0 | 0 |  |
 |  | São Paulo, seus últimos anos <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
 |  | São Paulo, suas missões <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
-|  | São Pedro <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
+|  | São Pedro e os primeiros anos do cristianismo <sub>Traduções Fóvea</sub> | 0 | 0 | 0 |  |
 |  | The Everlasting Man <sub>Originais em inglês</sub> | 0 | 0 | 0 |  |
+|  | The Evolution of Modern Medicine <sub>Originais em inglês</sub> | 0 | 0 | 0 |  |
 |  | The Great Heresies <sub>Originais em inglês</sub> | 0 | 0 | 0 |  |
 |  | The Path to Rome <sub>Originais em inglês</sub> | 0 | 0 | 0 |  |
 |  | Through the Brazilian Wilderness <sub>Originais em inglês</sub> | 0 | 0 | 0 |  |
