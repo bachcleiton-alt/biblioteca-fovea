@@ -394,6 +394,38 @@
    "versao": 1,
    "desde": "2026-12-22",
    "tamanho": 3997051
+  },
+  {
+   "id": "evolucao-da-medicina-moderna",
+   "titulo": "A Evolução da Medicina Moderna",
+   "subtitulo": "",
+   "autor": "Sir William Osler",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1921; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "As conferências Silliman de Osler em Yale (1913): a história da medicina, do Egito à medicina preventiva, passando por Hipócrates, Galeno, Vesálio, Harvey e Pasteur.",
+   "arquivo": "livros/evolucao-da-medicina-moderna-v1.fovea",
+   "capa": "capas/evolucao-da-medicina-moderna.jpg",
+   "versao": 1,
+   "desde": "2026-12-22",
+   "tamanho": 3703629
+  },
+  {
+   "id": "the-evolution-of-modern-medicine",
+   "titulo": "The Evolution of Modern Medicine",
+   "subtitulo": "",
+   "autor": "Sir William Osler",
+   "tradutor": "",
+   "idioma": "en",
+   "traducao": "evolucao-da-medicina-moderna",
+   "edicao": "Texto original em inglês (1921); notas e ilustrações da Fóvea Editorial, 2026",
+   "colecao": "Originais em inglês",
+   "sinopse": "O original em inglês de “A Evolução da Medicina Moderna”: a história da medicina contada por Osler em Yale. Bom para estudar inglês junto com a tradução.",
+   "arquivo": "livros/the-evolution-of-modern-medicine-v1.fovea",
+   "capa": "capas/the-evolution-of-modern-medicine.jpg",
+   "versao": 1,
+   "desde": "2026-12-22",
+   "tamanho": 3690306
   }
  ]
 }
