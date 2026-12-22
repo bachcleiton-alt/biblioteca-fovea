@@ -102,8 +102,45 @@ def main():
         'livros': tabela,
     }
     (RAIZ / 'ranking.json').write_text(json.dumps(saida, ensure_ascii=False, indent=1) + '\n', 'utf-8')
+    painel(saida, diario)
     for r in tabela:
         print(f"{r['posicao'] or '-':>3}  {r['mes']:>6}  {r['total']:>7}  {r['titulo']}")
+
+
+MESES = 'jan fev mar abr mai jun jul ago set out nov dez'.split()
+
+
+def barra(n, maior, larg=20):
+    if not n or not maior:
+        return ''
+    return '█' * max(1, round(n / maior * larg))
+
+
+def painel(saida, diario):
+    """Página de acompanhamento: estatisticas/README.md (o GitHub mostra formatada)."""
+    t = saida['livros']
+    maior = max([r['mes'] for r in t] + [1])
+    L = ['# Livros mais procurados da Biblioteca Fóvea', '',
+         f"Atualizado em {saida['atualizado']} (todo dia, sozinho). "
+         'Números de downloads pelo jsDelivr, sem identificar ninguém. '
+         'Incluem downloads repetidos (livro apagado e baixado de novo), edições novas enviadas a quem já tem o livro e testes da editora; '
+         'servem para comparar os livros entre si, não para contar leitores. '
+         'O jsDelivr leva 1 a 2 dias para registrar.', '',
+         '| # | Livro | 7 dias | 30 dias | Total | |', '|--:|---|--:|--:|--:|---|']
+    for r in t:
+        L.append(f"| {r['posicao'] or ''} | {r['titulo']} <sub>{r['colecao']}</sub> | {r['semana']} | {r['mes']} | {r['total']} | {barra(r['mes'], maior)} |")
+    # todos os livros juntos, por mês
+    por_mes = {}
+    for dia, contas in diario.items():
+        por_mes[dia[:7]] = por_mes.get(dia[:7], 0) + sum(contas.values())
+    if por_mes:
+        mm = max(por_mes.values())
+        L += ['', '## Todos os livros, mês a mês', '', '| Mês | Downloads | |', '|---|--:|---|']
+        for ym in sorted(por_mes)[-12:]:
+            a, m = ym.split('-')
+            L.append(f"| {MESES[int(m) - 1]}/{a} | {por_mes[ym]} | {barra(por_mes[ym], mm)} |")
+    L += ['', 'Dados: [ranking.json](../ranking.json) (o que o app lê) e [diario.json](diario.json) (downloads por dia e por livro).', '']
+    (RAIZ / 'estatisticas' / 'README.md').write_text('\n'.join(L), 'utf-8')
 
 
 if __name__ == '__main__':

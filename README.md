@@ -28,6 +28,10 @@ A proteção existe para que cada livro chegue ao leitor **dentro de um ambiente
 
 O que pedimos é apenas: **não venda, não altere e não redistribua os arquivos fora do app.**
 
+## Mais procurados
+
+O app mostra os livros mais procurados com base nos downloads anônimos do jsDelivr, contados uma vez por dia. Ninguém é identificado. Os números estão em [estatisticas](estatisticas/).
+
 ## Direitos
 
 - *Medicina e Fé* e *Dor, Fé e Glória*: © 2026 Cleiton Cassio Bach e Pe. Geraldo Siqueira de Almeida. Leitura livre pelo app Fóvea.
