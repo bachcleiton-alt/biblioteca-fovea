@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "editora": "Fóvea Editorial",
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
  "livros": [
   {
@@ -340,11 +340,11 @@
    "edicao": "Vigésima terceira edição francesa, de 1914; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "A vida de Jesus da Anunciação à segunda Páscoa do ministério: Belém, Nazaré, o Jordão, a Galileia, a Samaria e Jerusalém.",
-   "arquivo": "livros/vida-de-nosso-senhor-1-v2.fovea",
+   "arquivo": "livros/vida-de-nosso-senhor-1-v3.fovea",
    "capa": "capas/vida-de-nosso-senhor-1.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-22",
-   "tamanho": 3951726
+   "tamanho": 3940579
   },
   {
    "id": "vida-de-nosso-senhor-2",
@@ -355,11 +355,11 @@
    "edicao": "Traduzido da décima terceira edição inglesa, de 1905 (G. F. X. Griffith), por falta do tomo francês; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "A vida de Jesus da terceira Páscoa à Ascensão: a Transfiguração, Betânia, a Semana Santa, a Paixão e a Ressurreição.",
-   "arquivo": "livros/vida-de-nosso-senhor-2-v1.fovea",
+   "arquivo": "livros/vida-de-nosso-senhor-2-v2.fovea",
    "capa": "capas/vida-de-nosso-senhor-2.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-22",
-   "tamanho": 3997880
+   "tamanho": 3986995
   },
   {
    "id": "vie-de-notre-seigneur-1",
