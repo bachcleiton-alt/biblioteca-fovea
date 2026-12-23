@@ -38,10 +38,10 @@
    "tradutor": "Fóvea Editorial",
    "edicao": "Original de 1901; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
-   "arquivo": "livros/caminho-para-roma-v2.fovea",
+   "arquivo": "livros/caminho-para-roma-v3.fovea",
    "capa": "capas/caminho-para-roma.jpg",
-   "versao": 2,
-   "tamanho": 3770155,
+   "versao": 3,
+   "tamanho": 3730597,
    "sinopse": "Diário da peregrinação a pé que Belloc fez de Toul, na Lorena, até Roma, em 1901.",
    "desde": "2026-12-19"
   },
@@ -53,10 +53,10 @@
    "tradutor": "Fóvea Editorial",
    "edicao": "Original de 1938; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
-   "arquivo": "livros/grandes-heresias-v2.fovea",
+   "arquivo": "livros/grandes-heresias-v3.fovea",
    "capa": "capas/grandes-heresias.jpg",
-   "versao": 2,
-   "tamanho": 3921011,
+   "versao": 3,
+   "tamanho": 3914991,
    "sinopse": "Os cinco grandes ataques à Igreja, do arianismo ao mundo moderno (1938).",
    "desde": "2026-12-19"
   },
@@ -68,10 +68,10 @@
    "tradutor": "Fóvea Editorial",
    "edicao": "Original de 1914; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
-   "arquivo": "livros/pelas-selvas-do-brasil-v1.fovea",
+   "arquivo": "livros/pelas-selvas-do-brasil-v2.fovea",
    "capa": "capas/pelas-selvas-do-brasil.jpg",
-   "versao": 1,
-   "tamanho": 3770040,
+   "versao": 2,
+   "tamanho": 3779302,
    "sinopse": "A Expedição Roosevelt-Rondon (1913-1914), do Pantanal ao Amazonas e pelo rio da Dúvida, hoje rio Roosevelt.",
    "desde": "2026-12-19"
   },
@@ -85,10 +85,10 @@
    "traducao": "pelas-selvas-do-brasil",
    "edicao": "Texto original em inglês (1914); ilustrações e apresentação da Fóvea Editorial, 2026",
    "colecao": "Originais em inglês",
-   "arquivo": "livros/through-the-brazilian-wilderness-v1.fovea",
+   "arquivo": "livros/through-the-brazilian-wilderness-v2.fovea",
    "capa": "capas/through-the-brazilian-wilderness.jpg",
-   "versao": 1,
-   "tamanho": 3761529,
+   "versao": 2,
+   "tamanho": 3793909,
    "sinopse": "O original em inglês de “Pelas Selvas do Brasil”: a Expedição Roosevelt-Rondon (1913-1914), do Pantanal ao rio da Dúvida. Bom para estudar inglês junto com a tradução.",
    "desde": "2026-12-19"
   },
@@ -102,10 +102,10 @@
    "traducao": "grandes-heresias",
    "edicao": "Texto original em inglês (1938); ilustrações e apresentação da Fóvea Editorial, 2026",
    "colecao": "Originais em inglês",
-   "arquivo": "livros/the-great-heresies-v1.fovea",
+   "arquivo": "livros/the-great-heresies-v2.fovea",
    "capa": "capas/the-great-heresies.jpg",
-   "versao": 1,
-   "tamanho": 3933825,
+   "versao": 2,
+   "tamanho": 3910578,
    "sinopse": "O original em inglês de “As Grandes Heresias”: os cinco grandes ataques à Igreja. Bom para estudar inglês junto com a tradução.",
    "desde": "2026-12-19"
   },
@@ -119,10 +119,10 @@
    "traducao": "caminho-para-roma",
    "edicao": "Texto original em inglês (1902); ilustrações e apresentação da Fóvea Editorial, 2026",
    "colecao": "Originais em inglês",
-   "arquivo": "livros/the-path-to-rome-v1.fovea",
+   "arquivo": "livros/the-path-to-rome-v2.fovea",
    "capa": "capas/the-path-to-rome.jpg",
-   "versao": 1,
-   "tamanho": 3840441,
+   "versao": 2,
+   "tamanho": 3705959,
    "sinopse": "O original em inglês de “O Caminho para Roma”: a peregrinação a pé de Toul a Roma, em 1901. Bom para estudar inglês junto com a tradução.",
    "desde": "2026-12-19"
   },
@@ -135,10 +135,10 @@
    "edicao": "Original de 1925; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "A história da humanidade, das pinturas das cavernas a Cristo e à Igreja, escrita por Chesterton em 1925 como resposta às histórias materialistas da sua época.",
-   "arquivo": "livros/o-homem-eterno-v1.fovea",
+   "arquivo": "livros/o-homem-eterno-v2.fovea",
    "capa": "capas/o-homem-eterno.jpg",
-   "versao": 1,
-   "tamanho": 3366383,
+   "versao": 2,
+   "tamanho": 3372699,
    "desde": "2026-12-19"
   },
   {
@@ -152,10 +152,10 @@
    "edicao": "Texto original em inglês (1925); ilustrações e apresentação da Fóvea Editorial, 2026",
    "colecao": "Originais em inglês",
    "sinopse": "O original em inglês de “O Homem Eterno”: das cavernas a Cristo e à Igreja. Bom para estudar inglês junto com a tradução.",
-   "arquivo": "livros/the-everlasting-man-v1.fovea",
+   "arquivo": "livros/the-everlasting-man-v2.fovea",
    "capa": "capas/the-everlasting-man.jpg",
-   "versao": 1,
-   "tamanho": 3323838,
+   "versao": 2,
+   "tamanho": 3335039,
    "desde": "2026-12-19"
   },
   {
@@ -167,10 +167,10 @@
    "edicao": "Original de 1905; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "O catecismo de perguntas e respostas de São Pio X, em português atual, com notas sobre a disciplina e o ensinamento atuais da Igreja.",
-   "arquivo": "livros/catecismo-sao-pio-x-v1.fovea",
+   "arquivo": "livros/catecismo-sao-pio-x-v2.fovea",
    "capa": "capas/catecismo-sao-pio-x.jpg",
-   "versao": 1,
-   "tamanho": 3447615,
+   "versao": 2,
+   "tamanho": 3399976,
    "desde": "2026-12-20"
   },
   {
@@ -184,10 +184,10 @@
    "edicao": "Texto original em italiano (1905); ilustrações da Fóvea Editorial, 2026",
    "colecao": "Originais em italiano",
    "sinopse": "O original em italiano do “Catecismo de São Pio X”. Bom para estudar italiano junto com a tradução.",
-   "arquivo": "livros/compendio-dottrina-cristiana-v1.fovea",
+   "arquivo": "livros/compendio-dottrina-cristiana-v2.fovea",
    "capa": "capas/compendio-dottrina-cristiana.jpg",
-   "versao": 1,
-   "tamanho": 3445757,
+   "versao": 2,
+   "tamanho": 3398424,
    "desde": "2026-12-20"
   },
   {
@@ -214,11 +214,11 @@
    "edicao": "Original de 1864; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "A resposta de Newman, em 1864, a quem duvidava da sua honestidade: a história das suas convicções religiosas, do anglicanismo à Igreja Católica.",
-   "arquivo": "livros/apologia-pro-vita-sua-v2.fovea",
+   "arquivo": "livros/apologia-pro-vita-sua-v3.fovea",
    "capa": "capas/apologia-pro-vita-sua.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-21",
-   "tamanho": 2888050
+   "tamanho": 2866398
   },
   {
    "id": "tudo-por-jesus",
@@ -229,11 +229,11 @@
    "edicao": "Original de 1853; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "Guia de vida cristã que o Pe. Faber escreveu em 1853 para os fiéis do Oratório de Londres: amar a Deus no trabalho, na oração, na doença e nas pequenas tarefas do dia.",
-   "arquivo": "livros/tudo-por-jesus-v2.fovea",
+   "arquivo": "livros/tudo-por-jesus-v3.fovea",
    "capa": "capas/tudo-por-jesus.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-21",
-   "tamanho": 2963841
+   "tamanho": 2945400
   },
   {
    "id": "sao-paulo-suas-missoes",
@@ -244,11 +244,11 @@
    "edicao": "Décima edição francesa, de 1908; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "As viagens missionárias de São Paulo, de Antioquia a Roma: Chipre, a Galácia, a Macedônia, Atenas, Corinto e Éfeso, até a prisão em Jerusalém e a viagem a Roma.",
-   "arquivo": "livros/sao-paulo-suas-missoes-v3.fovea",
+   "arquivo": "livros/sao-paulo-suas-missoes-v4.fovea",
    "capa": "capas/sao-paulo-suas-missoes.jpg",
-   "versao": 3,
+   "versao": 4,
    "desde": "2026-12-21",
-   "tamanho": 3225245
+   "tamanho": 3234121
   },
   {
    "id": "sao-paulo-seus-ultimos-anos",
@@ -259,11 +259,11 @@
    "edicao": "Original de 1897; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "Os últimos anos de São Paulo: a prisão em Roma, a perseguição de Nero, a morte de São Pedro e de São Paulo e a ruína de Jerusalém.",
-   "arquivo": "livros/sao-paulo-seus-ultimos-anos-v3.fovea",
+   "arquivo": "livros/sao-paulo-seus-ultimos-anos-v4.fovea",
    "capa": "capas/sao-paulo-seus-ultimos-anos.jpg",
-   "versao": 3,
+   "versao": 4,
    "desde": "2026-12-21",
-   "tamanho": 3432468
+   "tamanho": 3376891
   },
   {
    "id": "sao-pedro",
@@ -274,11 +274,11 @@
    "edicao": "Décima edição francesa, de 1908; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "São Pedro e os primeiros anos da Igreja, do Pentecostes a Roma: Jerusalém, a Samaria, Antioquia e a fundação da Igreja de Roma.",
-   "arquivo": "livros/sao-pedro-v3.fovea",
+   "arquivo": "livros/sao-pedro-v4.fovea",
    "capa": "capas/sao-pedro.jpg",
-   "versao": 3,
+   "versao": 4,
    "desde": "2026-12-22",
-   "tamanho": 3831213
+   "tamanho": 3817020
   },
   {
    "id": "vida-de-nosso-senhor-1",
@@ -289,11 +289,11 @@
    "edicao": "Vigésima terceira edição francesa, de 1914; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "A vida de Jesus da Anunciação à segunda Páscoa do ministério: Belém, Nazaré, o Jordão, a Galileia, a Samaria e Jerusalém.",
-   "arquivo": "livros/vida-de-nosso-senhor-1-v3.fovea",
+   "arquivo": "livros/vida-de-nosso-senhor-1-v4.fovea",
    "capa": "capas/vida-de-nosso-senhor-1.jpg",
-   "versao": 3,
+   "versao": 4,
    "desde": "2026-12-22",
-   "tamanho": 3940579
+   "tamanho": 3868102
   },
   {
    "id": "vida-de-nosso-senhor-2",
@@ -304,11 +304,11 @@
    "edicao": "Traduzido da décima terceira edição inglesa, de 1905 (G. F. X. Griffith), por falta do tomo francês; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "A vida de Jesus da terceira Páscoa à Ascensão: a Transfiguração, Betânia, a Semana Santa, a Paixão e a Ressurreição.",
-   "arquivo": "livros/vida-de-nosso-senhor-2-v2.fovea",
+   "arquivo": "livros/vida-de-nosso-senhor-2-v3.fovea",
    "capa": "capas/vida-de-nosso-senhor-2.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-22",
-   "tamanho": 3986995
+   "tamanho": 3830032
   },
   {
    "id": "evolucao-da-medicina-moderna",
@@ -319,11 +319,11 @@
    "edicao": "Original de 1921; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "As conferências Silliman de Osler em Yale (1913): a história da medicina, do Egito à medicina preventiva, passando por Hipócrates, Galeno, Vesálio, Harvey e Pasteur.",
-   "arquivo": "livros/evolucao-da-medicina-moderna-v4.fovea",
+   "arquivo": "livros/evolucao-da-medicina-moderna-v5.fovea",
    "capa": "capas/evolucao-da-medicina-moderna.jpg",
-   "versao": 4,
+   "versao": 5,
    "desde": "2026-12-22",
-   "tamanho": 3684533
+   "tamanho": 3596637
   },
   {
    "id": "the-evolution-of-modern-medicine",
@@ -336,11 +336,11 @@
    "edicao": "Texto original em inglês (1921); notas e ilustrações da Fóvea Editorial, 2026",
    "colecao": "Originais em inglês",
    "sinopse": "O original em inglês de “A Evolução da Medicina Moderna”: a história da medicina contada por Osler em Yale. Bom para estudar inglês junto com a tradução.",
-   "arquivo": "livros/the-evolution-of-modern-medicine-v2.fovea",
+   "arquivo": "livros/the-evolution-of-modern-medicine-v3.fovea",
    "capa": "capas/the-evolution-of-modern-medicine.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-22",
-   "tamanho": 3648046
+   "tamanho": 3559196
   }
  ]
 }
