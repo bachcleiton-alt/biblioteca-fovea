@@ -1,8 +1,17 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
  "criterio": "downloads nos últimos 30 dias; empate pelo total",
  "livros": [
+  {
+   "id": "aequanimitas",
+   "titulo": "Aequanimitas",
+   "colecao": "Traduções Fóvea",
+   "semana": 7,
+   "mes": 7,
+   "total": 7,
+   "posicao": 1
+  },
   {
    "id": "pelas-selvas-do-brasil",
    "titulo": "Pelas Selvas do Brasil",
@@ -10,7 +19,7 @@
    "semana": 7,
    "mes": 7,
    "total": 7,
-   "posicao": 1
+   "posicao": 2
   },
   {
    "id": "medicina",
@@ -19,7 +28,7 @@
    "semana": 5,
    "mes": 5,
    "total": 5,
-   "posicao": 2
+   "posicao": 3
   },
   {
    "id": "dor",
@@ -28,7 +37,7 @@
    "semana": 3,
    "mes": 3,
    "total": 3,
-   "posicao": 3
+   "posicao": 4
   },
   {
    "id": "o-homem-eterno",
@@ -37,7 +46,7 @@
    "semana": 3,
    "mes": 3,
    "total": 3,
-   "posicao": 4
+   "posicao": 5
   },
   {
    "id": "compendio-dottrina-cristiana",
@@ -46,7 +55,7 @@
    "semana": 2,
    "mes": 2,
    "total": 2,
-   "posicao": 5
+   "posicao": 6
   },
   {
    "id": "evolucao-da-medicina-moderna",
@@ -69,15 +78,6 @@
   {
    "id": "vida-de-nosso-senhor-2",
    "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 2",
-   "colecao": "Traduções Fóvea",
-   "semana": 0,
-   "mes": 0,
-   "total": 0,
-   "posicao": null
-  },
-  {
-   "id": "aequanimitas",
-   "titulo": "Aequanimitas",
    "colecao": "Traduções Fóvea",
    "semana": 0,
    "mes": 0,
@@ -112,54 +112,9 @@
    "posicao": null
   },
   {
-   "id": "vie-de-notre-seigneur-1",
-   "titulo": "La Vie de Notre-Seigneur Jésus-Christ, tome 1",
-   "colecao": "Originais em francês",
-   "semana": 0,
-   "mes": 0,
-   "total": 0,
-   "posicao": null
-  },
-  {
-   "id": "vie-de-notre-seigneur-2",
-   "titulo": "La Vie de Notre-Seigneur Jésus-Christ, tome 2",
-   "colecao": "Originais em francês",
-   "semana": 0,
-   "mes": 0,
-   "total": 0,
-   "posicao": null
-  },
-  {
    "id": "caminho-para-roma",
    "titulo": "O Caminho para Roma",
    "colecao": "Traduções Fóvea",
-   "semana": 0,
-   "mes": 0,
-   "total": 0,
-   "posicao": null
-  },
-  {
-   "id": "saint-paul-ses-dernieres-annees",
-   "titulo": "Saint Paul, ses dernières années",
-   "colecao": "Originais em francês",
-   "semana": 0,
-   "mes": 0,
-   "total": 0,
-   "posicao": null
-  },
-  {
-   "id": "saint-paul-ses-missions",
-   "titulo": "Saint Paul, ses missions",
-   "colecao": "Originais em francês",
-   "semana": 0,
-   "mes": 0,
-   "total": 0,
-   "posicao": null
-  },
-  {
-   "id": "saint-pierre",
-   "titulo": "Saint Pierre et les premières années du christianisme",
-   "colecao": "Originais em francês",
    "semana": 0,
    "mes": 0,
    "total": 0,
