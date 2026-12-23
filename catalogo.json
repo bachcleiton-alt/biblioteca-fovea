@@ -404,11 +404,11 @@
    "edicao": "Original de 1921; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "As conferências Silliman de Osler em Yale (1913): a história da medicina, do Egito à medicina preventiva, passando por Hipócrates, Galeno, Vesálio, Harvey e Pasteur.",
-   "arquivo": "livros/evolucao-da-medicina-moderna-v3.fovea",
+   "arquivo": "livros/evolucao-da-medicina-moderna-v4.fovea",
    "capa": "capas/evolucao-da-medicina-moderna.jpg",
-   "versao": 3,
+   "versao": 4,
    "desde": "2026-12-22",
-   "tamanho": 3726781
+   "tamanho": 3684533
   },
   {
    "id": "the-evolution-of-modern-medicine",
@@ -421,11 +421,11 @@
    "edicao": "Texto original em inglês (1921); notas e ilustrações da Fóvea Editorial, 2026",
    "colecao": "Originais em inglês",
    "sinopse": "O original em inglês de “A Evolução da Medicina Moderna”: a história da medicina contada por Osler em Yale. Bom para estudar inglês junto com a tradução.",
-   "arquivo": "livros/the-evolution-of-modern-medicine-v1.fovea",
+   "arquivo": "livros/the-evolution-of-modern-medicine-v2.fovea",
    "capa": "capas/the-evolution-of-modern-medicine.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-22",
-   "tamanho": 3690306
+   "tamanho": 3648046
   }
  ]
 }
