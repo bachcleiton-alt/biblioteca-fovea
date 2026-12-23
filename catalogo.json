@@ -244,11 +244,11 @@
    "edicao": "Décima edição francesa, de 1908; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "As viagens missionárias de São Paulo, de Antioquia a Roma: Chipre, a Galácia, a Macedônia, Atenas, Corinto e Éfeso, até a prisão em Jerusalém e a viagem a Roma.",
-   "arquivo": "livros/sao-paulo-suas-missoes-v2.fovea",
+   "arquivo": "livros/sao-paulo-suas-missoes-v3.fovea",
    "capa": "capas/sao-paulo-suas-missoes.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-21",
-   "tamanho": 3231944
+   "tamanho": 3225245
   },
   {
    "id": "sao-paulo-seus-ultimos-anos",
@@ -259,11 +259,11 @@
    "edicao": "Original de 1897; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "Os últimos anos de São Paulo: a prisão em Roma, a perseguição de Nero, a morte de São Pedro e de São Paulo e a ruína de Jerusalém.",
-   "arquivo": "livros/sao-paulo-seus-ultimos-anos-v2.fovea",
+   "arquivo": "livros/sao-paulo-seus-ultimos-anos-v3.fovea",
    "capa": "capas/sao-paulo-seus-ultimos-anos.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-21",
-   "tamanho": 3433366
+   "tamanho": 3432468
   },
   {
    "id": "saint-paul-ses-missions",
@@ -308,11 +308,11 @@
    "edicao": "Décima edição francesa, de 1908; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Traduções Fóvea",
    "sinopse": "São Pedro e os primeiros anos da Igreja, do Pentecostes a Roma: Jerusalém, a Samaria, Antioquia e a fundação da Igreja de Roma.",
-   "arquivo": "livros/sao-pedro-v2.fovea",
+   "arquivo": "livros/sao-pedro-v3.fovea",
    "capa": "capas/sao-pedro.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-22",
-   "tamanho": 3837327
+   "tamanho": 3831213
   },
   {
    "id": "saint-pierre",
