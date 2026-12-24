@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
  "criterio": "downloads nos últimos 30 dias; empate pelo total",
  "livros": [
@@ -7,10 +7,19 @@
    "id": "aequanimitas",
    "titulo": "Aequanimitas",
    "colecao": "Traduções Fóvea",
+   "semana": 14,
+   "mes": 14,
+   "total": 14,
+   "posicao": 1
+  },
+  {
+   "id": "dor",
+   "titulo": "Dor, Fé e Glória",
+   "colecao": "Autores Fóvea",
    "semana": 7,
    "mes": 7,
    "total": 7,
-   "posicao": 1
+   "posicao": 2
   },
   {
    "id": "pelas-selvas-do-brasil",
@@ -19,7 +28,25 @@
    "semana": 7,
    "mes": 7,
    "total": 7,
-   "posicao": 2
+   "posicao": 3
+  },
+  {
+   "id": "evolucao-da-medicina-moderna",
+   "titulo": "A Evolução da Medicina Moderna",
+   "colecao": "Traduções Fóvea",
+   "semana": 5,
+   "mes": 5,
+   "total": 5,
+   "posicao": 4
+  },
+  {
+   "id": "compendio-dottrina-cristiana",
+   "titulo": "Compendio della Dottrina Cristiana",
+   "colecao": "Originais em italiano",
+   "semana": 5,
+   "mes": 5,
+   "total": 5,
+   "posicao": 5
   },
   {
    "id": "medicina",
@@ -28,16 +55,25 @@
    "semana": 5,
    "mes": 5,
    "total": 5,
-   "posicao": 3
+   "posicao": 6
   },
   {
-   "id": "dor",
-   "titulo": "Dor, Fé e Glória",
-   "colecao": "Autores Fóvea",
+   "id": "vida-de-nosso-senhor-1",
+   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 1",
+   "colecao": "Traduções Fóvea",
    "semana": 3,
    "mes": 3,
    "total": 3,
-   "posicao": 4
+   "posicao": 7
+  },
+  {
+   "id": "vida-de-nosso-senhor-2",
+   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 2",
+   "colecao": "Traduções Fóvea",
+   "semana": 3,
+   "mes": 3,
+   "total": 3,
+   "posicao": 8
   },
   {
    "id": "o-homem-eterno",
@@ -46,38 +82,20 @@
    "semana": 3,
    "mes": 3,
    "total": 3,
-   "posicao": 5
+   "posicao": 9
   },
   {
-   "id": "compendio-dottrina-cristiana",
-   "titulo": "Compendio della Dottrina Cristiana",
-   "colecao": "Originais em italiano",
+   "id": "sao-pedro",
+   "titulo": "São Pedro e os primeiros anos do cristianismo",
+   "colecao": "Traduções Fóvea",
    "semana": 2,
    "mes": 2,
    "total": 2,
-   "posicao": 6
+   "posicao": 10
   },
   {
-   "id": "evolucao-da-medicina-moderna",
-   "titulo": "A Evolução da Medicina Moderna",
-   "colecao": "Traduções Fóvea",
-   "semana": 0,
-   "mes": 0,
-   "total": 0,
-   "posicao": null
-  },
-  {
-   "id": "vida-de-nosso-senhor-1",
-   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 1",
-   "colecao": "Traduções Fóvea",
-   "semana": 0,
-   "mes": 0,
-   "total": 0,
-   "posicao": null
-  },
-  {
-   "id": "vida-de-nosso-senhor-2",
-   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 2",
+   "id": "crise-da-nossa-civilizacao",
+   "titulo": "A Crise da Nossa Civilização",
    "colecao": "Traduções Fóvea",
    "semana": 0,
    "mes": 0,
@@ -112,6 +130,33 @@
    "posicao": null
   },
   {
+   "id": "com-que-autoridade",
+   "titulo": "Com que Autoridade?",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "ensaios-de-historia-da-medicina",
+   "titulo": "Ensaios de História da Medicina",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "medicina-magia-e-religiao",
+   "titulo": "Medicina, Magia e Religião",
+   "colecao": "Traduções Fóvea",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "caminho-para-roma",
    "titulo": "O Caminho para Roma",
    "colecao": "Traduções Fóvea",
@@ -132,15 +177,6 @@
   {
    "id": "sao-paulo-suas-missoes",
    "titulo": "São Paulo, suas missões",
-   "colecao": "Traduções Fóvea",
-   "semana": 0,
-   "mes": 0,
-   "total": 0,
-   "posicao": null
-  },
-  {
-   "id": "sao-pedro",
-   "titulo": "São Pedro e os primeiros anos do cristianismo",
    "colecao": "Traduções Fóvea",
    "semana": 0,
    "mes": 0,
