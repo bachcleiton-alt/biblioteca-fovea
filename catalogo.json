@@ -401,6 +401,51 @@
    "versao": 1,
    "desde": "2026-12-24",
    "tamanho": 3066706
+  },
+  {
+   "id": "santo-tomas-de-aquino",
+   "titulo": "Santo Tomás de Aquino",
+   "subtitulo": "",
+   "autor": "G. K. Chesterton",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1933; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "O retrato do Boi Mudo por Chesterton: o frade que fugiu da família para ser dominicano, batizou Aristóteles, combateu os maniqueus e fez do bom senso uma filosofia.",
+   "arquivo": "livros/santo-tomas-de-aquino-v1.fovea",
+   "capa": "capas/santo-tomas-de-aquino.jpg",
+   "versao": 1,
+   "desde": "2026-12-24",
+   "tamanho": 1426876
+  },
+  {
+   "id": "sao-francisco-de-assis",
+   "titulo": "São Francisco de Assis",
+   "subtitulo": "",
+   "autor": "G. K. Chesterton",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1923; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "Chesterton conta, logo depois da sua conversão, a vida do trovador que se fez jogral de Deus: a pobreza, as três ordens, os estigmas e a morte.",
+   "arquivo": "livros/sao-francisco-de-assis-v1.fovea",
+   "capa": "capas/sao-francisco-de-assis.jpg",
+   "versao": 1,
+   "desde": "2026-12-24",
+   "tamanho": 1526855
+  },
+  {
+   "id": "europa-e-a-fe",
+   "titulo": "A Europa e a Fé",
+   "subtitulo": "",
+   "autor": "Hilaire Belloc",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1920; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "O ensaio em que Belloc sustenta que a Europa é o Império Romano continuado na Igreja: a queda de Roma, as nações, a Grã-Bretanha, a Idade Média e a Reforma.",
+   "arquivo": "livros/europa-e-a-fe-v1.fovea",
+   "capa": "capas/europa-e-a-fe.jpg",
+   "versao": 1,
+   "desde": "2026-12-24",
+   "tamanho": 1859494
   }
  ]
 }
