@@ -446,6 +446,21 @@
    "versao": 1,
    "desde": "2026-12-24",
    "tamanho": 1859494
+  },
+  {
+   "id": "os-criadores-da-medicina-moderna",
+   "titulo": "Os Criadores da Medicina Moderna",
+   "subtitulo": "",
+   "autor": "James J. Walsh",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1907; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "Onze retratos dos homens que fizeram a medicina moderna, de Morgagni, Jenner e Laennec a Claude Bernard, Pasteur e O'Dwyer, contados como cientistas e como homens de fé.",
+   "arquivo": "livros/os-criadores-da-medicina-moderna-v1.fovea",
+   "capa": "capas/os-criadores-da-medicina-moderna.jpg",
+   "versao": 1,
+   "desde": "2026-12-24",
+   "tamanho": 3975865
   }
  ]
 }
