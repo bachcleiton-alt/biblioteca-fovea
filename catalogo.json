@@ -461,6 +461,21 @@
    "versao": 1,
    "desde": "2026-12-24",
    "tamanho": 3975865
+  },
+  {
+   "id": "ortodoxia",
+   "titulo": "Ortodoxia",
+   "subtitulo": "",
+   "autor": "G. K. Chesterton",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1908; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "Como Chesterton, que se julgava o homem mais moderno do seu tempo, tentou inventar sozinho uma filosofia para a vida e descobriu, com espanto e bom humor, que ela já existia e se chamava cristianismo.",
+   "arquivo": "livros/ortodoxia-v1.fovea",
+   "capa": "capas/ortodoxia.jpg",
+   "versao": 1,
+   "desde": "2026-12-24",
+   "tamanho": 3793047
   }
  ]
 }
