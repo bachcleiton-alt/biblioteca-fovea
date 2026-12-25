@@ -155,6 +155,21 @@
    "desde": "2026-12-20"
   },
   {
+   "id": "confissoes-de-santo-agostinho",
+   "titulo": "Confissões",
+   "subtitulo": "",
+   "autor": "Santo Agostinho",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original latino escrito por volta de 397 a 400 (texto da edição de Oxford, 1838); tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "Em treze livros, Santo Agostinho conta a Deus a própria vida: a infância no norte da África, as paixões da juventude, os anos entre os maniqueus, a mãe que rezou por ele e a conversão num jardim de Milão. Depois medita sobre a memória, o tempo e a criação. Tradução completa do latim, em linguagem simples, com notas.",
+   "arquivo": "livros/confissoes-de-santo-agostinho-v1.fovea",
+   "capa": "capas/confissoes-de-santo-agostinho.jpg",
+   "versao": 1,
+   "desde": "2026-12-25",
+   "tamanho": 3601291
+  },
+  {
    "id": "confissoes-de-um-convertido",
    "titulo": "Confissões de um Convertido",
    "subtitulo": "",
