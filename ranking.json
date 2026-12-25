@@ -1,93 +1,93 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
  "criterio": "downloads nos últimos 30 dias; empate pelo total",
  "livros": [
   {
-   "id": "aequanimitas",
-   "titulo": "Aequanimitas",
-   "colecao": "Traduções Fóvea",
+   "id": "evolucao-da-medicina-moderna",
+   "titulo": "A Evolução da Medicina Moderna",
+   "colecao": "Medicina",
    "semana": 14,
    "mes": 14,
    "total": 14,
    "posicao": 1
   },
   {
-   "id": "dor",
-   "titulo": "Dor, Fé e Glória",
-   "colecao": "Autores Fóvea",
-   "semana": 7,
-   "mes": 7,
-   "total": 7,
+   "id": "aequanimitas",
+   "titulo": "Aequanimitas",
+   "colecao": "Medicina",
+   "semana": 14,
+   "mes": 14,
+   "total": 14,
    "posicao": 2
   },
   {
-   "id": "pelas-selvas-do-brasil",
-   "titulo": "Pelas Selvas do Brasil",
-   "colecao": "Traduções Fóvea",
-   "semana": 7,
-   "mes": 7,
-   "total": 7,
+   "id": "vida-de-nosso-senhor-1",
+   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 1",
+   "colecao": "Cristianismo",
+   "semana": 11,
+   "mes": 11,
+   "total": 11,
    "posicao": 3
   },
   {
-   "id": "evolucao-da-medicina-moderna",
-   "titulo": "A Evolução da Medicina Moderna",
-   "colecao": "Traduções Fóvea",
-   "semana": 5,
-   "mes": 5,
-   "total": 5,
+   "id": "dor",
+   "titulo": "Dor, Fé e Glória",
+   "colecao": "Autorais Fóvea",
+   "semana": 9,
+   "mes": 9,
+   "total": 9,
    "posicao": 4
   },
   {
    "id": "compendio-dottrina-cristiana",
    "titulo": "Compendio della Dottrina Cristiana",
-   "colecao": "Originais em italiano",
-   "semana": 5,
-   "mes": 5,
-   "total": 5,
+   "colecao": "Cristianismo",
+   "semana": 8,
+   "mes": 8,
+   "total": 8,
    "posicao": 5
   },
   {
    "id": "medicina",
    "titulo": "Medicina e Fé",
-   "colecao": "Autores Fóvea",
-   "semana": 5,
-   "mes": 5,
-   "total": 5,
+   "colecao": "Autorais Fóvea",
+   "semana": 8,
+   "mes": 8,
+   "total": 8,
    "posicao": 6
-  },
-  {
-   "id": "vida-de-nosso-senhor-1",
-   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 1",
-   "colecao": "Traduções Fóvea",
-   "semana": 3,
-   "mes": 3,
-   "total": 3,
-   "posicao": 7
   },
   {
    "id": "vida-de-nosso-senhor-2",
    "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 2",
-   "colecao": "Traduções Fóvea",
-   "semana": 3,
-   "mes": 3,
-   "total": 3,
+   "colecao": "Cristianismo",
+   "semana": 7,
+   "mes": 7,
+   "total": 7,
+   "posicao": 7
+  },
+  {
+   "id": "pelas-selvas-do-brasil",
+   "titulo": "Pelas Selvas do Brasil",
+   "colecao": "História",
+   "semana": 7,
+   "mes": 7,
+   "total": 7,
    "posicao": 8
   },
   {
    "id": "o-homem-eterno",
    "titulo": "O Homem Eterno",
-   "colecao": "Traduções Fóvea",
-   "semana": 3,
-   "mes": 3,
-   "total": 3,
+   "colecao": "Cristianismo",
+   "semana": 6,
+   "mes": 6,
+   "total": 6,
    "posicao": 9
   },
   {
    "id": "sao-pedro",
    "titulo": "São Pedro e os primeiros anos do cristianismo",
-   "colecao": "Traduções Fóvea",
+   "colecao": "Cristianismo",
    "semana": 2,
    "mes": 2,
    "total": 2,
@@ -96,7 +96,16 @@
   {
    "id": "crise-da-nossa-civilizacao",
    "titulo": "A Crise da Nossa Civilização",
-   "colecao": "Traduções Fóvea",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "europa-e-a-fe",
+   "titulo": "A Europa e a Fé",
+   "colecao": "História",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -105,7 +114,7 @@
   {
    "id": "apologia-pro-vita-sua",
    "titulo": "Apologia pro Vita Sua",
-   "colecao": "Traduções Fóvea",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -114,7 +123,7 @@
   {
    "id": "grandes-heresias",
    "titulo": "As Grandes Heresias",
-   "colecao": "Traduções Fóvea",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -123,7 +132,7 @@
   {
    "id": "catecismo-sao-pio-x",
    "titulo": "Catecismo de São Pio X",
-   "colecao": "Traduções Fóvea",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -132,7 +141,16 @@
   {
    "id": "com-que-autoridade",
    "titulo": "Com que Autoridade?",
-   "colecao": "Traduções Fóvea",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "confissoes-de-um-convertido",
+   "titulo": "Confissões de um Convertido",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -141,7 +159,16 @@
   {
    "id": "ensaios-de-historia-da-medicina",
    "titulo": "Ensaios de História da Medicina",
-   "colecao": "Traduções Fóvea",
+   "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "hereges",
+   "titulo": "Hereges",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -150,7 +177,7 @@
   {
    "id": "medicina-magia-e-religiao",
    "titulo": "Medicina, Magia e Religião",
-   "colecao": "Traduções Fóvea",
+   "colecao": "Medicina",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -159,7 +186,88 @@
   {
    "id": "caminho-para-roma",
    "titulo": "O Caminho para Roma",
-   "colecao": "Traduções Fóvea",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "senhor-do-mundo",
+   "titulo": "O Senhor do Mundo",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "o-seculo-xiii",
+   "titulo": "O Século XIII, o Maior dos Séculos",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "o-que-ha-de-errado",
+   "titulo": "O que há de errado com o mundo",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "ortodoxia",
+   "titulo": "Ortodoxia",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "os-criadores-da-medicina-moderna",
+   "titulo": "Os Criadores da Medicina Moderna",
+   "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "os-papas-e-a-ciencia",
+   "titulo": "Os Papas e a Ciência",
+   "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "religio-medici",
+   "titulo": "Religio Medici",
+   "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "santo-tomas-de-aquino",
+   "titulo": "Santo Tomás de Aquino",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "sao-francisco-de-assis",
+   "titulo": "São Francisco de Assis",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -168,7 +276,7 @@
   {
    "id": "sao-paulo-seus-ultimos-anos",
    "titulo": "São Paulo, seus últimos anos",
-   "colecao": "Traduções Fóvea",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -177,7 +285,7 @@
   {
    "id": "sao-paulo-suas-missoes",
    "titulo": "São Paulo, suas missões",
-   "colecao": "Traduções Fóvea",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -186,7 +294,7 @@
   {
    "id": "the-everlasting-man",
    "titulo": "The Everlasting Man",
-   "colecao": "Originais em inglês",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -195,7 +303,7 @@
   {
    "id": "the-evolution-of-modern-medicine",
    "titulo": "The Evolution of Modern Medicine",
-   "colecao": "Originais em inglês",
+   "colecao": "Medicina",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -204,7 +312,7 @@
   {
    "id": "the-great-heresies",
    "titulo": "The Great Heresies",
-   "colecao": "Originais em inglês",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -213,7 +321,7 @@
   {
    "id": "the-path-to-rome",
    "titulo": "The Path to Rome",
-   "colecao": "Originais em inglês",
+   "colecao": "Romance",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -222,7 +330,7 @@
   {
    "id": "through-the-brazilian-wilderness",
    "titulo": "Through the Brazilian Wilderness",
-   "colecao": "Originais em inglês",
+   "colecao": "História",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -231,7 +339,7 @@
   {
    "id": "tudo-por-jesus",
    "titulo": "Tudo por Jesus",
-   "colecao": "Traduções Fóvea",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
