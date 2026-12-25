@@ -521,6 +521,21 @@
    "versao": 1,
    "desde": "2026-12-25",
    "tamanho": 1970421
+  },
+  {
+   "id": "hereges",
+   "titulo": "Hereges",
+   "subtitulo": "",
+   "autor": "G. K. Chesterton",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1905; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "Chesterton examina os escritores e as ideias da moda do seu tempo, de Kipling, Shaw e Wells ao culto do progresso e da eficiência, e defende que a visão do universo de um homem é a coisa mais importante nele. O livro que provocou Ortodoxia.",
+   "arquivo": "livros/hereges-v1.fovea",
+   "capa": "capas/hereges.jpg",
+   "versao": 1,
+   "desde": "2026-12-25",
+   "tamanho": 3836385
   }
  ]
 }
