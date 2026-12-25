@@ -491,6 +491,21 @@
    "versao": 1,
    "desde": "2026-12-25",
    "tamanho": 1622974
+  },
+  {
+   "id": "religio-medici",
+   "titulo": "Religio Medici",
+   "subtitulo": "A religião de um médico",
+   "autor": "Sir Thomas Browne",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1643 (texto da edição de 1682); tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "A confissão de fé de um médico inglês do século XVII, que examina com franqueza e humor os mistérios da fé, a natureza como livro de Deus, a morte, a ressurreição e a caridade.",
+   "arquivo": "livros/religio-medici-v1.fovea",
+   "capa": "capas/religio-medici.jpg",
+   "versao": 1,
+   "desde": "2026-12-25",
+   "tamanho": 2847314
   }
  ]
 }
