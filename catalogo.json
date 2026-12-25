@@ -76,6 +76,21 @@
    "desde": "2026-12-19"
   },
   {
+   "id": "o-seculo-xiii",
+   "titulo": "O Século XIII, o Maior dos Séculos",
+   "subtitulo": "",
+   "autor": "James J. Walsh",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1907 (quinta edição inglesa, de 1912); tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "História",
+   "sinopse": "O clássico de Walsh sobre os anos de 1200 a 1300: universidades, catedrais góticas, Giotto, Dante, Santo Tomás, São Francisco, São Luís, a Magna Carta, os hospitais, as guildas e os exploradores.",
+   "arquivo": "livros/o-seculo-xiii-v1.fovea",
+   "capa": "capas/o-seculo-xiii.jpg",
+   "versao": 1,
+   "desde": "2026-12-25",
+   "tamanho": 2280677
+  },
+  {
    "id": "through-the-brazilian-wilderness",
    "titulo": "Through the Brazilian Wilderness",
    "subtitulo": "",
