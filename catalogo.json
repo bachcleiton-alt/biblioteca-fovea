@@ -506,6 +506,21 @@
    "versao": 1,
    "desde": "2026-12-25",
    "tamanho": 2847314
+  },
+  {
+   "id": "os-papas-e-a-ciencia",
+   "titulo": "Os Papas e a Ciência",
+   "subtitulo": "A história das relações dos Papas com a ciência, da Idade Média até o nosso tempo",
+   "autor": "James J. Walsh",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Edição inglesa de 1915; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "A resposta de um médico historiador ao mito da guerra entre a Igreja e a ciência: as supostas proibições da dissecção e da química, os médicos dos Papas, a escola médica papal, os hospitais medievais e os astrônomos romanos.",
+   "arquivo": "livros/os-papas-e-a-ciencia-v1.fovea",
+   "capa": "capas/os-papas-e-a-ciencia.jpg",
+   "versao": 1,
+   "desde": "2026-12-25",
+   "tamanho": 1970421
   }
  ]
 }
