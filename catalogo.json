@@ -234,6 +234,21 @@
    "tamanho": 3793047
   },
   {
+   "id": "o-que-ha-de-errado",
+   "titulo": "O que há de errado com o mundo",
+   "subtitulo": "",
+   "autor": "G. K. Chesterton",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1910; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "Chesterton examina os males da sociedade moderna, do capitalismo que amontoa os pobres em cortiços ao socialismo que quer entregar tudo ao Estado, e propõe começar pelo ideal: o lar, a família e a pequena propriedade.",
+   "arquivo": "livros/o-que-ha-de-errado-v1.fovea",
+   "capa": "capas/o-que-ha-de-errado.jpg",
+   "versao": 1,
+   "desde": "2026-12-25",
+   "tamanho": 3944073
+  },
+  {
    "id": "santo-tomas-de-aquino",
    "titulo": "Santo Tomás de Aquino",
    "subtitulo": "",
