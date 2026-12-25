@@ -140,6 +140,21 @@
    "desde": "2026-12-20"
   },
   {
+   "id": "confissoes-de-um-convertido",
+   "titulo": "Confissões de um Convertido",
+   "subtitulo": "",
+   "autor": "Robert Hugh Benson",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1913; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "Filho do arcebispo de Cantuária e clérigo anglicano por nove anos, Robert Hugh Benson conta com franqueza o caminho que o levou à Igreja Católica em 1903: a infância numa casa de bispo, o mosteiro anglicano de Mirfield, a crise de consciência e a chegada à Cidade de Deus.",
+   "arquivo": "livros/confissoes-de-um-convertido-v1.fovea",
+   "capa": "capas/confissoes-de-um-convertido.jpg",
+   "versao": 1,
+   "desde": "2026-12-25",
+   "tamanho": 3770377
+  },
+  {
    "id": "the-everlasting-man",
    "titulo": "The Everlasting Man",
    "subtitulo": "",
