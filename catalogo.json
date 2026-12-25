@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "editora": "Fóvea Editorial",
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
  "livros": [
   {
@@ -476,6 +476,21 @@
    "versao": 1,
    "desde": "2026-12-24",
    "tamanho": 3793047
+  },
+  {
+   "id": "senhor-do-mundo",
+   "titulo": "O Senhor do Mundo",
+   "subtitulo": "Romance",
+   "autor": "Robert Hugh Benson",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1907; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Traduções Fóvea",
+   "sinopse": "O romance de Benson sobre o fim dos tempos: num mundo que deixou de crer em Deus, o misterioso Julian Felsenburgh é aclamado salvador da humanidade, e diante dele resta um pequeno rebanho fiel e um padre inglês estranhamente parecido com ele.",
+   "arquivo": "livros/senhor-do-mundo-v1.fovea",
+   "capa": "capas/senhor-do-mundo.jpg",
+   "versao": 1,
+   "desde": "2026-12-25",
+   "tamanho": 1622974
   }
  ]
 }
