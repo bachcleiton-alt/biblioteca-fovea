@@ -249,6 +249,21 @@
    "desde": "2026-12-19"
   },
   {
+   "id": "a-ideia-de-uma-universidade",
+   "titulo": "A Ideia de uma Universidade",
+   "subtitulo": "",
+   "autor": "John Henry Newman",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Edição definitiva de 1873 (Discursos de 1852 e conferências de 1854–1858); tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "Os nove discursos de Dublin e as conferências em que São John Henry Newman, Doutor da Igreja e padroeiro da educação católica, explica o que é uma universidade: um lugar para formar a inteligência, onde o conhecimento vale por si mesmo e a teologia tem o seu lugar entre as ciências.",
+   "arquivo": "livros/a-ideia-de-uma-universidade-v1.fovea",
+   "capa": "capas/a-ideia-de-uma-universidade.jpg",
+   "versao": 1,
+   "desde": "2026-12-25",
+   "tamanho": 3888770
+  },
+  {
    "id": "ortodoxia",
    "titulo": "Ortodoxia",
    "subtitulo": "",
