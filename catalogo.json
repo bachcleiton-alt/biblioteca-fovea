@@ -776,6 +776,21 @@
    "versao": 1,
    "desde": "2026-12-25",
    "tamanho": 1622974
+  },
+  {
+   "id": "quo-vadis",
+   "titulo": "Quo Vadis",
+   "subtitulo": "Romance",
+   "autor": "Henryk Sienkiewicz",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original polonês (1896), traduzido da versão inglesa de Jeremiah Curtin (1896); tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "Na Roma de Nero, o patrício Vinício apaixona-se por Lígia, jovem cristã, e é levado por ela ao encontro de Pedro, de Paulo e da Igreja nascente, até o incêndio de Roma, a perseguição e o martírio. O romance mais célebre de Sienkiewicz, Prêmio Nobel de 1905, em tradução completa, com notas, uma ilustração por capítulo e posfácio.",
+   "arquivo": "livros/quo-vadis-v1.fovea",
+   "capa": "capas/quo-vadis.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 8886718
   }
  ]
 }
