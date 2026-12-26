@@ -1,20 +1,20 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
  "criterio": "downloads nos últimos 30 dias; empate pelo total",
  "livros": [
   {
-   "id": "evolucao-da-medicina-moderna",
-   "titulo": "A Evolução da Medicina Moderna",
+   "id": "aequanimitas",
+   "titulo": "Aequanimitas",
    "colecao": "Medicina",
-   "semana": 14,
-   "mes": 14,
-   "total": 14,
+   "semana": 19,
+   "mes": 19,
+   "total": 19,
    "posicao": 1
   },
   {
-   "id": "aequanimitas",
-   "titulo": "Aequanimitas",
+   "id": "evolucao-da-medicina-moderna",
+   "titulo": "A Evolução da Medicina Moderna",
    "colecao": "Medicina",
    "semana": 14,
    "mes": 14,
@@ -94,6 +94,15 @@
    "posicao": 10
   },
   {
+   "id": "a-cidade-de-deus",
+   "titulo": "A Cidade de Deus",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "crise-da-nossa-civilizacao",
    "titulo": "A Crise da Nossa Civilização",
    "colecao": "História",
@@ -106,6 +115,24 @@
    "id": "europa-e-a-fe",
    "titulo": "A Europa e a Fé",
    "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "a-ideia-de-uma-universidade",
+   "titulo": "A Ideia de uma Universidade",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "imitacao-de-cristo",
+   "titulo": "A Imitação de Cristo",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -130,6 +157,15 @@
    "posicao": null
   },
   {
+   "id": "castelo-interior",
+   "titulo": "Castelo Interior",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "catecismo-sao-pio-x",
    "titulo": "Catecismo de São Pio X",
    "colecao": "Cristianismo",
@@ -142,6 +178,15 @@
    "id": "com-que-autoridade",
    "titulo": "Com que Autoridade?",
    "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "confissoes-de-santo-agostinho",
+   "titulo": "Confissões",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -168,6 +213,15 @@
   {
    "id": "hereges",
    "titulo": "Hereges",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "introducao-a-vida-devota",
+   "titulo": "Introdução à Vida Devota",
    "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
