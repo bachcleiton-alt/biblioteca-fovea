@@ -230,6 +230,21 @@
    "tamanho": 1659154
   },
   {
+   "id": "contra-as-heresias",
+   "titulo": "Contra as Heresias",
+   "subtitulo": "",
+   "autor": "Santo Irineu de Lyon",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original grego (c. 180), conservado na antiga tradução latina, traduzido da versão inglesa de A. Roberts e W. H. Rambaut (Ante-Nicene Fathers, 1885); tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "A grande obra de santo Irineu, bispo de Lyon e discípulo de são Policarpo: expõe as doutrinas dos gnósticos e as refuta pela razão, pela Escritura e pela tradição recebida dos apóstolos. Tradução completa dos cinco livros, em linguagem simples, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/contra-as-heresias-v1.fovea",
+   "capa": "capas/contra-as-heresias.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 2114058
+  },
+  {
    "id": "the-everlasting-man",
    "titulo": "The Everlasting Man",
    "subtitulo": "",
