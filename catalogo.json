@@ -294,6 +294,21 @@
    "tamanho": 3888770
   },
   {
+   "id": "imitacao-de-cristo",
+   "titulo": "A Imitação de Cristo",
+   "subtitulo": "",
+   "autor": "Tomás de Kempis",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original latino do começo do século XV; tradução da versão inglesa de William Benham, conferida com a tradução católica de Richard Challoner, e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "O livro de devoção mais lido do cristianismo depois da Bíblia. Em quatro livros curtos de conselhos e orações, Tomás de Kempis ensina a deixar as vaidades do mundo, a viver por dentro, a ouvir a voz de Cristo e a receber a Eucaristia. Tradução completa em linguagem simples, com notas e posfácio.",
+   "arquivo": "livros/imitacao-de-cristo-v1.fovea",
+   "capa": "capas/imitacao-de-cristo.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 3722321
+  },
+  {
    "id": "ortodoxia",
    "titulo": "Ortodoxia",
    "subtitulo": "",
