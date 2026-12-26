@@ -123,6 +123,21 @@
    "tamanho": 2866398
   },
   {
+   "id": "castelo-interior",
+   "titulo": "Castelo Interior",
+   "subtitulo": "ou As Moradas",
+   "autor": "Santa Teresa de Jesus",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original espanhol de 1577; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "A obra-prima de santa Teresa de Jesus, doutora da Igreja: a alma como um castelo de cristal com sete moradas, que se percorrem pela oração, do conhecimento de si até a união com Deus. Traduzida do espanhol para um português simples e atual, com notas.",
+   "arquivo": "livros/castelo-interior-v1.fovea",
+   "capa": "capas/castelo-interior.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 3353463
+  },
+  {
    "id": "catecismo-sao-pio-x",
    "titulo": "Catecismo de São Pio X",
    "subtitulo": "Compêndio da Doutrina Cristã",
@@ -307,6 +322,21 @@
    "versao": 1,
    "desde": "2026-12-26",
    "tamanho": 3722321
+  },
+  {
+   "id": "introducao-a-vida-devota",
+   "titulo": "Introdução à Vida Devota",
+   "subtitulo": "Filoteia",
+   "autor": "São Francisco de Sales",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original francês de 1609 (última revisão do autor, 1619), traduzido da edição de Lyon de 1832; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "O guia de vida cristã que são Francisco de Sales escreveu para quem vive no mundo, na família e no trabalho. Em cinco partes, ele conduz Filoteia da primeira decisão de servir a Deus à oração, aos sacramentos, às virtudes do dia a dia, às tentações e à renovação da alma. Tradução completa do francês em linguagem simples, com notas e posfácio.",
+   "arquivo": "livros/introducao-a-vida-devota-v1.fovea",
+   "capa": "capas/introducao-a-vida-devota.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 3388576
   },
   {
    "id": "ortodoxia",
