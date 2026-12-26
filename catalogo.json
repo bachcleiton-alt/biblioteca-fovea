@@ -279,6 +279,21 @@
    "tamanho": 3836385
   },
   {
+   "id": "historia-de-uma-alma",
+   "titulo": "História de uma Alma",
+   "subtitulo": "",
+   "autor": "Santa Teresinha do Menino Jesus",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original francês de 1898, traduzido da edição completa de 1912; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "A autobiografia de santa Teresinha do Menino Jesus, a jovem carmelita de Lisieux que a Igreja proclamou doutora: a infância, a vocação, o Carmelo e a \"pequena via\" da confiança e do amor. Com os conselhos e lembranças, as cartas, as poesias, as recreações piedosas e a Chuva de rosas. Tradução do francês em linguagem simples, com notas.",
+   "arquivo": "livros/historia-de-uma-alma-v1.fovea",
+   "capa": "capas/historia-de-uma-alma.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 1854156
+  },
+  {
    "id": "o-homem-eterno",
    "titulo": "O Homem Eterno",
    "subtitulo": "",
@@ -352,6 +367,21 @@
    "versao": 1,
    "desde": "2026-12-24",
    "tamanho": 3793047
+  },
+  {
+   "id": "pensamentos",
+   "titulo": "Pensamentos",
+   "subtitulo": "",
+   "autor": "Blaise Pascal",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original francês (1656-1662; primeira edição, 1670), traduzido da edição de Léon Brunschvicg (Hachette, 1919), conferida com a tradução inglesa de W. F. Trotter; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "As anotações que Pascal deixou para uma grande defesa da fé cristã: 924 fragmentos sobre a grandeza e a miséria do homem, a distração, a aposta, o coração e a razão, Jesus Cristo, as profecias e os milagres. Tradução completa do francês, na ordem de Brunschvicg, em linguagem simples, com notas e posfácio.",
+   "arquivo": "livros/pensamentos-v1.fovea",
+   "capa": "capas/pensamentos.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 3088425
   },
   {
    "id": "o-que-ha-de-errado",
