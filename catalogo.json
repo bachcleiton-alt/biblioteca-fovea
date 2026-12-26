@@ -247,6 +247,21 @@
    "desde": "2026-12-19"
   },
   {
+   "id": "glorias-de-maria",
+   "titulo": "As Glórias de Maria",
+   "subtitulo": "",
+   "autor": "Santo Afonso Maria de Ligório",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original italiano (1750), traduzido da versão inglesa de Nova York (1852); tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "O grande clássico da devoção a Nossa Senhora: santo Afonso comenta, frase por frase, a Salve-Rainha e medita as festas, as dores e as virtudes de Maria, com exemplos, meditações e orações. Tradução completa, em linguagem simples, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/glorias-de-maria-v1.fovea",
+   "capa": "capas/glorias-de-maria.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 3628833
+  },
+  {
    "id": "grandes-heresias",
    "titulo": "As Grandes Heresias",
    "subtitulo": "",
