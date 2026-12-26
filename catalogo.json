@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "editora": "Fóvea Editorial",
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
  "livros": [
   {
@@ -136,6 +136,21 @@
    "versao": 2,
    "tamanho": 3399976,
    "desde": "2026-12-20"
+  },
+  {
+   "id": "a-cidade-de-deus",
+   "titulo": "A Cidade de Deus",
+   "subtitulo": "Contra os pagãos",
+   "autor": "Santo Agostinho",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original latino escrito entre 413 e 426; tradução do latim e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "Depois do saque de Roma em 410, os pagãos culparam os cristãos. Santo Agostinho responde em 22 livros: mostra que os deuses nunca protegeram Roma e conta a história de duas cidades misturadas desde o começo do mundo, a terrena e a de Deus, da criação dos anjos ao juízo final e à paz eterna dos santos. Tradução completa do latim, em linguagem simples, com notas.",
+   "arquivo": "livros/a-cidade-de-deus-v1.fovea",
+   "capa": "capas/a-cidade-de-deus.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 23913409
   },
   {
    "id": "compendio-dottrina-cristiana",
