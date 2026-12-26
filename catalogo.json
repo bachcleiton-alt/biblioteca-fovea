@@ -215,6 +215,21 @@
    "tamanho": 3770377
   },
   {
+   "id": "consolacao-da-filosofia",
+   "titulo": "A Consolação da Filosofia",
+   "subtitulo": "",
+   "autor": "São Severino Boécio",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original latino (c. 524), traduzido do texto de E. K. Rand (Loeb Classical Library, 1918), conferido com as traduções inglesas de I. T. (1609) e de H. R. James (1897); tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "Escrita na prisão, à espera da morte, a conversa de Boécio com a Filosofia sobre a fortuna, a felicidade, o mal, a providência e a liberdade. Tradução completa do latim, com as prosas e os poemas dos cinco livros, em linguagem simples, com notas.",
+   "arquivo": "livros/consolacao-da-filosofia-v1.fovea",
+   "capa": "capas/consolacao-da-filosofia.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 1659154
+  },
+  {
    "id": "the-everlasting-man",
    "titulo": "The Everlasting Man",
    "subtitulo": "",
@@ -292,6 +307,21 @@
    "versao": 1,
    "desde": "2026-12-26",
    "tamanho": 1854156
+  },
+  {
+   "id": "historia-eclesiastica",
+   "titulo": "História Eclesiástica",
+   "subtitulo": "",
+   "autor": "Eusébio de Cesareia",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original grego (c. 325), traduzido da versão inglesa de Arthur Cushman McGiffert (1890); tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "A primeira história da Igreja: dos apóstolos à paz de Constantino, com os bispos, os escritores, as heresias e os mártires dos três primeiros séculos, contados por quem viu a grande perseguição. Tradução completa dos dez livros, em linguagem simples, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/historia-eclesiastica-v1.fovea",
+   "capa": "capas/historia-eclesiastica.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 3380701
   },
   {
    "id": "o-homem-eterno",
