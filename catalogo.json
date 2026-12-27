@@ -61,6 +61,21 @@
    "tamanho": 1859494
   },
   {
+   "id": "minha-formacao",
+   "titulo": "Minha Formação",
+   "subtitulo": "",
+   "autor": "Joaquim Nabuco",
+   "tradutor": "",
+   "edicao": "Original de 1900; texto integral em ortografia atual, com notas da Fóvea Editorial, 2026",
+   "colecao": "História",
+   "sinopse": "A autobiografia intelectual do grande abolicionista, da infância em Massangana à volta à fé. Texto integral em ortografia atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/minha-formacao-v1.fovea",
+   "capa": "capas/minha-formacao.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 2428993
+  },
+  {
    "id": "pelas-selvas-do-brasil",
    "titulo": "Pelas Selvas do Brasil",
    "subtitulo": "Um ex-presidente americano na missão Rondon",
@@ -1106,6 +1121,21 @@
    "versao": 1,
    "desde": "2026-12-27",
    "tamanho": 1376867
+  },
+  {
+   "id": "triste-fim-de-policarpo-quaresma",
+   "titulo": "Triste Fim de Policarpo Quaresma",
+   "subtitulo": "Romance",
+   "autor": "Lima Barreto",
+   "tradutor": "",
+   "edicao": "Original de 1915; texto integral em ortografia atual, com notas da Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "O major patriota que quis salvar o Brasil com o tupi, a agricultura e o marechal Floriano. Texto integral em ortografia atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/triste-fim-de-policarpo-quaresma-v1.fovea",
+   "capa": "capas/triste-fim-de-policarpo-quaresma.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 2336472
   }
  ]
 }
