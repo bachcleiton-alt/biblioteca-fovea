@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
  "criterio": "downloads nos últimos 30 dias; empate pelo total",
  "livros": [
@@ -70,7 +70,7 @@
    "id": "pelas-selvas-do-brasil",
    "titulo": "Pelas Selvas do Brasil",
    "colecao": "História",
-   "semana": 7,
+   "semana": 0,
    "mes": 7,
    "total": 7,
    "posicao": 8
@@ -79,10 +79,28 @@
    "id": "o-homem-eterno",
    "titulo": "O Homem Eterno",
    "colecao": "Cristianismo",
-   "semana": 6,
+   "semana": 3,
    "mes": 6,
    "total": 6,
    "posicao": 9
+  },
+  {
+   "id": "confissoes-de-santo-agostinho",
+   "titulo": "Confissões",
+   "colecao": "Cristianismo",
+   "semana": 3,
+   "mes": 3,
+   "total": 3,
+   "posicao": 10
+  },
+  {
+   "id": "crise-da-nossa-civilizacao",
+   "titulo": "A Crise da Nossa Civilização",
+   "colecao": "História",
+   "semana": 2,
+   "mes": 2,
+   "total": 2,
+   "posicao": 11
   },
   {
    "id": "sao-pedro",
@@ -91,7 +109,7 @@
    "semana": 2,
    "mes": 2,
    "total": 2,
-   "posicao": 10
+   "posicao": 12
   },
   {
    "id": "a-cidade-de-deus",
@@ -103,9 +121,9 @@
    "posicao": null
   },
   {
-   "id": "crise-da-nossa-civilizacao",
-   "titulo": "A Crise da Nossa Civilização",
-   "colecao": "História",
+   "id": "consolacao-da-filosofia",
+   "titulo": "A Consolação da Filosofia",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -139,8 +157,35 @@
    "posicao": null
   },
   {
+   "id": "a-mao-e-a-luva",
+   "titulo": "A Mão e a Luva",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "virgindade-perpetua-de-maria",
+   "titulo": "A Virgindade Perpétua de Maria",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "apologia-pro-vita-sua",
    "titulo": "Apologia pro Vita Sua",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "glorias-de-maria",
+   "titulo": "As Glórias de Maria",
    "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
@@ -184,8 +229,8 @@
    "posicao": null
   },
   {
-   "id": "confissoes-de-santo-agostinho",
-   "titulo": "Confissões",
+   "id": "confissoes-de-um-convertido",
+   "titulo": "Confissões de um Convertido",
    "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
@@ -193,9 +238,45 @@
    "posicao": null
   },
   {
-   "id": "confissoes-de-um-convertido",
-   "titulo": "Confissões de um Convertido",
+   "id": "conselhos-e-ideais",
+   "titulo": "Conselhos e Ideais",
+   "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "contos-fluminenses",
+   "titulo": "Contos Fluminenses",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "contra-as-heresias",
+   "titulo": "Contra as Heresias",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "crime-e-castigo",
+   "titulo": "Crime e Castigo",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "dom-casmurro",
+   "titulo": "Dom Casmurro",
+   "colecao": "Romance",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -211,9 +292,72 @@
    "posicao": null
   },
   {
+   "id": "esau-e-jaco",
+   "titulo": "Esaú e Jacó",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "helena",
+   "titulo": "Helena",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "hereges",
    "titulo": "Hereges",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "historia-eclesiastica",
+   "titulo": "História Eclesiástica",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "historia-de-uma-alma",
+   "titulo": "História de uma Alma",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "historias-da-meia-noite",
+   "titulo": "Histórias da Meia-Noite",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "historias-sem-data",
+   "titulo": "Histórias sem Data",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "iaia-garcia",
+   "titulo": "Iaiá Garcia",
+   "colecao": "Romance",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -232,6 +376,24 @@
    "id": "medicina-magia-e-religiao",
    "titulo": "Medicina, Magia e Religião",
    "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "memorial-de-aires",
+   "titulo": "Memorial de Aires",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "memorias-postumas-de-bras-cubas",
+   "titulo": "Memórias Póstumas de Brás Cubas",
+   "colecao": "Romance",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -292,6 +454,15 @@
    "posicao": null
   },
   {
+   "id": "os-irmaos-karamazov",
+   "titulo": "Os Irmãos Karamázov",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "os-papas-e-a-ciencia",
    "titulo": "Os Papas e a Ciência",
    "colecao": "Medicina",
@@ -301,9 +472,72 @@
    "posicao": null
   },
   {
+   "id": "papeis-avulsos",
+   "titulo": "Papéis Avulsos",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "pensamentos",
+   "titulo": "Pensamentos",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "paginas-recolhidas",
+   "titulo": "Páginas Recolhidas",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "quincas-borba",
+   "titulo": "Quincas Borba",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "quo-vadis",
+   "titulo": "Quo Vadis",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "religio-medici",
    "titulo": "Religio Medici",
    "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "reliquias-de-casa-velha",
+   "titulo": "Relíquias de Casa Velha",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "ressurreicao",
+   "titulo": "Ressurreição",
+   "colecao": "Romance",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -391,9 +625,36 @@
    "posicao": null
   },
   {
+   "id": "tratado-da-verdadeira-devocao",
+   "titulo": "Tratado da Verdadeira Devoção à Santíssima Virgem",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "tudo-por-jesus",
    "titulo": "Tudo por Jesus",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "um-estudante-do-alabama",
+   "titulo": "Um Estudante do Alabama",
+   "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "varias-historias",
+   "titulo": "Várias Histórias",
+   "colecao": "Romance",
    "semana": 0,
    "mes": 0,
    "total": 0,
