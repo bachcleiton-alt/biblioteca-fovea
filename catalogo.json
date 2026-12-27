@@ -91,6 +91,21 @@
    "desde": "2026-12-19"
   },
   {
+   "id": "rondonia",
+   "titulo": "Rondônia",
+   "subtitulo": "Antropologia e etnografia",
+   "autor": "Roquette-Pinto",
+   "tradutor": "",
+   "edicao": "Segunda edição, de 1919; texto integral em ortografia atual, com notas da Fóvea Editorial, 2026",
+   "colecao": "História",
+   "sinopse": "A expedição de 1912 com a Comissão Rondon à Serra do Norte, os Parecís e os Nambikuáras, com os vocabulários e as notas do autor. Texto integral em ortografia atual, com ilustrações e posfácio.",
+   "arquivo": "livros/rondonia-v1.fovea",
+   "capa": "capas/rondonia.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 2326800
+  },
+  {
    "id": "o-seculo-xiii",
    "titulo": "O Século XIII, o Maior dos Séculos",
    "subtitulo": "",
@@ -104,6 +119,21 @@
    "versao": 1,
    "desde": "2026-12-25",
    "tamanho": 2280677
+  },
+  {
+   "id": "os-sertoes",
+   "titulo": "Os Sertões",
+   "subtitulo": "Campanha de Canudos",
+   "autor": "Euclides da Cunha",
+   "tradutor": "",
+   "edicao": "Original de 1902; texto integral em ortografia atual, com notas da Fóvea Editorial, 2026",
+   "colecao": "História",
+   "sinopse": "A terra, o homem e a luta de Canudos, no sertão da Bahia, em 1897. Texto integral em ortografia atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/os-sertoes-v1.fovea",
+   "capa": "capas/os-sertoes.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 3200246
   },
   {
    "id": "through-the-brazilian-wilderness",
@@ -547,6 +577,21 @@
    "versao": 4,
    "desde": "2026-12-22",
    "tamanho": 3817020
+  },
+  {
+   "id": "sermoes",
+   "titulo": "Sermões",
+   "subtitulo": "Em português de hoje",
+   "autor": "Padre Antônio Vieira",
+   "tradutor": "",
+   "edicao": "Sermões do século XVII, recontados em português de hoje, com o latim traduzido e notas da Fóvea Editorial, 2026",
+   "colecao": "Cristianismo",
+   "sinopse": "Oito sermões célebres: Sexagésima, Santo Antônio aos Peixes, Bom Ladrão, Armas de Portugal contra as de Holanda, Quarta-Feira de Cinzas, Mandato, Rosário XIV e Espírito Santo.",
+   "arquivo": "livros/sermoes-v1.fovea",
+   "capa": "capas/sermoes.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 1763536
   },
   {
    "id": "tudo-por-jesus",
