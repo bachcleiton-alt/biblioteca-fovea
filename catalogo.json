@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "editora": "Fóvea Editorial",
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
  "livros": [
   {
@@ -791,6 +791,36 @@
    "versao": 1,
    "desde": "2026-12-26",
    "tamanho": 8886718
+  },
+  {
+   "id": "crime-e-castigo",
+   "titulo": "Crime e Castigo",
+   "subtitulo": "Romance",
+   "autor": "Fiódor Dostoiévski",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original russo (1866), no texto da Academia de Ciências da Rússia; tradução do russo e notas da Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "Em São Petersburgo, no verão de 1865, o estudante pobre Raskólnikov convence-se de que um homem extraordinário tem o direito de matar e assassina uma velha usurária. Seguem-se a febre, o medo, o jogo de gato e rato com o juiz de instrução Porfíri e o encontro com Sônia, que o leva ao longo caminho da ressurreição. Tradução integral do russo, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/crime-e-castigo-v1.fovea",
+   "capa": "capas/crime-e-castigo.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 3569360
+  },
+  {
+   "id": "os-irmaos-karamazov",
+   "titulo": "Os Irmãos Karamázov",
+   "subtitulo": "Romance",
+   "autor": "Fiódor Dostoiévski",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original russo (1880), no texto da Academia de Ciências da Rússia; tradução do russo e notas da Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "O velho Fiódor Pávlovitch e os seus filhos, o apaixonado Dmítri, o intelectual Ivan e o noviço Aliócha, discípulo do stárets Zóssima, vivem uma rivalidade que termina num parricídio e num julgamento. O último romance de Dostoiévski, com O grande inquisidor e as grandes perguntas sobre Deus, a liberdade e o sofrimento, em tradução integral do russo, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/os-irmaos-karamazov-v1.fovea",
+   "capa": "capas/os-irmaos-karamazov.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 3739947
   }
  ]
 }
