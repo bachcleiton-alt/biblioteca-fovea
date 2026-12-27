@@ -821,6 +821,66 @@
    "versao": 1,
    "desde": "2026-12-27",
    "tamanho": 3739947
+  },
+  {
+   "id": "ressurreicao",
+   "titulo": "Ressurreição",
+   "subtitulo": "Romance",
+   "autor": "Machado de Assis",
+   "tradutor": "",
+   "edicao": "Original de 1872; texto integral em ortografia atual, com notas da Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "O amor do médico Félix pela viúva Lívia, envenenado pela dúvida. Texto integral em ortografia atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/ressurreicao-v1.fovea",
+   "capa": "capas/ressurreicao.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 1326962
+  },
+  {
+   "id": "a-mao-e-a-luva",
+   "titulo": "A Mão e a Luva",
+   "subtitulo": "Romance",
+   "autor": "Machado de Assis",
+   "tradutor": "",
+   "edicao": "Original de 1874; texto integral em ortografia atual, com notas da Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "Guiomar e os três pretendentes que disputam o seu coração. Texto integral em ortografia atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/a-mao-e-a-luva-v1.fovea",
+   "capa": "capas/a-mao-e-a-luva.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 1365503
+  },
+  {
+   "id": "memorias-postumas-de-bras-cubas",
+   "titulo": "Memórias Póstumas de Brás Cubas",
+   "subtitulo": "Romance",
+   "autor": "Machado de Assis",
+   "tradutor": "",
+   "edicao": "Original de 1881; texto integral em ortografia atual, com notas da Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "As memórias de um defunto autor, que conta a sua vida com ironia e desencanto. Texto integral em ortografia atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/memorias-postumas-de-bras-cubas-v1.fovea",
+   "capa": "capas/memorias-postumas-de-bras-cubas.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 2350295
+  },
+  {
+   "id": "memorial-de-aires",
+   "titulo": "Memorial de Aires",
+   "subtitulo": "Romance",
+   "autor": "Machado de Assis",
+   "tradutor": "",
+   "edicao": "Original de 1908; texto integral em ortografia atual, com notas da Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "O diário do conselheiro Aires e a história serena do casal Aguiar e de Fidélia. Texto integral em ortografia atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/memorial-de-aires-v1.fovea",
+   "capa": "capas/memorial-de-aires.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 1554175
   }
  ]
 }
