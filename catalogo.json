@@ -624,6 +624,36 @@
    "tamanho": 3216748
   },
   {
+   "id": "um-estudante-do-alabama",
+   "titulo": "Um Estudante do Alabama",
+   "subtitulo": "E outros ensaios biográficos",
+   "autor": "William Osler",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1908; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Medicina",
+   "sinopse": "Treze retratos de médicos traçados por Osler, de um desconhecido médico do Alabama a Harvey, Sir Thomas Browne, Keats, Locke, Beaumont e Louis: a vida, o trabalho e o caráter dos que fizeram a medicina.",
+   "arquivo": "livros/um-estudante-do-alabama-v1.fovea",
+   "capa": "capas/um-estudante-do-alabama.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 2557390
+  },
+  {
+   "id": "conselhos-e-ideais",
+   "titulo": "Conselhos e Ideais",
+   "subtitulo": "Dos escritos de William Osler, reunidos por C. N. B. Camac",
+   "autor": "William Osler",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original de 1905; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Medicina",
+   "sinopse": "Vinte capítulos de extratos dos escritos de Osler, reunidos por um aluno: os grandes médicos, a educação, o trabalho, a caridade, os livros, a velhice, a morte e a imortalidade.",
+   "arquivo": "livros/conselhos-e-ideais-v1.fovea",
+   "capa": "capas/conselhos-e-ideais.jpg",
+   "versao": 1,
+   "desde": "2026-12-27",
+   "tamanho": 3084922
+  },
+  {
    "id": "os-criadores-da-medicina-moderna",
    "titulo": "Os Criadores da Medicina Moderna",
    "subtitulo": "",
