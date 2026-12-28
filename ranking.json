@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-28",
  "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
  "criterio": "downloads nos últimos 30 dias; empate pelo total",
  "livros": [
@@ -22,28 +22,28 @@
    "posicao": 2
   },
   {
+   "id": "dor",
+   "titulo": "Dor, Fé e Glória",
+   "colecao": "Autorais Fóvea",
+   "semana": 9,
+   "mes": 12,
+   "total": 12,
+   "posicao": 3
+  },
+  {
    "id": "vida-de-nosso-senhor-1",
    "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 1",
    "colecao": "Cristianismo",
    "semana": 11,
    "mes": 11,
    "total": 11,
-   "posicao": 3
-  },
-  {
-   "id": "dor",
-   "titulo": "Dor, Fé e Glória",
-   "colecao": "Autorais Fóvea",
-   "semana": 9,
-   "mes": 9,
-   "total": 9,
    "posicao": 4
   },
   {
    "id": "compendio-dottrina-cristiana",
    "titulo": "Compendio della Dottrina Cristiana",
    "colecao": "Cristianismo",
-   "semana": 8,
+   "semana": 6,
    "mes": 8,
    "total": 8,
    "posicao": 5
@@ -52,7 +52,7 @@
    "id": "medicina",
    "titulo": "Medicina e Fé",
    "colecao": "Autorais Fóvea",
-   "semana": 8,
+   "semana": 3,
    "mes": 8,
    "total": 8,
    "posicao": 6
@@ -400,6 +400,15 @@
    "posicao": null
   },
   {
+   "id": "minha-formacao",
+   "titulo": "Minha Formação",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "caminho-para-roma",
    "titulo": "O Caminho para Roma",
    "colecao": "Romance",
@@ -466,6 +475,15 @@
    "id": "os-papas-e-a-ciencia",
    "titulo": "Os Papas e a Ciência",
    "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "os-sertoes",
+   "titulo": "Os Sertões",
+   "colecao": "História",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -544,8 +562,26 @@
    "posicao": null
   },
   {
+   "id": "rondonia",
+   "titulo": "Rondônia",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "santo-tomas-de-aquino",
    "titulo": "Santo Tomás de Aquino",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "sermoes",
+   "titulo": "Sermões",
    "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
@@ -628,6 +664,15 @@
    "id": "tratado-da-verdadeira-devocao",
    "titulo": "Tratado da Verdadeira Devoção à Santíssima Virgem",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "triste-fim-de-policarpo-quaresma",
+   "titulo": "Triste Fim de Policarpo Quaresma",
+   "colecao": "Romance",
    "semana": 0,
    "mes": 0,
    "total": 0,

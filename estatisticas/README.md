@@ -1,15 +1,15 @@
 # Livros mais procurados da Biblioteca Fóvea
 
-Atualizado em 2026-12-27 (todo dia, sozinho). Números de downloads pelo jsDelivr, sem identificar ninguém. Incluem downloads repetidos (livro apagado e baixado de novo), edições novas enviadas a quem já tem o livro e testes da editora; servem para comparar os livros entre si, não para contar leitores. O jsDelivr leva 1 a 2 dias para registrar.
+Atualizado em 2026-12-28 (todo dia, sozinho). Números de downloads pelo jsDelivr, sem identificar ninguém. Incluem downloads repetidos (livro apagado e baixado de novo), edições novas enviadas a quem já tem o livro e testes da editora; servem para comparar os livros entre si, não para contar leitores. O jsDelivr leva 1 a 2 dias para registrar.
 
 | # | Livro | 7 dias | 30 dias | Total | |
 |--:|---|--:|--:|--:|---|
 | 1 | Aequanimitas <sub>Medicina</sub> | 19 | 19 | 19 | ████████████████████ |
 | 2 | A Evolução da Medicina Moderna <sub>Medicina</sub> | 14 | 14 | 14 | ███████████████ |
-| 3 | A Vida de Nosso Senhor Jesus Cristo, tomo 1 <sub>Cristianismo</sub> | 11 | 11 | 11 | ████████████ |
-| 4 | Dor, Fé e Glória <sub>Autorais Fóvea</sub> | 9 | 9 | 9 | █████████ |
-| 5 | Compendio della Dottrina Cristiana <sub>Cristianismo</sub> | 8 | 8 | 8 | ████████ |
-| 6 | Medicina e Fé <sub>Autorais Fóvea</sub> | 8 | 8 | 8 | ████████ |
+| 3 | Dor, Fé e Glória <sub>Autorais Fóvea</sub> | 9 | 12 | 12 | █████████████ |
+| 4 | A Vida de Nosso Senhor Jesus Cristo, tomo 1 <sub>Cristianismo</sub> | 11 | 11 | 11 | ████████████ |
+| 5 | Compendio della Dottrina Cristiana <sub>Cristianismo</sub> | 6 | 8 | 8 | ████████ |
+| 6 | Medicina e Fé <sub>Autorais Fóvea</sub> | 3 | 8 | 8 | ████████ |
 | 7 | A Vida de Nosso Senhor Jesus Cristo, tomo 2 <sub>Cristianismo</sub> | 7 | 7 | 7 | ███████ |
 | 8 | Pelas Selvas do Brasil <sub>História</sub> | 0 | 7 | 7 | ███████ |
 | 9 | O Homem Eterno <sub>Cristianismo</sub> | 3 | 6 | 6 | ██████ |
@@ -48,6 +48,7 @@ Atualizado em 2026-12-27 (todo dia, sozinho). Números de downloads pelo jsDeliv
 |  | Medicina, Magia e Religião <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | Memorial de Aires <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Memórias Póstumas de Brás Cubas <sub>Romance</sub> | 0 | 0 | 0 |  |
+|  | Minha Formação <sub>História</sub> | 0 | 0 | 0 |  |
 |  | O Caminho para Roma <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | O Senhor do Mundo <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | O Século XIII, o Maior dos Séculos <sub>História</sub> | 0 | 0 | 0 |  |
@@ -56,6 +57,7 @@ Atualizado em 2026-12-27 (todo dia, sozinho). Números de downloads pelo jsDeliv
 |  | Os Criadores da Medicina Moderna <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | Os Irmãos Karamázov <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Os Papas e a Ciência <sub>Medicina</sub> | 0 | 0 | 0 |  |
+|  | Os Sertões <sub>História</sub> | 0 | 0 | 0 |  |
 |  | Papéis Avulsos <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Pensamentos <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | Páginas Recolhidas <sub>Romance</sub> | 0 | 0 | 0 |  |
@@ -64,7 +66,9 @@ Atualizado em 2026-12-27 (todo dia, sozinho). Números de downloads pelo jsDeliv
 |  | Religio Medici <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | Relíquias de Casa Velha <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Ressurreição <sub>Romance</sub> | 0 | 0 | 0 |  |
+|  | Rondônia <sub>História</sub> | 0 | 0 | 0 |  |
 |  | Santo Tomás de Aquino <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
+|  | Sermões <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | São Francisco de Assis <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | São Paulo, seus últimos anos <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | São Paulo, suas missões <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
@@ -74,6 +78,7 @@ Atualizado em 2026-12-27 (todo dia, sozinho). Números de downloads pelo jsDeliv
 |  | The Path to Rome <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Through the Brazilian Wilderness <sub>História</sub> | 0 | 0 | 0 |  |
 |  | Tratado da Verdadeira Devoção à Santíssima Virgem <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
+|  | Triste Fim de Policarpo Quaresma <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Tudo por Jesus <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | Um Estudante do Alabama <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | Várias Histórias <sub>Romance</sub> | 0 | 0 | 0 |  |
@@ -82,6 +87,6 @@ Atualizado em 2026-12-27 (todo dia, sozinho). Números de downloads pelo jsDeliv
 
 | Mês | Downloads | |
 |---|--:|---|
-| dez/2026 | 96 | ████████████████████ |
+| dez/2026 | 99 | ████████████████████ |
 
 Dados: [ranking.json](../ranking.json) (o que o app lê) e [diario.json](diario.json) (downloads por dia e por livro).
