@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "editora": "Fóvea Editorial",
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-29",
  "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
  "livros": [
   {
@@ -83,10 +83,10 @@
    "tradutor": "Fóvea Editorial",
    "edicao": "Original de 1914; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "História",
-   "arquivo": "livros/pelas-selvas-do-brasil-v2.fovea",
+   "arquivo": "livros/pelas-selvas-do-brasil-v3.fovea",
    "capa": "capas/pelas-selvas-do-brasil.jpg",
-   "versao": 2,
-   "tamanho": 3779302,
+   "versao": 3,
+   "tamanho": 3819279,
    "sinopse": "A Expedição Roosevelt-Rondon (1913-1914), do Pantanal ao Amazonas e pelo rio da Dúvida, hoje rio Roosevelt.",
    "desde": "2026-12-19"
   },
@@ -145,10 +145,10 @@
    "traducao": "pelas-selvas-do-brasil",
    "edicao": "Texto original em inglês (1914); ilustrações e apresentação da Fóvea Editorial, 2026",
    "colecao": "História",
-   "arquivo": "livros/through-the-brazilian-wilderness-v2.fovea",
+   "arquivo": "livros/through-the-brazilian-wilderness-v3.fovea",
    "capa": "capas/through-the-brazilian-wilderness.jpg",
-   "versao": 2,
-   "tamanho": 3793909,
+   "versao": 3,
+   "tamanho": 3835923,
    "sinopse": "O original em inglês de “Pelas Selvas do Brasil”: a Expedição Roosevelt-Rondon (1913-1914), do Pantanal ao rio da Dúvida. Bom para estudar inglês junto com a tradução.",
    "desde": "2026-12-19"
   },
