@@ -1,23 +1,23 @@
 # Livros mais procurados da Biblioteca Fóvea
 
-Atualizado em 2026-12-28 (todo dia, sozinho). Números de downloads pelo jsDelivr, sem identificar ninguém. Incluem downloads repetidos (livro apagado e baixado de novo), edições novas enviadas a quem já tem o livro e testes da editora; servem para comparar os livros entre si, não para contar leitores. O jsDelivr leva 1 a 2 dias para registrar.
+Atualizado em 2026-12-29 (todo dia, sozinho). Números de downloads pelo jsDelivr, sem identificar ninguém. Incluem downloads repetidos (livro apagado e baixado de novo), edições novas enviadas a quem já tem o livro e testes da editora; servem para comparar os livros entre si, não para contar leitores. O jsDelivr leva 1 a 2 dias para registrar.
 
 | # | Livro | 7 dias | 30 dias | Total | |
 |--:|---|--:|--:|--:|---|
-| 1 | Aequanimitas <sub>Medicina</sub> | 19 | 19 | 19 | ████████████████████ |
-| 2 | A Evolução da Medicina Moderna <sub>Medicina</sub> | 14 | 14 | 14 | ███████████████ |
-| 3 | Dor, Fé e Glória <sub>Autorais Fóvea</sub> | 9 | 12 | 12 | █████████████ |
-| 4 | A Vida de Nosso Senhor Jesus Cristo, tomo 1 <sub>Cristianismo</sub> | 11 | 11 | 11 | ████████████ |
-| 5 | Compendio della Dottrina Cristiana <sub>Cristianismo</sub> | 6 | 8 | 8 | ████████ |
-| 6 | Medicina e Fé <sub>Autorais Fóvea</sub> | 3 | 8 | 8 | ████████ |
-| 7 | A Vida de Nosso Senhor Jesus Cristo, tomo 2 <sub>Cristianismo</sub> | 7 | 7 | 7 | ███████ |
+| 1 | Aequanimitas <sub>Medicina</sub> | 12 | 19 | 19 | ████████████████████ |
+| 2 | Dor, Fé e Glória <sub>Autorais Fóvea</sub> | 9 | 12 | 12 | █████████████ |
+| 3 | A Evolução da Medicina Moderna <sub>Medicina</sub> | 10 | 10 | 10 | ███████████ |
+| 4 | A Vida de Nosso Senhor Jesus Cristo, tomo 1 <sub>Cristianismo</sub> | 9 | 9 | 9 | █████████ |
+| 5 | A Vida de Nosso Senhor Jesus Cristo, tomo 2 <sub>Cristianismo</sub> | 9 | 9 | 9 | █████████ |
+| 6 | Compendio della Dottrina Cristiana <sub>Cristianismo</sub> | 6 | 8 | 8 | ████████ |
+| 7 | Medicina e Fé <sub>Autorais Fóvea</sub> | 3 | 8 | 8 | ████████ |
 | 8 | Pelas Selvas do Brasil <sub>História</sub> | 0 | 7 | 7 | ███████ |
 | 9 | O Homem Eterno <sub>Cristianismo</sub> | 3 | 6 | 6 | ██████ |
 | 10 | Confissões <sub>Cristianismo</sub> | 3 | 3 | 3 | ███ |
-| 11 | A Crise da Nossa Civilização <sub>História</sub> | 2 | 2 | 2 | ██ |
-| 12 | São Pedro e os primeiros anos do cristianismo <sub>Cristianismo</sub> | 2 | 2 | 2 | ██ |
+| 11 | Um Estudante do Alabama <sub>Medicina</sub> | 3 | 3 | 3 | ███ |
 |  | A Cidade de Deus <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | A Consolação da Filosofia <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
+|  | A Crise da Nossa Civilização <sub>História</sub> | 0 | 0 | 0 |  |
 |  | A Europa e a Fé <sub>História</sub> | 0 | 0 | 0 |  |
 |  | A Ideia de uma Universidade <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | A Imitação de Cristo <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
@@ -72,6 +72,7 @@ Atualizado em 2026-12-28 (todo dia, sozinho). Números de downloads pelo jsDeliv
 |  | São Francisco de Assis <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | São Paulo, seus últimos anos <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | São Paulo, suas missões <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
+|  | São Pedro e os primeiros anos do cristianismo <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | The Everlasting Man <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | The Evolution of Modern Medicine <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | The Great Heresies <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
@@ -80,13 +81,12 @@ Atualizado em 2026-12-28 (todo dia, sozinho). Números de downloads pelo jsDeliv
 |  | Tratado da Verdadeira Devoção à Santíssima Virgem <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | Triste Fim de Policarpo Quaresma <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Tudo por Jesus <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
-|  | Um Estudante do Alabama <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | Várias Histórias <sub>Romance</sub> | 0 | 0 | 0 |  |
 
 ## Todos os livros, mês a mês
 
 | Mês | Downloads | |
 |---|--:|---|
-| dez/2026 | 99 | ████████████████████ |
+| dez/2026 | 94 | ████████████████████ |
 
 Dados: [ranking.json](../ranking.json) (o que o app lê) e [diario.json](diario.json) (downloads por dia e por livro).

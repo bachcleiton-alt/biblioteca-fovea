@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-29",
  "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
  "criterio": "downloads nos últimos 30 dias; empate pelo total",
  "livros": [
@@ -7,19 +7,10 @@
    "id": "aequanimitas",
    "titulo": "Aequanimitas",
    "colecao": "Medicina",
-   "semana": 19,
+   "semana": 12,
    "mes": 19,
    "total": 19,
    "posicao": 1
-  },
-  {
-   "id": "evolucao-da-medicina-moderna",
-   "titulo": "A Evolução da Medicina Moderna",
-   "colecao": "Medicina",
-   "semana": 14,
-   "mes": 14,
-   "total": 14,
-   "posicao": 2
   },
   {
    "id": "dor",
@@ -28,16 +19,34 @@
    "semana": 9,
    "mes": 12,
    "total": 12,
+   "posicao": 2
+  },
+  {
+   "id": "evolucao-da-medicina-moderna",
+   "titulo": "A Evolução da Medicina Moderna",
+   "colecao": "Medicina",
+   "semana": 10,
+   "mes": 10,
+   "total": 10,
    "posicao": 3
   },
   {
    "id": "vida-de-nosso-senhor-1",
    "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 1",
    "colecao": "Cristianismo",
-   "semana": 11,
-   "mes": 11,
-   "total": 11,
+   "semana": 9,
+   "mes": 9,
+   "total": 9,
    "posicao": 4
+  },
+  {
+   "id": "vida-de-nosso-senhor-2",
+   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 2",
+   "colecao": "Cristianismo",
+   "semana": 9,
+   "mes": 9,
+   "total": 9,
+   "posicao": 5
   },
   {
    "id": "compendio-dottrina-cristiana",
@@ -46,7 +55,7 @@
    "semana": 6,
    "mes": 8,
    "total": 8,
-   "posicao": 5
+   "posicao": 6
   },
   {
    "id": "medicina",
@@ -55,15 +64,6 @@
    "semana": 3,
    "mes": 8,
    "total": 8,
-   "posicao": 6
-  },
-  {
-   "id": "vida-de-nosso-senhor-2",
-   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 2",
-   "colecao": "Cristianismo",
-   "semana": 7,
-   "mes": 7,
-   "total": 7,
    "posicao": 7
   },
   {
@@ -94,22 +94,13 @@
    "posicao": 10
   },
   {
-   "id": "crise-da-nossa-civilizacao",
-   "titulo": "A Crise da Nossa Civilização",
-   "colecao": "História",
-   "semana": 2,
-   "mes": 2,
-   "total": 2,
+   "id": "um-estudante-do-alabama",
+   "titulo": "Um Estudante do Alabama",
+   "colecao": "Medicina",
+   "semana": 3,
+   "mes": 3,
+   "total": 3,
    "posicao": 11
-  },
-  {
-   "id": "sao-pedro",
-   "titulo": "São Pedro e os primeiros anos do cristianismo",
-   "colecao": "Cristianismo",
-   "semana": 2,
-   "mes": 2,
-   "total": 2,
-   "posicao": 12
   },
   {
    "id": "a-cidade-de-deus",
@@ -124,6 +115,15 @@
    "id": "consolacao-da-filosofia",
    "titulo": "A Consolação da Filosofia",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "crise-da-nossa-civilizacao",
+   "titulo": "A Crise da Nossa Civilização",
+   "colecao": "História",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -616,6 +616,15 @@
    "posicao": null
   },
   {
+   "id": "sao-pedro",
+   "titulo": "São Pedro e os primeiros anos do cristianismo",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "the-everlasting-man",
    "titulo": "The Everlasting Man",
    "colecao": "Cristianismo",
@@ -682,15 +691,6 @@
    "id": "tudo-por-jesus",
    "titulo": "Tudo por Jesus",
    "colecao": "Cristianismo",
-   "semana": 0,
-   "mes": 0,
-   "total": 0,
-   "posicao": null
-  },
-  {
-   "id": "um-estudante-do-alabama",
-   "titulo": "Um Estudante do Alabama",
-   "colecao": "Medicina",
    "semana": 0,
    "mes": 0,
    "total": 0,
