@@ -972,6 +972,21 @@
    "tamanho": 2245612
   },
   {
+   "id": "edipo-rei-e-antigona",
+   "titulo": "Édipo Rei e Antígona",
+   "subtitulo": "Tradução do grego",
+   "autor": "Sófocles",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Original grego do século V a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "Um rei procura o culpado da peste que castiga Tebas e descobre que o culpado é ele mesmo; uma moça desobedece à lei da cidade para enterrar o irmão. As duas tragédias mais famosas de Sófocles, completas, em forma de peça e em português claro e atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/edipo-rei-e-antigona-v1.fovea",
+   "capa": "capas/edipo-rei-e-antigona.jpg",
+   "versao": 1,
+   "desde": "2026-12-30",
+   "tamanho": 1432171
+  },
+  {
    "id": "eneida",
    "titulo": "Eneida",
    "subtitulo": "Tradução em prosa, do latim",
@@ -1152,6 +1167,21 @@
    "tamanho": 2350295
   },
   {
+   "id": "metamorfoses",
+   "titulo": "Metamorfoses",
+   "subtitulo": "Tradução em prosa, do latim",
+   "autor": "Ovídio",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Original latino de cerca de 8 d.C.; tradução em prosa, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "O grande livro dos mitos da Antiguidade, da criação do mundo a Júlio César: Dafne, Narciso e Eco, Píramo e Tisbe, Perseu, Dédalo e Ícaro, Orfeu e Eurídice, Pigmalião, Midas. Os quinze livros do poema em prosa clara e atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/metamorfoses-v1.fovea",
+   "capa": "capas/metamorfoses.jpg",
+   "versao": 1,
+   "desde": "2026-12-30",
+   "tamanho": 3883310
+  },
+  {
    "id": "odisseia",
    "titulo": "Odisseia",
    "subtitulo": "Tradução em prosa, do grego",
@@ -1165,6 +1195,21 @@
    "versao": 1,
    "desde": "2026-12-30",
    "tamanho": 3444482
+  },
+  {
+   "id": "orestia",
+   "titulo": "Oréstia",
+   "subtitulo": "Agamêmnon, As Coéforas e As Eumênides",
+   "autor": "Ésquilo",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Original grego de 458 a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "Agamêmnon volta de Troia e é morto pela mulher; o filho, Orestes, vinga o pai; e as Fúrias o perseguem até o julgamento em Atenas, onde a justiça toma o lugar da vingança. A única trilogia grega que chegou inteira até nós, em forma de peça e em português claro e atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/orestia-v1.fovea",
+   "capa": "capas/orestia.jpg",
+   "versao": 1,
+   "desde": "2026-12-30",
+   "tamanho": 1871494
   },
   {
    "id": "paginas-recolhidas",
