@@ -1092,6 +1092,21 @@
    "tamanho": 3739947
   },
   {
+   "id": "os-lusiadas",
+   "titulo": "Os Lusíadas",
+   "subtitulo": "Versão em prosa",
+   "autor": "Luís de Camões",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Poema original de 1572; versão em prosa, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "A viagem de Vasco da Gama à Índia e a história de Portugal no grande poema da nossa língua: o concílio dos deuses, Inês de Castro, o Velho do Restelo, o gigante Adamastor, a Ilha dos Amores e a Máquina do Mundo. Os dez cantos, estrofe por estrofe, em prosa clara e atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/os-lusiadas-v1.fovea",
+   "capa": "capas/os-lusiadas.jpg",
+   "versao": 1,
+   "desde": "2026-12-30",
+   "tamanho": 3132855
+  },
+  {
    "id": "a-mao-e-a-luva",
    "titulo": "A Mão e a Luva",
    "subtitulo": "Romance",
