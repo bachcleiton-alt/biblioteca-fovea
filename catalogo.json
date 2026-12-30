@@ -957,6 +957,21 @@
    "tamanho": 2245612
   },
   {
+   "id": "eneida",
+   "titulo": "Eneida",
+   "subtitulo": "Tradução em prosa, do latim",
+   "autor": "Virgílio",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Original latino do século I a.C.; tradução do latim e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "Romance",
+   "sinopse": "Eneias escapa de Troia em chamas com o pai nos ombros e o filho pela mão, ama e deixa Dido em Cartago, desce ao mundo dos mortos e combate no Lácio pela terra onde nascerá Roma. Os doze livros, sem cortes, em prosa clara e atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/eneida-v1.fovea",
+   "capa": "capas/eneida.jpg",
+   "versao": 1,
+   "desde": "2026-12-30",
+   "tamanho": 3185193
+  },
+  {
    "id": "esau-e-jaco",
    "titulo": "Esaú e Jacó",
    "subtitulo": "Romance",
