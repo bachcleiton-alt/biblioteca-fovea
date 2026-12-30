@@ -799,12 +799,12 @@
    "tradutor": "Fóvea Editorial",
    "edicao": "Quarta edição original, de 1929; tradução e notas da Fóvea Editorial, revisão de Cleiton Cassio Bach, 2026",
    "colecao": "Medicina",
-   "sinopse": "A história da medicina de Fielding H. Garrison, completa: do homem pré-histórico à medicina social do início do século XX, com as notas do autor, 269 ilustrações com legenda, cronologia, bibliografia e um posfácio que leva a história até os nossos dias.",
-   "arquivo": "livros/introducao-a-historia-da-medicina-v1.fovea",
+   "sinopse": "A história da medicina de Fielding H. Garrison, completa: do homem pré-histórico à medicina social do início do século XX, com as notas do autor, 270 ilustrações com legenda, cronologia, bibliografia e um posfácio que leva a história até os nossos dias.",
+   "arquivo": "livros/introducao-a-historia-da-medicina-v2.fovea",
    "capa": "capas/introducao-a-historia-da-medicina.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-30",
-   "tamanho": 3996259
+   "tamanho": 3962130
   },
   {
    "id": "medicina-magia-e-religiao",
