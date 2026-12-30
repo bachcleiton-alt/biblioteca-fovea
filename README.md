@@ -38,6 +38,7 @@ O app mostra os livros mais procurados com base nos downloads anônimos do jsDel
 - Originais em inglês: o texto de Belloc, Chesterton, Roosevelt e Osler está em domínio público; as ilustrações e a apresentação são da Fóvea Editorial. Leia junto com a tradução para estudar inglês.
 - Original em italiano: o Compendio della Dottrina Cristiana (São Pio X, 1905) está em domínio público; as ilustrações são da Fóvea Editorial.
 - Originais em francês: o texto de Constant Fouard (Saint Paul, ses missions; Saint Paul, ses dernières années; Saint Pierre et les premières années du christianisme; La Vie de Notre-Seigneur Jésus-Christ) está em domínio público; as notas e as ilustrações são da Fóvea Editorial.
+- *O poeta que morreu de amor*: © 2016 Júlio Olivar Benedito. Distribuição gratuita autorizada pelo autor, que pode retirar o livro do catálogo quando quiser.
 - Traduções da Fóvea Editorial: as obras originais estão em domínio público; a **tradução, as notas e as ilustrações** são da Fóvea Editorial, com leitura livre pelo app Fóvea. Trechos podem ser citados livremente com indicação da fonte.
 
 ## Para a editora
