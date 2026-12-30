@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
  "criterio": "downloads nos últimos 30 dias; empate pelo total",
  "livros": [
@@ -7,7 +7,7 @@
    "id": "aequanimitas",
    "titulo": "Aequanimitas",
    "colecao": "Medicina",
-   "semana": 12,
+   "semana": 5,
    "mes": 19,
    "total": 19,
    "posicao": 1
@@ -16,7 +16,7 @@
    "id": "dor",
    "titulo": "Dor, Fé e Glória",
    "colecao": "Autorais Fóvea",
-   "semana": 9,
+   "semana": 5,
    "mes": 12,
    "total": 12,
    "posicao": 2
@@ -25,7 +25,7 @@
    "id": "evolucao-da-medicina-moderna",
    "titulo": "A Evolução da Medicina Moderna",
    "colecao": "Medicina",
-   "semana": 10,
+   "semana": 7,
    "mes": 10,
    "total": 10,
    "posicao": 3
@@ -34,7 +34,7 @@
    "id": "vida-de-nosso-senhor-1",
    "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 1",
    "colecao": "Cristianismo",
-   "semana": 9,
+   "semana": 6,
    "mes": 9,
    "total": 9,
    "posicao": 4
@@ -43,7 +43,7 @@
    "id": "vida-de-nosso-senhor-2",
    "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 2",
    "colecao": "Cristianismo",
-   "semana": 9,
+   "semana": 6,
    "mes": 9,
    "total": 9,
    "posicao": 5
@@ -52,7 +52,7 @@
    "id": "compendio-dottrina-cristiana",
    "titulo": "Compendio della Dottrina Cristiana",
    "colecao": "Cristianismo",
-   "semana": 6,
+   "semana": 3,
    "mes": 8,
    "total": 8,
    "posicao": 6

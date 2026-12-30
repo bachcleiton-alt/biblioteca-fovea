@@ -1,15 +1,15 @@
 # Livros mais procurados da Biblioteca Fóvea
 
-Atualizado em 2026-12-29 (todo dia, sozinho). Números de downloads pelo jsDelivr, sem identificar ninguém. Incluem downloads repetidos (livro apagado e baixado de novo), edições novas enviadas a quem já tem o livro e testes da editora; servem para comparar os livros entre si, não para contar leitores. O jsDelivr leva 1 a 2 dias para registrar.
+Atualizado em 2026-12-30 (todo dia, sozinho). Números de downloads pelo jsDelivr, sem identificar ninguém. Incluem downloads repetidos (livro apagado e baixado de novo), edições novas enviadas a quem já tem o livro e testes da editora; servem para comparar os livros entre si, não para contar leitores. O jsDelivr leva 1 a 2 dias para registrar.
 
 | # | Livro | 7 dias | 30 dias | Total | |
 |--:|---|--:|--:|--:|---|
-| 1 | Aequanimitas <sub>Medicina</sub> | 12 | 19 | 19 | ████████████████████ |
-| 2 | Dor, Fé e Glória <sub>Autorais Fóvea</sub> | 9 | 12 | 12 | █████████████ |
-| 3 | A Evolução da Medicina Moderna <sub>Medicina</sub> | 10 | 10 | 10 | ███████████ |
-| 4 | A Vida de Nosso Senhor Jesus Cristo, tomo 1 <sub>Cristianismo</sub> | 9 | 9 | 9 | █████████ |
-| 5 | A Vida de Nosso Senhor Jesus Cristo, tomo 2 <sub>Cristianismo</sub> | 9 | 9 | 9 | █████████ |
-| 6 | Compendio della Dottrina Cristiana <sub>Cristianismo</sub> | 6 | 8 | 8 | ████████ |
+| 1 | Aequanimitas <sub>Medicina</sub> | 5 | 19 | 19 | ████████████████████ |
+| 2 | Dor, Fé e Glória <sub>Autorais Fóvea</sub> | 5 | 12 | 12 | █████████████ |
+| 3 | A Evolução da Medicina Moderna <sub>Medicina</sub> | 7 | 10 | 10 | ███████████ |
+| 4 | A Vida de Nosso Senhor Jesus Cristo, tomo 1 <sub>Cristianismo</sub> | 6 | 9 | 9 | █████████ |
+| 5 | A Vida de Nosso Senhor Jesus Cristo, tomo 2 <sub>Cristianismo</sub> | 6 | 9 | 9 | █████████ |
+| 6 | Compendio della Dottrina Cristiana <sub>Cristianismo</sub> | 3 | 8 | 8 | ████████ |
 | 7 | Medicina e Fé <sub>Autorais Fóvea</sub> | 3 | 8 | 8 | ████████ |
 | 8 | Pelas Selvas do Brasil <sub>História</sub> | 0 | 7 | 7 | ███████ |
 | 9 | O Homem Eterno <sub>Cristianismo</sub> | 3 | 6 | 6 | ██████ |
