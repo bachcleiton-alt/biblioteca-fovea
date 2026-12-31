@@ -76,6 +76,21 @@
    "tamanho": 1797728
   },
   {
+   "id": "historia-da-guerra-do-peloponeso-3",
+   "titulo": "História da Guerra do Peloponeso III",
+   "subtitulo": "Livros V e VI",
+   "autor": "Tucídides",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Texto grego de Henry Stuart Jones e John Enoch Powell (Oxford); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "História",
+   "sinopse": "A guerra entre Atenas e Esparta, contada por quem a viveu. Terceiro de quatro volumes: a Paz de Nícias, a batalha de Mantineia, o Diálogo dos Mélios e a expedição à Sicília, em tradução integral, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
+   "arquivo": "livros/historia-da-guerra-do-peloponeso-3-v1.fovea",
+   "capa": "capas/historia-da-guerra-do-peloponeso-3.jpg",
+   "versao": 1,
+   "desde": "2026-12-31",
+   "tamanho": 1676517
+  },
+  {
    "id": "minha-formacao",
    "titulo": "Minha Formação",
    "subtitulo": "",
