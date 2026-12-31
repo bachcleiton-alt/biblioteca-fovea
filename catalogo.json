@@ -61,6 +61,21 @@
    "tamanho": 1859494
   },
   {
+   "id": "historia-da-guerra-do-peloponeso-1",
+   "titulo": "História da Guerra do Peloponeso I",
+   "subtitulo": "Livros I e II",
+   "autor": "Tucídides",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Texto grego de Henry Stuart Jones e John Enoch Powell (Oxford); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "História",
+   "sinopse": "A guerra entre Atenas e Esparta, contada por quem a viveu. Primeiro de quatro volumes: as origens da guerra, a Oração fúnebre de Péricles e a peste de Atenas, em tradução integral, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
+   "arquivo": "livros/historia-da-guerra-do-peloponeso-1-v1.fovea",
+   "capa": "capas/historia-da-guerra-do-peloponeso-1.jpg",
+   "versao": 1,
+   "desde": "2026-12-31",
+   "tamanho": 1797624
+  },
+  {
    "id": "minha-formacao",
    "titulo": "Minha Formação",
    "subtitulo": "",
