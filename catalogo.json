@@ -169,6 +169,21 @@
    "desde": "2026-12-19"
   },
   {
+   "id": "vidas-paralelas-1",
+   "titulo": "Vidas Paralelas I",
+   "subtitulo": "Teseu, Rômulo, Licurgo, Numa, Sólon, Publícola",
+   "autor": "Plutarco",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Texto grego de Bernadotte Perrin (Loeb, 1914); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "História",
+   "sinopse": "Os homens que fundaram Atenas e Roma e lhes deram leis, contados pelo mais lido dos biógrafos antigos. Primeiro de três volumes: Teseu e Rômulo, Licurgo e Numa, Sólon e Publícola, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
+   "arquivo": "livros/vidas-paralelas-1-v1.fovea",
+   "capa": "capas/vidas-paralelas-1.jpg",
+   "versao": 1,
+   "desde": "2026-12-30",
+   "tamanho": 1992876
+  },
+  {
    "id": "apologia-pro-vita-sua",
    "titulo": "Apologia pro Vita Sua",
    "subtitulo": "Resposta a um panfleto intitulado “O que, então, quer dizer o Dr. Newman?”",
