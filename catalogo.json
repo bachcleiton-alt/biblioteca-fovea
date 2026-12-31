@@ -1387,11 +1387,11 @@
    "edicao": "Texto latino de Richard M. Gummere (Loeb, 1917-1925); tradução do latim, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "Nos últimos anos de vida, afastado da corte de Nero, Sêneca escreve a um amigo mais jovem sobre o tempo, a amizade, o medo, a riqueza e a arte de viver bem. As cento e vinte e quatro cartas do filósofo estoico, em português claro e atual, com um título em cada carta, notas, ilustrações e posfácio.",
-   "arquivo": "livros/cartas-a-lucilio-v1.fovea",
+   "arquivo": "livros/cartas-a-lucilio-v2.fovea",
    "capa": "capas/cartas-a-lucilio.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-30",
-   "tamanho": 2068354
+   "tamanho": 2068390
   },
   {
    "id": "etica-a-nicomaco",
