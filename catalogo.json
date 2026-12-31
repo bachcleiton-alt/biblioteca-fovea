@@ -121,6 +121,21 @@
    "tamanho": 1839986
   },
   {
+   "id": "historias-1",
+   "titulo": "Histórias I",
+   "subtitulo": "Livros I a III",
+   "autor": "Heródoto",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Texto grego editado por A. D. Godley (Biblioteca Perseus, Universidade Tufts); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "História",
+   "sinopse": "A investigação do pai da história. Primeiro de três volumes: Creso e Sólon, o nascimento e a morte de Ciro, a Babilônia, o Egito do Nilo e das pirâmides, a loucura de Cambises, o anel de Polícrates, o debate sobre as formas de governo e a subida de Dario, em tradução integral, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
+   "arquivo": "livros/historias-1-v1.fovea",
+   "capa": "capas/historias-1.jpg",
+   "versao": 1,
+   "desde": "2026-12-31",
+   "tamanho": 1959863
+  },
+  {
    "id": "minha-formacao",
    "titulo": "Minha Formação",
    "subtitulo": "",
