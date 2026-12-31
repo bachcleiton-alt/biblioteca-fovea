@@ -177,11 +177,11 @@
    "edicao": "Texto grego de Bernadotte Perrin (Loeb, 1914); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "Os homens que fundaram Atenas e Roma e lhes deram leis, contados pelo mais lido dos biógrafos antigos. Primeiro de três volumes: Teseu e Rômulo, Licurgo e Numa, Sólon e Publícola, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/vidas-paralelas-1-v2.fovea",
+   "arquivo": "livros/vidas-paralelas-1-v3.fovea",
    "capa": "capas/vidas-paralelas-1.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-30",
-   "tamanho": 1992761
+   "tamanho": 1992763
   },
   {
    "id": "vidas-paralelas-2",
@@ -192,9 +192,9 @@
    "edicao": "Texto grego de Bernadotte Perrin (Loeb, 1914-1916); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "Quatro homens que salvaram a pátria e foram mal pagos por ela. Segundo de três volumes: Temístocles e Camilo, Péricles e Fábio Máximo, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/vidas-paralelas-2-v2.fovea",
+   "arquivo": "livros/vidas-paralelas-2-v3.fovea",
    "capa": "capas/vidas-paralelas-2.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-30",
    "tamanho": 1543229
   },
@@ -207,11 +207,11 @@
    "edicao": "Texto grego de Bernadotte Perrin (Loeb, 1919); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "Dois conquistadores e dois oradores, na glória e na queda. Último de três volumes: Alexandre e César, Demóstenes e Cícero, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/vidas-paralelas-3-v1.fovea",
+   "arquivo": "livros/vidas-paralelas-3-v2.fovea",
    "capa": "capas/vidas-paralelas-3.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-31",
-   "tamanho": 1641846
+   "tamanho": 1641685
   },
   {
    "id": "apologia-pro-vita-sua",
