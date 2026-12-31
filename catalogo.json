@@ -1394,6 +1394,21 @@
    "tamanho": 1786732
   },
   {
+   "id": "meditacoes",
+   "titulo": "Meditações",
+   "subtitulo": "Tradução do grego",
+   "autor": "Marco Aurélio",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Texto grego de Jan Hendrik Leopold (Oxford, 1908); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "Filosofia",
+   "sinopse": "O homem mais poderoso do mundo escreve só para si mesmo, no meio da guerra e da peste, para se lembrar de ser justo, paciente e bom. Os doze livros do imperador estoico, em português claro e atual, com um título em cada pensamento, notas, ilustrações e posfácio.",
+   "arquivo": "livros/meditacoes-v1.fovea",
+   "capa": "capas/meditacoes.jpg",
+   "versao": 1,
+   "desde": "2026-12-30",
+   "tamanho": 1681774
+  },
+  {
    "id": "a-republica",
    "titulo": "A República",
    "subtitulo": "Tradução do grego",
