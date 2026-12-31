@@ -852,21 +852,6 @@
    "tamanho": 2847314
   },
   {
-   "id": "apologia-de-socrates-e-fedon",
-   "titulo": "Apologia de Sócrates e Fédon",
-   "subtitulo": "Tradução do grego",
-   "autor": "Platão",
-   "tradutor": "Cleiton Cassio Bach",
-   "edicao": "Original grego do século IV a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
-   "colecao": "Romance",
-   "sinopse": "Sócrates, aos setenta anos, defende-se diante do tribunal de Atenas e aceita a condenação; na prisão, no último dia, conversa com os amigos sobre a imortalidade da alma. Os dois diálogos de Platão, completos, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/apologia-de-socrates-e-fedon-v2.fovea",
-   "capa": "capas/apologia-de-socrates-e-fedon.jpg",
-   "versao": 2,
-   "desde": "2026-12-30",
-   "tamanho": 1496745
-  },
-  {
    "id": "caminho-para-roma",
    "titulo": "O Caminho para Roma",
    "subtitulo": "",
@@ -1319,21 +1304,6 @@
    "tamanho": 1376867
   },
   {
-   "id": "a-republica",
-   "titulo": "A República",
-   "subtitulo": "Tradução do grego",
-   "autor": "Platão",
-   "tradutor": "Cleiton Cassio Bach",
-   "edicao": "Original grego do século IV a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
-   "colecao": "Romance",
-   "sinopse": "O que é a justiça, e vale a pena ser justo? Para responder, Sócrates e os amigos constroem em palavras uma cidade inteira. No caminho estão o anel de Giges, a alegoria da caverna e o mito de Er. Os dez livros de Platão, completos, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/a-republica-v2.fovea",
-   "capa": "capas/a-republica.jpg",
-   "versao": 2,
-   "desde": "2026-12-30",
-   "tamanho": 1943341
-  },
-  {
    "id": "ressurreicao",
    "titulo": "Ressurreição",
    "subtitulo": "Romance",
@@ -1392,6 +1362,51 @@
    "versao": 1,
    "desde": "2026-12-27",
    "tamanho": 2058458
+  },
+  {
+   "id": "apologia-de-socrates-e-fedon",
+   "titulo": "Apologia de Sócrates e Fédon",
+   "subtitulo": "Tradução do grego",
+   "autor": "Platão",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Original grego do século IV a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "Filosofia",
+   "sinopse": "Sócrates, aos setenta anos, defende-se diante do tribunal de Atenas e aceita a condenação; na prisão, no último dia, conversa com os amigos sobre a imortalidade da alma. Os dois diálogos de Platão, completos, em português claro e atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/apologia-de-socrates-e-fedon-v2.fovea",
+   "capa": "capas/apologia-de-socrates-e-fedon.jpg",
+   "versao": 2,
+   "desde": "2026-12-30",
+   "tamanho": 1496745
+  },
+  {
+   "id": "etica-a-nicomaco",
+   "titulo": "Ética a Nicômaco",
+   "subtitulo": "Tradução do grego",
+   "autor": "Aristóteles",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Texto grego de Ingram Bywater (Oxford, 1894); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "Filosofia",
+   "sinopse": "Para que vivemos, e em que consiste a felicidade? Aristóteles responde com paciência e bom senso: na vida segundo a virtude, que se aprende praticando. No caminho estão a coragem, a justiça, a prudência, o prazer e a amizade. Os dez livros, em português claro e atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/etica-a-nicomaco-v1.fovea",
+   "capa": "capas/etica-a-nicomaco.jpg",
+   "versao": 1,
+   "desde": "2026-12-30",
+   "tamanho": 1786669
+  },
+  {
+   "id": "a-republica",
+   "titulo": "A República",
+   "subtitulo": "Tradução do grego",
+   "autor": "Platão",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Original grego do século IV a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "Filosofia",
+   "sinopse": "O que é a justiça, e vale a pena ser justo? Para responder, Sócrates e os amigos constroem em palavras uma cidade inteira. No caminho estão o anel de Giges, a alegoria da caverna e o mito de Er. Os dez livros de Platão, completos, em português claro e atual, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/a-republica-v2.fovea",
+   "capa": "capas/a-republica.jpg",
+   "versao": 2,
+   "desde": "2026-12-30",
+   "tamanho": 1943341
   }
  ]
 }
