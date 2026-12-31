@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30",
+ "atualizado": "2026-12-31",
  "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
  "criterio": "downloads nos últimos 30 dias; empate pelo total",
  "livros": [
@@ -13,37 +13,37 @@
    "posicao": 1
   },
   {
+   "id": "evolucao-da-medicina-moderna",
+   "titulo": "A Evolução da Medicina Moderna",
+   "colecao": "Medicina",
+   "semana": 3,
+   "mes": 15,
+   "total": 15,
+   "posicao": 2
+  },
+  {
    "id": "dor",
    "titulo": "Dor, Fé e Glória",
    "colecao": "Autorais Fóvea",
    "semana": 5,
-   "mes": 12,
-   "total": 12,
-   "posicao": 2
+   "mes": 14,
+   "total": 14,
+   "posicao": 3
   },
   {
-   "id": "evolucao-da-medicina-moderna",
-   "titulo": "A Evolução da Medicina Moderna",
-   "colecao": "Medicina",
-   "semana": 7,
+   "id": "pelas-selvas-do-brasil",
+   "titulo": "Pelas Selvas do Brasil",
+   "colecao": "História",
+   "semana": 3,
    "mes": 10,
    "total": 10,
-   "posicao": 3
+   "posicao": 4
   },
   {
    "id": "vida-de-nosso-senhor-1",
    "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 1",
    "colecao": "Cristianismo",
-   "semana": 6,
-   "mes": 9,
-   "total": 9,
-   "posicao": 4
-  },
-  {
-   "id": "vida-de-nosso-senhor-2",
-   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 2",
-   "colecao": "Cristianismo",
-   "semana": 6,
+   "semana": 3,
    "mes": 9,
    "total": 9,
    "posicao": 5
@@ -52,7 +52,7 @@
    "id": "compendio-dottrina-cristiana",
    "titulo": "Compendio della Dottrina Cristiana",
    "colecao": "Cristianismo",
-   "semana": 3,
+   "semana": 0,
    "mes": 8,
    "total": 8,
    "posicao": 6
@@ -61,25 +61,25 @@
    "id": "medicina",
    "titulo": "Medicina e Fé",
    "colecao": "Autorais Fóvea",
-   "semana": 3,
+   "semana": 0,
    "mes": 8,
    "total": 8,
    "posicao": 7
   },
   {
-   "id": "pelas-selvas-do-brasil",
-   "titulo": "Pelas Selvas do Brasil",
-   "colecao": "História",
-   "semana": 0,
-   "mes": 7,
-   "total": 7,
+   "id": "vida-de-nosso-senhor-2",
+   "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 2",
+   "colecao": "Cristianismo",
+   "semana": 6,
+   "mes": 6,
+   "total": 6,
    "posicao": 8
   },
   {
    "id": "o-homem-eterno",
    "titulo": "O Homem Eterno",
    "colecao": "Cristianismo",
-   "semana": 3,
+   "semana": 0,
    "mes": 6,
    "total": 6,
    "posicao": 9
@@ -166,9 +166,27 @@
    "posicao": null
   },
   {
+   "id": "a-republica",
+   "titulo": "A República",
+   "colecao": "Filosofia",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "virgindade-perpetua-de-maria",
    "titulo": "A Virgindade Perpétua de Maria",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "apologia-de-socrates-e-fedon",
+   "titulo": "Apologia de Sócrates e Fédon",
+   "colecao": "Filosofia",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -196,6 +214,15 @@
    "id": "grandes-heresias",
    "titulo": "As Grandes Heresias",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "cartas-a-lucilio",
+   "titulo": "Cartas a Lucílio",
+   "colecao": "Filosofia",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -274,8 +301,44 @@
    "posicao": null
   },
   {
+   "id": "divina-comedia-1",
+   "titulo": "Divina Comédia I: Inferno",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "divina-comedia-2",
+   "titulo": "Divina Comédia II: Purgatório",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "divina-comedia-3",
+   "titulo": "Divina Comédia III: Paraíso",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "dom-casmurro",
    "titulo": "Dom Casmurro",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "eneida",
+   "titulo": "Eneida",
    "colecao": "Romance",
    "semana": 0,
    "mes": 0,
@@ -328,6 +391,33 @@
    "posicao": null
   },
   {
+   "id": "historia-da-guerra-do-peloponeso-1",
+   "titulo": "História da Guerra do Peloponeso I",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "historia-da-guerra-do-peloponeso-3",
+   "titulo": "História da Guerra do Peloponeso III",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "historia-da-guerra-do-peloponeso-4",
+   "titulo": "História da Guerra do Peloponeso IV",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "historia-de-uma-alma",
    "titulo": "História de uma Alma",
    "colecao": "Cristianismo",
@@ -364,6 +454,24 @@
    "posicao": null
   },
   {
+   "id": "iliada",
+   "titulo": "Ilíada",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "introducao-a-historia-da-medicina",
+   "titulo": "Introdução à História da Medicina",
+   "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "introducao-a-vida-devota",
    "titulo": "Introdução à Vida Devota",
    "colecao": "Cristianismo",
@@ -382,6 +490,15 @@
    "posicao": null
   },
   {
+   "id": "meditacoes",
+   "titulo": "Meditações",
+   "colecao": "Filosofia",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "memorial-de-aires",
    "titulo": "Memorial de Aires",
    "colecao": "Romance",
@@ -393,6 +510,15 @@
   {
    "id": "memorias-postumas-de-bras-cubas",
    "titulo": "Memórias Póstumas de Brás Cubas",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "metamorfoses",
+   "titulo": "Metamorfoses",
    "colecao": "Romance",
    "semana": 0,
    "mes": 0,
@@ -436,6 +562,15 @@
    "posicao": null
   },
   {
+   "id": "o-poeta-que-morreu-de-amor",
+   "titulo": "O poeta que morreu de amor",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "o-que-ha-de-errado",
    "titulo": "O que há de errado com o mundo",
    "colecao": "Cristianismo",
@@ -445,9 +580,27 @@
    "posicao": null
   },
   {
+   "id": "odisseia",
+   "titulo": "Odisseia",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "ortodoxia",
    "titulo": "Ortodoxia",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "orestia",
+   "titulo": "Oréstia",
+   "colecao": "Romance",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -465,6 +618,15 @@
   {
    "id": "os-irmaos-karamazov",
    "titulo": "Os Irmãos Karamázov",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "os-lusiadas",
+   "titulo": "Os Lusíadas",
    "colecao": "Romance",
    "semana": 0,
    "mes": 0,
@@ -697,9 +859,54 @@
    "posicao": null
   },
   {
+   "id": "vidas-paralelas-1",
+   "titulo": "Vidas Paralelas I",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "vidas-paralelas-2",
+   "titulo": "Vidas Paralelas II",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "vidas-paralelas-3",
+   "titulo": "Vidas Paralelas III",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "varias-historias",
    "titulo": "Várias Histórias",
    "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "edipo-rei-e-antigona",
+   "titulo": "Édipo Rei e Antígona",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "etica-a-nicomaco",
+   "titulo": "Ética a Nicômaco",
+   "colecao": "Filosofia",
    "semana": 0,
    "mes": 0,
    "total": 0,
