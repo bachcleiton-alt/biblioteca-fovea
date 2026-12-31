@@ -1432,11 +1432,11 @@
    "edicao": "Original grego do século IV a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "Sócrates, aos setenta anos, defende-se diante do tribunal de Atenas e aceita a condenação; na prisão, no último dia, conversa com os amigos sobre a imortalidade da alma. Os dois diálogos de Platão, completos, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/apologia-de-socrates-e-fedon-v4.fovea",
+   "arquivo": "livros/apologia-de-socrates-e-fedon-v5.fovea",
    "capa": "capas/apologia-de-socrates-e-fedon.jpg",
-   "versao": 4,
+   "versao": 5,
    "desde": "2026-12-30",
-   "tamanho": 1583184
+   "tamanho": 1624472
   },
   {
    "id": "cartas-a-lucilio",
@@ -1447,11 +1447,11 @@
    "edicao": "Texto latino de Richard M. Gummere (Loeb, 1917-1925); tradução do latim, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "Nos últimos anos de vida, afastado da corte de Nero, Sêneca escreve a um amigo mais jovem sobre o tempo, a amizade, o medo, a riqueza e a arte de viver bem. As cento e vinte e quatro cartas do filósofo estoico, em português claro e atual, com um título em cada carta, notas, ilustrações e posfácio.",
-   "arquivo": "livros/cartas-a-lucilio-v3.fovea",
+   "arquivo": "livros/cartas-a-lucilio-v4.fovea",
    "capa": "capas/cartas-a-lucilio.jpg",
-   "versao": 3,
+   "versao": 4,
    "desde": "2026-12-30",
-   "tamanho": 2166681
+   "tamanho": 2164369
   },
   {
    "id": "etica-a-nicomaco",
@@ -1462,11 +1462,11 @@
    "edicao": "Texto grego de Ingram Bywater (Oxford, 1894); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "Para que vivemos, e em que consiste a felicidade? Aristóteles responde com paciência e bom senso: na vida segundo a virtude, que se aprende praticando. No caminho estão a coragem, a justiça, a prudência, o prazer e a amizade. Os dez livros, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/etica-a-nicomaco-v3.fovea",
+   "arquivo": "livros/etica-a-nicomaco-v4.fovea",
    "capa": "capas/etica-a-nicomaco.jpg",
-   "versao": 3,
+   "versao": 4,
    "desde": "2026-12-30",
-   "tamanho": 1864729
+   "tamanho": 1896082
   },
   {
    "id": "meditacoes",
@@ -1477,11 +1477,11 @@
    "edicao": "Texto grego de Jan Hendrik Leopold (Oxford, 1908); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "O homem mais poderoso do mundo escreve só para si mesmo, no meio da guerra e da peste, para se lembrar de ser justo, paciente e bom. Os doze livros do imperador estoico, em português claro e atual, com um título em cada pensamento, notas, ilustrações e posfácio.",
-   "arquivo": "livros/meditacoes-v3.fovea",
+   "arquivo": "livros/meditacoes-v4.fovea",
    "capa": "capas/meditacoes.jpg",
-   "versao": 3,
+   "versao": 4,
    "desde": "2026-12-30",
-   "tamanho": 1781738
+   "tamanho": 1830406
   },
   {
    "id": "a-republica",
@@ -1492,11 +1492,11 @@
    "edicao": "Original grego do século IV a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "O que é a justiça, e vale a pena ser justo? Para responder, Sócrates e os amigos constroem em palavras uma cidade inteira. No caminho estão o anel de Giges, a alegoria da caverna e o mito de Er. Os dez livros de Platão, completos, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/a-republica-v4.fovea",
+   "arquivo": "livros/a-republica-v5.fovea",
    "capa": "capas/a-republica.jpg",
-   "versao": 4,
+   "versao": 5,
    "desde": "2026-12-30",
-   "tamanho": 2002705
+   "tamanho": 2061914
   }
  ]
 }
