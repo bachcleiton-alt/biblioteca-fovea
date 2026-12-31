@@ -192,11 +192,11 @@
    "edicao": "Texto grego de Bernadotte Perrin (Loeb, 1914-1916); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "Quatro homens que salvaram a pátria e foram mal pagos por ela. Segundo de três volumes: Temístocles e Camilo, Péricles e Fábio Máximo, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/vidas-paralelas-2-v1.fovea",
+   "arquivo": "livros/vidas-paralelas-2-v2.fovea",
    "capa": "capas/vidas-paralelas-2.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-30",
-   "tamanho": 1543345
+   "tamanho": 1543229
   },
   {
    "id": "apologia-pro-vita-sua",
