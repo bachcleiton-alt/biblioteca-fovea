@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "editora": "Fóvea Editorial",
- "atualizado": "2026-12-30",
+ "atualizado": "2026-12-31",
  "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
  "livros": [
   {
@@ -197,6 +197,21 @@
    "versao": 2,
    "desde": "2026-12-30",
    "tamanho": 1543229
+  },
+  {
+   "id": "vidas-paralelas-3",
+   "titulo": "Vidas Paralelas III",
+   "subtitulo": "Alexandre, César, Demóstenes, Cícero",
+   "autor": "Plutarco",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Texto grego de Bernadotte Perrin (Loeb, 1919); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "História",
+   "sinopse": "Dois conquistadores e dois oradores, na glória e na queda. Último de três volumes: Alexandre e César, Demóstenes e Cícero, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
+   "arquivo": "livros/vidas-paralelas-3-v1.fovea",
+   "capa": "capas/vidas-paralelas-3.jpg",
+   "versao": 1,
+   "desde": "2026-12-31",
+   "tamanho": 1641846
   },
   {
    "id": "apologia-pro-vita-sua",
