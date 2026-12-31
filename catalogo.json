@@ -980,11 +980,11 @@
    "edicao": "Original grego do século V a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Romance",
    "sinopse": "Um rei procura o culpado da peste que castiga Tebas e descobre que o culpado é ele mesmo; uma moça desobedece à lei da cidade para enterrar o irmão. As duas tragédias mais famosas de Sófocles, completas, em forma de peça e em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/edipo-rei-e-antigona-v2.fovea",
+   "arquivo": "livros/edipo-rei-e-antigona-v3.fovea",
    "capa": "capas/edipo-rei-e-antigona.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-30",
-   "tamanho": 1534606
+   "tamanho": 1534604
   },
   {
    "id": "eneida",
@@ -1205,11 +1205,11 @@
    "edicao": "Original grego de 458 a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Romance",
    "sinopse": "Agamêmnon volta de Troia e é morto pela mulher; o filho, Orestes, vinga o pai; e as Fúrias o perseguem até o julgamento em Atenas, onde a justiça toma o lugar da vingança. A única trilogia grega que chegou inteira até nós, em forma de peça e em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/orestia-v1.fovea",
+   "arquivo": "livros/orestia-v2.fovea",
    "capa": "capas/orestia.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-30",
-   "tamanho": 1871494
+   "tamanho": 1871492
   },
   {
    "id": "paginas-recolhidas",
@@ -1372,11 +1372,11 @@
    "edicao": "Original grego do século IV a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "Sócrates, aos setenta anos, defende-se diante do tribunal de Atenas e aceita a condenação; na prisão, no último dia, conversa com os amigos sobre a imortalidade da alma. Os dois diálogos de Platão, completos, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/apologia-de-socrates-e-fedon-v2.fovea",
+   "arquivo": "livros/apologia-de-socrates-e-fedon-v3.fovea",
    "capa": "capas/apologia-de-socrates-e-fedon.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-30",
-   "tamanho": 1496745
+   "tamanho": 1496742
   },
   {
    "id": "etica-a-nicomaco",
@@ -1387,11 +1387,11 @@
    "edicao": "Texto grego de Ingram Bywater (Oxford, 1894); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "Para que vivemos, e em que consiste a felicidade? Aristóteles responde com paciência e bom senso: na vida segundo a virtude, que se aprende praticando. No caminho estão a coragem, a justiça, a prudência, o prazer e a amizade. Os dez livros, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/etica-a-nicomaco-v1.fovea",
+   "arquivo": "livros/etica-a-nicomaco-v2.fovea",
    "capa": "capas/etica-a-nicomaco.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-30",
-   "tamanho": 1786669
+   "tamanho": 1786732
   },
   {
    "id": "a-republica",
@@ -1402,11 +1402,11 @@
    "edicao": "Original grego do século IV a.C.; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "O que é a justiça, e vale a pena ser justo? Para responder, Sócrates e os amigos constroem em palavras uma cidade inteira. No caminho estão o anel de Giges, a alegoria da caverna e o mito de Er. Os dez livros de Platão, completos, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/a-republica-v2.fovea",
+   "arquivo": "livros/a-republica-v3.fovea",
    "capa": "capas/a-republica.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-30",
-   "tamanho": 1943341
+   "tamanho": 1943330
   }
  ]
 }
