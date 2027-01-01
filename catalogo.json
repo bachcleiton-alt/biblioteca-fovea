@@ -39,11 +39,11 @@
    "edicao": "Texto latino editado por C. D. Fisher (Oxford), na Biblioteca Perseus, da Universidade Tufts; tradução do latim, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "O maior historiador de Roma conta o principado de Tibério, da morte de Augusto à do próprio imperador: as revoltas das legiões, Germânico além do Reno e a sua morte em Antioquia, o processo de Pisão, a ascensão de Sejano e a retirada para Capri. Primeiro de dois volumes, em tradução integral do que se conservou, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/anais-1-v1.fovea",
+   "arquivo": "livros/anais-1-v2.fovea",
    "capa": "capas/anais-1.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-31",
-   "tamanho": 2114540
+   "tamanho": 2115169
   },
   {
    "id": "crise-da-nossa-civilizacao",
@@ -159,11 +159,11 @@
    "edicao": "Texto grego editado por A. D. Godley (Biblioteca Perseus, Universidade Tufts); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "Terceiro e último volume da investigação de Heródoto: a grande invasão de Xerxes, a ponte sobre o Helesponto, Leônidas nas Termópilas, a tomada de Atenas, a vitória de Salamina e a fuga do rei, e por fim Plateias e Mícale, que livraram a Grécia. Tradução integral, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/historias-3-v1.fovea",
+   "arquivo": "livros/historias-3-v2.fovea",
    "capa": "capas/historias-3.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-31",
-   "tamanho": 2106569
+   "tamanho": 2106428
   },
   {
    "id": "minha-formacao",
@@ -995,11 +995,11 @@
    "edicao": "Original de 1917; texto integral em ortografia atual, com apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "Medicina",
    "sinopse": "Em 1917, um dos grandes médicos do Brasil defendeu que a Amazônia não é amaldiçoada pelo clima: é doente, e a doença tem remédio. A malária, o beribéri e as leishmanioses, a Estrada de Ferro Madeira-Mamoré, o Hospital da Candelária, em Porto Velho, e a campanha pela quinina oficial, em texto integral, com notas e ilustrações.",
-   "arquivo": "livros/o-problema-sanitario-da-amazonia-v1.fovea",
+   "arquivo": "livros/o-problema-sanitario-da-amazonia-v2.fovea",
    "capa": "capas/o-problema-sanitario-da-amazonia.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-31",
-   "tamanho": 1199825
+   "tamanho": 1200411
   },
   {
    "id": "religio-medici",
