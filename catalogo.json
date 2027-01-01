@@ -1190,11 +1190,11 @@
    "edicao": "Texto espanhol de 1605, no Projeto Gutenberg (eBook nº 2000); tradução do espanhol, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Segundo de quatro volumes, com o fim da Primeira parte. Numa venda da Mancha encontram-se Doroteia, Cardênio, Luscinda e Dom Fernando, lê-se a novela do Curioso impertinente e o Cativo conta a fuga de Argel com Zoraida, enquanto Dom Quixote combate odres de vinho e acaba levado para casa numa jaula. Tradução integral, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/dom-quixote-2-v2.fovea",
+   "arquivo": "livros/dom-quixote-2-v3.fovea",
    "capa": "capas/dom-quixote-2.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2027-01-01",
-   "tamanho": 3921861
+   "tamanho": 3921886
   },
   {
    "id": "edipo-rei-e-antigona",
