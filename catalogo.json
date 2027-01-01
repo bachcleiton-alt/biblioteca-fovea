@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "editora": "Fóvea Editorial",
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
  "livros": [
   {
@@ -164,6 +164,21 @@
    "versao": 2,
    "desde": "2026-12-31",
    "tamanho": 1960564
+  },
+  {
+   "id": "historias-2",
+   "titulo": "Histórias II",
+   "subtitulo": "Livros IV a VI",
+   "autor": "Heródoto",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Texto grego editado por A. D. Godley (Biblioteca Perseus, Universidade Tufts); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
+   "colecao": "História",
+   "sinopse": "Segundo de três volumes da investigação de Heródoto: Dario contra os citas, que vencem sem dar batalha, a fundação de Cirene e os povos da Líbia, a revolta da Jônia e a queda de Mileto, Atenas livre dos tiranos, os reis de Esparta e a batalha de Maratona. Tradução integral, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
+   "arquivo": "livros/historias-2-v1.fovea",
+   "capa": "capas/historias-2.jpg",
+   "versao": 1,
+   "desde": "2027-01-01",
+   "tamanho": 2017483
   },
   {
    "id": "historias-3",
