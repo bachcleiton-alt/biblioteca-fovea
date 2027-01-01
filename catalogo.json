@@ -1310,11 +1310,11 @@
    "edicao": "Texto alemão de 1832, no Projeto Gutenberg (eBook nº 2230); tradução do alemão, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Fausto na corte de um imperador falido, na Grécia das lendas à procura de Helena de Troia, na guerra e na conquista de terras ao mar, até a morte, quando os anjos disputam a sua alma ao demônio e Margarida intercede por ele. Os cinco atos da segunda parte, em prosa clara e em forma de peça, com notas católicas, ilustrações e posfácio.",
-   "arquivo": "livros/fausto-2-v2.fovea",
+   "arquivo": "livros/fausto-2-v3.fovea",
    "capa": "capas/fausto-2.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2027-01-01",
-   "tamanho": 3537033
+   "tamanho": 3537321
   },
   {
    "id": "hamlet",
