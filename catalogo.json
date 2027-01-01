@@ -1520,11 +1520,11 @@
    "edicao": "Texto italiano da edição definitiva (1840-1842), no Projeto Gutenberg (eBook nº 45334); tradução do italiano, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Primeiro de três volumes do grande romance católico da Itália. Na Lombardia de 1628, Renzo e Lucia vão casar-se, mas um fidalgo prepotente cobiça a moça e manda ameaçar o cura da aldeia. Os noivos se separam: ela se abriga num convento de Monza, ele cai no meio do motim do pão, em Milão. Tradução integral, em português claro e atual, com notas católicas, ilustrações e posfácio.",
-   "arquivo": "livros/os-noivos-1-v1.fovea",
+   "arquivo": "livros/os-noivos-1-v2.fovea",
    "capa": "capas/os-noivos-1.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 2627385
+   "tamanho": 2628119
   },
   {
    "id": "os-noivos-2",
@@ -1535,11 +1535,11 @@
    "edicao": "Texto italiano da edição definitiva (1840-1842), no Projeto Gutenberg (eBook nº 45334); tradução do italiano, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Segundo de três volumes. Lucia é raptada e levada ao castelo do Inominado, e a súplica dela abre uma ferida na consciência daquele homem terrível, que vai ao encontro do cardeal Federico Borromeo. Depois vêm o voto de Lucia, a fome em Milão e a descida dos lansquenetes. Tradução integral, em português claro e atual, com notas católicas, ilustrações e posfácio.",
-   "arquivo": "livros/os-noivos-2-v1.fovea",
+   "arquivo": "livros/os-noivos-2-v2.fovea",
    "capa": "capas/os-noivos-2.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 2711156
+   "tamanho": 2712295
   },
   {
    "id": "os-noivos-3",
@@ -1550,11 +1550,11 @@
    "edicao": "Texto italiano da edição definitiva (1840-1842), no Projeto Gutenberg (eBook nº 45334); tradução do italiano, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Último de três volumes, o da peste de 1630. Renzo volta a Milão à procura de Lucia, atravessa a cidade deserta e chega ao lazareto, onde frei Cristóvão lhe ensina a perdoar o inimigo moribundo. Tradução integral, em português claro e atual, com notas católicas, ilustrações e posfácio.",
-   "arquivo": "livros/os-noivos-3-v1.fovea",
+   "arquivo": "livros/os-noivos-3-v2.fovea",
    "capa": "capas/os-noivos-3.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 3750281
+   "tamanho": 3751031
   },
   {
    "id": "odisseia",
