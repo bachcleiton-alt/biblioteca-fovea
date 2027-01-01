@@ -39,11 +39,11 @@
    "edicao": "Texto latino editado por C. D. Fisher (Oxford), na Biblioteca Perseus, da Universidade Tufts; tradução do latim, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "O maior historiador de Roma conta o principado de Tibério, da morte de Augusto à do próprio imperador: as revoltas das legiões, Germânico além do Reno e a sua morte em Antioquia, o processo de Pisão, a ascensão de Sejano e a retirada para Capri. Primeiro de dois volumes, em tradução integral do que se conservou, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/anais-1-v2.fovea",
+   "arquivo": "livros/anais-1-v3.fovea",
    "capa": "capas/anais-1.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-31",
-   "tamanho": 2115169
+   "tamanho": 2115196
   },
   {
    "id": "anais-2",
@@ -54,11 +54,11 @@
    "edicao": "Texto latino editado por C. D. Fisher (Oxford), na Biblioteca Perseus, da Universidade Tufts; tradução do latim, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "Tácito conta os anos de Cláudio e de Nero: a queda de Messalina, o veneno de Agripina e a morte dela por ordem do filho, a revolta de Boudica na Britânia, o grande incêndio de Roma e a perseguição aos cristãos, a conjuração de Pisão e as mortes de Sêneca, Petrônio e Trásea. Segundo e último volume, em tradução integral do que se conservou, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/anais-2-v1.fovea",
+   "arquivo": "livros/anais-2-v2.fovea",
    "capa": "capas/anais-2.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-31",
-   "tamanho": 2098895
+   "tamanho": 2099581
   },
   {
    "id": "crise-da-nossa-civilizacao",
@@ -159,9 +159,9 @@
    "edicao": "Texto grego editado por A. D. Godley (Biblioteca Perseus, Universidade Tufts); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "A investigação do pai da história. Primeiro de três volumes: Creso e Sólon, o nascimento e a morte de Ciro, a Babilônia, o Egito do Nilo e das pirâmides, a loucura de Cambises, o anel de Polícrates, o debate sobre as formas de governo e a subida de Dario, em tradução integral, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/historias-1-v2.fovea",
+   "arquivo": "livros/historias-1-v3.fovea",
    "capa": "capas/historias-1.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-31",
    "tamanho": 1960564
   },
@@ -174,11 +174,11 @@
    "edicao": "Texto grego editado por A. D. Godley (Biblioteca Perseus, Universidade Tufts); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "Segundo de três volumes da investigação de Heródoto: Dario contra os citas, que vencem sem dar batalha, a fundação de Cirene e os povos da Líbia, a revolta da Jônia e a queda de Mileto, Atenas livre dos tiranos, os reis de Esparta e a batalha de Maratona. Tradução integral, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/historias-2-v1.fovea",
+   "arquivo": "livros/historias-2-v2.fovea",
    "capa": "capas/historias-2.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 2017483
+   "tamanho": 2017044
   },
   {
    "id": "historias-3",
@@ -189,11 +189,11 @@
    "edicao": "Texto grego editado por A. D. Godley (Biblioteca Perseus, Universidade Tufts); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "Terceiro e último volume da investigação de Heródoto: a grande invasão de Xerxes, a ponte sobre o Helesponto, Leônidas nas Termópilas, a tomada de Atenas, a vitória de Salamina e a fuga do rei, e por fim Plateias e Mícale, que livraram a Grécia. Tradução integral, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/historias-3-v2.fovea",
+   "arquivo": "livros/historias-3-v3.fovea",
    "capa": "capas/historias-3.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-31",
-   "tamanho": 2106428
+   "tamanho": 2106439
   },
   {
    "id": "minha-formacao",
