@@ -1,18 +1,18 @@
 # Livros mais procurados da Biblioteca Fóvea
 
-Atualizado em 2026-12-31 (todo dia, sozinho). Números de downloads pelo jsDelivr, sem identificar ninguém. Incluem downloads repetidos (livro apagado e baixado de novo), edições novas enviadas a quem já tem o livro e testes da editora; servem para comparar os livros entre si, não para contar leitores. O jsDelivr leva 1 a 2 dias para registrar.
+Atualizado em 2027-01-01 (todo dia, sozinho). Números de downloads pelo jsDelivr, sem identificar ninguém. Incluem downloads repetidos (livro apagado e baixado de novo), edições novas enviadas a quem já tem o livro e testes da editora; servem para comparar os livros entre si, não para contar leitores. O jsDelivr leva 1 a 2 dias para registrar.
 
 | # | Livro | 7 dias | 30 dias | Total | |
 |--:|---|--:|--:|--:|---|
-| 1 | Aequanimitas <sub>Medicina</sub> | 5 | 19 | 19 | ████████████████████ |
-| 2 | A Evolução da Medicina Moderna <sub>Medicina</sub> | 3 | 15 | 15 | ████████████████ |
-| 3 | Dor, Fé e Glória <sub>Autorais Fóvea</sub> | 5 | 14 | 14 | ███████████████ |
-| 4 | Pelas Selvas do Brasil <sub>História</sub> | 3 | 10 | 10 | ███████████ |
-| 5 | A Vida de Nosso Senhor Jesus Cristo, tomo 1 <sub>Cristianismo</sub> | 3 | 9 | 9 | █████████ |
-| 6 | Compendio della Dottrina Cristiana <sub>Cristianismo</sub> | 0 | 8 | 8 | ████████ |
-| 7 | Medicina e Fé <sub>Autorais Fóvea</sub> | 0 | 8 | 8 | ████████ |
-| 8 | A Vida de Nosso Senhor Jesus Cristo, tomo 2 <sub>Cristianismo</sub> | 6 | 6 | 6 | ██████ |
-| 9 | O Homem Eterno <sub>Cristianismo</sub> | 0 | 6 | 6 | ██████ |
+| 1 | Aequanimitas <sub>Medicina</sub> | 0 | 19 | 19 | ████████████████████ |
+| 2 | Dor, Fé e Glória <sub>Autorais Fóvea</sub> | 5 | 14 | 14 | ███████████████ |
+| 3 | A Evolução da Medicina Moderna <sub>Medicina</sub> | 3 | 12 | 12 | █████████████ |
+| 4 | A Vida de Nosso Senhor Jesus Cristo, tomo 1 <sub>Cristianismo</sub> | 3 | 9 | 9 | █████████ |
+| 5 | Medicina e Fé <sub>Autorais Fóvea</sub> | 0 | 8 | 8 | ████████ |
+| 6 | Pelas Selvas do Brasil <sub>História</sub> | 0 | 7 | 7 | ███████ |
+| 7 | A Vida de Nosso Senhor Jesus Cristo, tomo 2 <sub>Cristianismo</sub> | 6 | 6 | 6 | ██████ |
+| 8 | O Homem Eterno <sub>Cristianismo</sub> | 3 | 6 | 6 | ██████ |
+| 9 | Compendio della Dottrina Cristiana <sub>Cristianismo</sub> | 0 | 5 | 5 | █████ |
 | 10 | Confissões <sub>Cristianismo</sub> | 3 | 3 | 3 | ███ |
 | 11 | Um Estudante do Alabama <sub>Medicina</sub> | 3 | 3 | 3 | ███ |
 |  | A Cidade de Deus <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
@@ -24,6 +24,8 @@ Atualizado em 2026-12-31 (todo dia, sozinho). Números de downloads pelo jsDeliv
 |  | A Mão e a Luva <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | A República <sub>Filosofia</sub> | 0 | 0 | 0 |  |
 |  | A Virgindade Perpétua de Maria <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
+|  | Anais I <sub>História</sub> | 0 | 0 | 0 |  |
+|  | Anais II <sub>História</sub> | 0 | 0 | 0 |  |
 |  | Apologia de Sócrates e Fédon <sub>Filosofia</sub> | 0 | 0 | 0 |  |
 |  | Apologia pro Vita Sua <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | As Glórias de Maria <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
@@ -41,22 +43,34 @@ Atualizado em 2026-12-31 (todo dia, sozinho). Números de downloads pelo jsDeliv
 |  | Divina Comédia II: Purgatório <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Divina Comédia III: Paraíso <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Dom Casmurro <sub>Romance</sub> | 0 | 0 | 0 |  |
+|  | Dom Quixote I <sub>Romance</sub> | 0 | 0 | 0 |  |
+|  | Dom Quixote II <sub>Romance</sub> | 0 | 0 | 0 |  |
+|  | Dom Quixote III <sub>Romance</sub> | 0 | 0 | 0 |  |
+|  | Dom Quixote IV <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Eneida <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Ensaios de História da Medicina <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | Esaú e Jacó <sub>Romance</sub> | 0 | 0 | 0 |  |
+|  | Fausto I <sub>Romance</sub> | 0 | 0 | 0 |  |
+|  | Fausto II <sub>Romance</sub> | 0 | 0 | 0 |  |
+|  | Hamlet <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Helena <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Hereges <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | História Eclesiástica <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | História da Guerra do Peloponeso I <sub>História</sub> | 0 | 0 | 0 |  |
+|  | História da Guerra do Peloponeso II <sub>História</sub> | 0 | 0 | 0 |  |
 |  | História da Guerra do Peloponeso III <sub>História</sub> | 0 | 0 | 0 |  |
 |  | História da Guerra do Peloponeso IV <sub>História</sub> | 0 | 0 | 0 |  |
 |  | História de uma Alma <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
+|  | Histórias I <sub>História</sub> | 0 | 0 | 0 |  |
+|  | Histórias II <sub>História</sub> | 0 | 0 | 0 |  |
+|  | Histórias III <sub>História</sub> | 0 | 0 | 0 |  |
 |  | Histórias da Meia-Noite <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Histórias sem Data <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Iaiá Garcia <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Ilíada <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Introdução à História da Medicina <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | Introdução à Vida Devota <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
+|  | Macbeth <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Medicina, Magia e Religião <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | Meditações <sub>Filosofia</sub> | 0 | 0 | 0 |  |
 |  | Memorial de Aires <sub>Romance</sub> | 0 | 0 | 0 |  |
@@ -67,6 +81,7 @@ Atualizado em 2026-12-31 (todo dia, sozinho). Números de downloads pelo jsDeliv
 |  | O Senhor do Mundo <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | O Século XIII, o Maior dos Séculos <sub>História</sub> | 0 | 0 | 0 |  |
 |  | O poeta que morreu de amor <sub>História</sub> | 0 | 0 | 0 |  |
+|  | O problema sanitário da Amazônia <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | O que há de errado com o mundo <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | Odisseia <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Ortodoxia <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
@@ -77,10 +92,13 @@ Atualizado em 2026-12-31 (todo dia, sozinho). Números de downloads pelo jsDeliv
 |  | Os Papas e a Ciência <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | Os Sertões <sub>História</sub> | 0 | 0 | 0 |  |
 |  | Papéis Avulsos <sub>Romance</sub> | 0 | 0 | 0 |  |
+|  | Paraíso Perdido <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Pensamentos <sub>Cristianismo</sub> | 0 | 0 | 0 |  |
 |  | Páginas Recolhidas <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Quincas Borba <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Quo Vadis <sub>Romance</sub> | 0 | 0 | 0 |  |
+|  | Recordações de uma expedição malfadada <sub>História</sub> | 0 | 0 | 0 |  |
+|  | Rei Lear <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Religio Medici <sub>Medicina</sub> | 0 | 0 | 0 |  |
 |  | Relíquias de Casa Velha <sub>Romance</sub> | 0 | 0 | 0 |  |
 |  | Ressurreição <sub>Romance</sub> | 0 | 0 | 0 |  |
@@ -110,6 +128,6 @@ Atualizado em 2026-12-31 (todo dia, sozinho). Números de downloads pelo jsDeliv
 
 | Mês | Downloads | |
 |---|--:|---|
-| dez/2026 | 101 | ████████████████████ |
+| dez/2026 | 92 | ████████████████████ |
 
 Dados: [ranking.json](../ranking.json) (o que o app lê) e [diario.json](diario.json) (downloads por dia e por livro).

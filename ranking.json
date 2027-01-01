@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
  "criterio": "downloads nos últimos 30 dias; empate pelo total",
  "livros": [
@@ -7,19 +7,10 @@
    "id": "aequanimitas",
    "titulo": "Aequanimitas",
    "colecao": "Medicina",
-   "semana": 5,
+   "semana": 0,
    "mes": 19,
    "total": 19,
    "posicao": 1
-  },
-  {
-   "id": "evolucao-da-medicina-moderna",
-   "titulo": "A Evolução da Medicina Moderna",
-   "colecao": "Medicina",
-   "semana": 3,
-   "mes": 15,
-   "total": 15,
-   "posicao": 2
   },
   {
    "id": "dor",
@@ -28,16 +19,16 @@
    "semana": 5,
    "mes": 14,
    "total": 14,
-   "posicao": 3
+   "posicao": 2
   },
   {
-   "id": "pelas-selvas-do-brasil",
-   "titulo": "Pelas Selvas do Brasil",
-   "colecao": "História",
+   "id": "evolucao-da-medicina-moderna",
+   "titulo": "A Evolução da Medicina Moderna",
+   "colecao": "Medicina",
    "semana": 3,
-   "mes": 10,
-   "total": 10,
-   "posicao": 4
+   "mes": 12,
+   "total": 12,
+   "posicao": 3
   },
   {
    "id": "vida-de-nosso-senhor-1",
@@ -46,16 +37,7 @@
    "semana": 3,
    "mes": 9,
    "total": 9,
-   "posicao": 5
-  },
-  {
-   "id": "compendio-dottrina-cristiana",
-   "titulo": "Compendio della Dottrina Cristiana",
-   "colecao": "Cristianismo",
-   "semana": 0,
-   "mes": 8,
-   "total": 8,
-   "posicao": 6
+   "posicao": 4
   },
   {
    "id": "medicina",
@@ -64,7 +46,16 @@
    "semana": 0,
    "mes": 8,
    "total": 8,
-   "posicao": 7
+   "posicao": 5
+  },
+  {
+   "id": "pelas-selvas-do-brasil",
+   "titulo": "Pelas Selvas do Brasil",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 7,
+   "total": 7,
+   "posicao": 6
   },
   {
    "id": "vida-de-nosso-senhor-2",
@@ -73,15 +64,24 @@
    "semana": 6,
    "mes": 6,
    "total": 6,
-   "posicao": 8
+   "posicao": 7
   },
   {
    "id": "o-homem-eterno",
    "titulo": "O Homem Eterno",
    "colecao": "Cristianismo",
-   "semana": 0,
+   "semana": 3,
    "mes": 6,
    "total": 6,
+   "posicao": 8
+  },
+  {
+   "id": "compendio-dottrina-cristiana",
+   "titulo": "Compendio della Dottrina Cristiana",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 5,
+   "total": 5,
    "posicao": 9
   },
   {
@@ -178,6 +178,24 @@
    "id": "virgindade-perpetua-de-maria",
    "titulo": "A Virgindade Perpétua de Maria",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "anais-1",
+   "titulo": "Anais I",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "anais-2",
+   "titulo": "Anais II",
+   "colecao": "História",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -337,6 +355,42 @@
    "posicao": null
   },
   {
+   "id": "dom-quixote-1",
+   "titulo": "Dom Quixote I",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "dom-quixote-2",
+   "titulo": "Dom Quixote II",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "dom-quixote-3",
+   "titulo": "Dom Quixote III",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "dom-quixote-4",
+   "titulo": "Dom Quixote IV",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "eneida",
    "titulo": "Eneida",
    "colecao": "Romance",
@@ -357,6 +411,33 @@
   {
    "id": "esau-e-jaco",
    "titulo": "Esaú e Jacó",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "fausto-1",
+   "titulo": "Fausto I",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "fausto-2",
+   "titulo": "Fausto II",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "hamlet",
+   "titulo": "Hamlet",
    "colecao": "Romance",
    "semana": 0,
    "mes": 0,
@@ -400,6 +481,15 @@
    "posicao": null
   },
   {
+   "id": "historia-da-guerra-do-peloponeso-2",
+   "titulo": "História da Guerra do Peloponeso II",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "historia-da-guerra-do-peloponeso-3",
    "titulo": "História da Guerra do Peloponeso III",
    "colecao": "História",
@@ -421,6 +511,33 @@
    "id": "historia-de-uma-alma",
    "titulo": "História de uma Alma",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "historias-1",
+   "titulo": "Histórias I",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "historias-2",
+   "titulo": "Histórias II",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "historias-3",
+   "titulo": "Histórias III",
+   "colecao": "História",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -475,6 +592,15 @@
    "id": "introducao-a-vida-devota",
    "titulo": "Introdução à Vida Devota",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "macbeth",
+   "titulo": "Macbeth",
+   "colecao": "Romance",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -571,6 +697,15 @@
    "posicao": null
   },
   {
+   "id": "o-problema-sanitario-da-amazonia",
+   "titulo": "O problema sanitário da Amazônia",
+   "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "o-que-ha-de-errado",
    "titulo": "O que há de errado com o mundo",
    "colecao": "Cristianismo",
@@ -661,6 +796,15 @@
    "posicao": null
   },
   {
+   "id": "paraiso-perdido",
+   "titulo": "Paraíso Perdido",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "pensamentos",
    "titulo": "Pensamentos",
    "colecao": "Cristianismo",
@@ -690,6 +834,24 @@
   {
    "id": "quo-vadis",
    "titulo": "Quo Vadis",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "recordacoes-de-uma-expedicao-malfadada",
+   "titulo": "Recordações de uma expedição malfadada",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "rei-lear",
+   "titulo": "Rei Lear",
    "colecao": "Romance",
    "semana": 0,
    "mes": 0,
