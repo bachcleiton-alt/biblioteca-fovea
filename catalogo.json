@@ -1550,11 +1550,11 @@
    "edicao": "Texto inglês da segunda edição, de 1674, no Projeto Gutenberg; tradução do inglês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Vencido na guerra do céu, Satanás levanta-se do lago de fogo e vai ao Éden perder o homem recém-criado. Os doze livros do grande poema inglês sobre a queda de Adão e Eva e a promessa do Redentor, em prosa clara e atual, com notas católicas, ilustrações e posfácio.",
-   "arquivo": "livros/paraiso-perdido-v2.fovea",
+   "arquivo": "livros/paraiso-perdido-v3.fovea",
    "capa": "capas/paraiso-perdido.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2027-01-01",
-   "tamanho": 3354729
+   "tamanho": 3354789
   },
   {
    "id": "the-path-to-rome",
