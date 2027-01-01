@@ -1287,6 +1287,36 @@
    "tamanho": 1882869
   },
   {
+   "id": "fausto-1",
+   "titulo": "Fausto I",
+   "subtitulo": "Primeira parte da tragédia",
+   "autor": "Johann Wolfgang von Goethe",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Texto alemão de 1808, no Projeto Gutenberg (eBook nº 2229); tradução do alemão, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
+   "colecao": "Romance",
+   "sinopse": "Cansado de um saber que não o sacia, o doutor Fausto faz um pacto com Mefistófeles, e o demônio passa a servi-lo na terra. No seu caminho está Margarida, moça simples e piedosa, que ele seduz e abandona. A primeira parte do grande drama alemão, em prosa clara e em forma de peça, com notas católicas, ilustrações e posfácio.",
+   "arquivo": "livros/fausto-1-v1.fovea",
+   "capa": "capas/fausto-1.jpg",
+   "versao": 1,
+   "desde": "2027-01-01",
+   "tamanho": 3143715
+  },
+  {
+   "id": "fausto-2",
+   "titulo": "Fausto II",
+   "subtitulo": "Segunda parte da tragédia",
+   "autor": "Johann Wolfgang von Goethe",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Texto alemão de 1832, no Projeto Gutenberg (eBook nº 2230); tradução do alemão, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
+   "colecao": "Romance",
+   "sinopse": "Fausto na corte de um imperador falido, na Grécia das lendas à procura de Helena de Troia, na guerra e na conquista de terras ao mar, até a morte, quando os anjos disputam a sua alma ao demônio e Margarida intercede por ele. Os cinco atos da segunda parte, em prosa clara e em forma de peça, com notas católicas, ilustrações e posfácio.",
+   "arquivo": "livros/fausto-2-v1.fovea",
+   "capa": "capas/fausto-2.jpg",
+   "versao": 1,
+   "desde": "2027-01-01",
+   "tamanho": 3535247
+  },
+  {
    "id": "hamlet",
    "titulo": "Hamlet",
    "subtitulo": "Príncipe da Dinamarca",
