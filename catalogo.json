@@ -1175,11 +1175,11 @@
    "edicao": "Texto espanhol de 1605, no Projeto Gutenberg (eBook nº 2000); tradução do espanhol, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Primeiro de quatro volumes. Um fidalgo da Mancha lê tantos livros de cavalaria que perde o juízo, faz-se cavaleiro andante e sai pelo mundo com Sancho Pança: os moinhos de vento, os rebanhos, o elmo de Mambrino, os galeotes, a pastora Marcela e a penitência na Serra Morena. Tradução integral, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/dom-quixote-1-v1.fovea",
+   "arquivo": "livros/dom-quixote-1-v2.fovea",
    "capa": "capas/dom-quixote-1.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 3933384
+   "tamanho": 3933880
   },
   {
    "id": "edipo-rei-e-antigona",
