@@ -250,11 +250,11 @@
    "edicao": "Edição original de J. B. Lippincott (Filadélfia e Londres, 1907); tradução do inglês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "História",
    "sinopse": "A primeira tentativa de construir a Estrada de Ferro Madeira-Mamoré, em 1878 e 1879, contada por um dos engenheiros: o naufrágio do Metropolis, a chegada a Santo Antônio, a primeira locomotiva da Amazônia, as picadas na floresta, a malária, a fome e o colapso da empresa. Tradução integral, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/recordacoes-de-uma-expedicao-malfadada-v1.fovea",
+   "arquivo": "livros/recordacoes-de-uma-expedicao-malfadada-v2.fovea",
    "capa": "capas/recordacoes-de-uma-expedicao-malfadada.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 3452710
+   "tamanho": 3453060
   },
   {
    "id": "rondonia",
@@ -1220,11 +1220,11 @@
    "edicao": "Texto espanhol de 1615, no Projeto Gutenberg (eBook nº 2000); tradução do espanhol, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Terceiro de quatro volumes. Dom Quixote descobre que já existe um livro sobre ele e sai pela terceira vez: Sancho inventa o encantamento de Dulcineia, e vêm o Cavaleiro dos Espelhos, os leões, as bodas de Camacho, a cova de Montesinos, o retábulo de Mestre Pedro e o castelo dos duques. Tradução integral, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/dom-quixote-3-v1.fovea",
+   "arquivo": "livros/dom-quixote-3-v2.fovea",
    "capa": "capas/dom-quixote-3.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 3895615
+   "tamanho": 3896123
   },
   {
    "id": "dom-quixote-4",
@@ -1235,11 +1235,11 @@
    "edicao": "Texto espanhol de 1615, no Projeto Gutenberg (eBook nº 2000); tradução do espanhol, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Último de quatro volumes: o cavalo Clavilenho, os conselhos de Dom Quixote e o governo de Sancho na ínsula Baratária, o bandoleiro Roque Guinart, Barcelona, a derrota diante do Cavaleiro da Branca Lua, a volta à aldeia e a morte cristã de Alonso Quijano, o Bom. Tradução integral, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/dom-quixote-4-v1.fovea",
+   "arquivo": "livros/dom-quixote-4-v2.fovea",
    "capa": "capas/dom-quixote-4.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 3776895
+   "tamanho": 3778162
   },
   {
    "id": "edipo-rei-e-antigona",
@@ -1295,11 +1295,11 @@
    "edicao": "Texto inglês do Projeto Gutenberg (eBook nº 1524); tradução do inglês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "O fantasma do pai revela a Hamlet que foi morto pelo próprio irmão, agora rei e marido da rainha, e pede vingança. Entre a ordem recebida e o ato abre-se um abismo de dúvida, de loucura fingida e de consciência. A peça inteira, em prosa clara e em forma de peça, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/hamlet-v1.fovea",
+   "arquivo": "livros/hamlet-v2.fovea",
    "capa": "capas/hamlet.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 2801572
+   "tamanho": 2801673
   },
   {
    "id": "helena",
@@ -1415,11 +1415,11 @@
    "edicao": "Texto inglês do Projeto Gutenberg (eBook nº 1533); tradução do inglês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Três bruxas saúdam um general vitorioso como futuro rei, e a ambição que já dormia nele acorda. Instigado pela mulher, Macbeth mata o rei, seu hóspede, e de crime em crime vai perdendo o sono, os amigos e a alma. A peça inteira, em prosa clara e em forma de peça, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/macbeth-v1.fovea",
+   "arquivo": "livros/macbeth-v2.fovea",
    "capa": "capas/macbeth.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 2893374
+   "tamanho": 2893495
   },
   {
    "id": "a-mao-e-a-luva",
@@ -1550,11 +1550,11 @@
    "edicao": "Texto inglês da segunda edição, de 1674, no Projeto Gutenberg; tradução do inglês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Vencido na guerra do céu, Satanás levanta-se do lago de fogo e vai ao Éden perder o homem recém-criado. Os doze livros do grande poema inglês sobre a queda de Adão e Eva e a promessa do Redentor, em prosa clara e atual, com notas católicas, ilustrações e posfácio.",
-   "arquivo": "livros/paraiso-perdido-v1.fovea",
+   "arquivo": "livros/paraiso-perdido-v2.fovea",
    "capa": "capas/paraiso-perdido.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 3352348
+   "tamanho": 3354729
   },
   {
    "id": "the-path-to-rome",
@@ -1612,11 +1612,11 @@
    "edicao": "Texto inglês do Projeto Gutenberg (eBook nº 1532); tradução do inglês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "O velho Lear reparte o reino entre as filhas que o lisonjeiam e deserda a única que o ama. Expulso pelas outras, aprende na tempestade, entre um bobo e um louco, o que não soube como rei. A peça inteira, em prosa clara e em forma de peça, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/rei-lear-v1.fovea",
+   "arquivo": "livros/rei-lear-v2.fovea",
    "capa": "capas/rei-lear.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 3164498
+   "tamanho": 3164716
   },
   {
    "id": "reliquias-de-casa-velha",
