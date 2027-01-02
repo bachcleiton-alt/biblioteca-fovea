@@ -1190,11 +1190,11 @@
    "edicao": "Texto espanhol de 1605, no Projeto Gutenberg (eBook nº 2000); tradução do espanhol, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Primeiro de quatro volumes. Um fidalgo da Mancha lê tantos livros de cavalaria que perde o juízo, faz-se cavaleiro andante e sai pelo mundo com Sancho Pança: os moinhos de vento, os rebanhos, o elmo de Mambrino, os galeotes, a pastora Marcela e a penitência na Serra Morena. Tradução integral, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/dom-quixote-1-v2.fovea",
+   "arquivo": "livros/dom-quixote-1-v3.fovea",
    "capa": "capas/dom-quixote-1.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2027-01-01",
-   "tamanho": 3933880
+   "tamanho": 3934110
   },
   {
    "id": "dom-quixote-2",
@@ -1205,11 +1205,11 @@
    "edicao": "Texto espanhol de 1605, no Projeto Gutenberg (eBook nº 2000); tradução do espanhol, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Segundo de quatro volumes, com o fim da Primeira parte. Numa venda da Mancha encontram-se Doroteia, Cardênio, Luscinda e Dom Fernando, lê-se a novela do Curioso impertinente e o Cativo conta a fuga de Argel com Zoraida, enquanto Dom Quixote combate odres de vinho e acaba levado para casa numa jaula. Tradução integral, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/dom-quixote-2-v3.fovea",
+   "arquivo": "livros/dom-quixote-2-v4.fovea",
    "capa": "capas/dom-quixote-2.jpg",
-   "versao": 3,
+   "versao": 4,
    "desde": "2027-01-01",
-   "tamanho": 3921886
+   "tamanho": 3922198
   },
   {
    "id": "dom-quixote-3",
@@ -1220,11 +1220,11 @@
    "edicao": "Texto espanhol de 1615, no Projeto Gutenberg (eBook nº 2000); tradução do espanhol, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Terceiro de quatro volumes. Dom Quixote descobre que já existe um livro sobre ele e sai pela terceira vez: Sancho inventa o encantamento de Dulcineia, e vêm o Cavaleiro dos Espelhos, os leões, as bodas de Camacho, a cova de Montesinos, o retábulo de Mestre Pedro e o castelo dos duques. Tradução integral, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/dom-quixote-3-v2.fovea",
+   "arquivo": "livros/dom-quixote-3-v3.fovea",
    "capa": "capas/dom-quixote-3.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2027-01-01",
-   "tamanho": 3896123
+   "tamanho": 3896254
   },
   {
    "id": "dom-quixote-4",
@@ -1235,11 +1235,11 @@
    "edicao": "Texto espanhol de 1615, no Projeto Gutenberg (eBook nº 2000); tradução do espanhol, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Romance",
    "sinopse": "Último de quatro volumes: o cavalo Clavilenho, os conselhos de Dom Quixote e o governo de Sancho na ínsula Baratária, o bandoleiro Roque Guinart, Barcelona, a derrota diante do Cavaleiro da Branca Lua, a volta à aldeia e a morte cristã de Alonso Quijano, o Bom. Tradução integral, em português claro e atual, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/dom-quixote-4-v2.fovea",
+   "arquivo": "livros/dom-quixote-4-v3.fovea",
    "capa": "capas/dom-quixote-4.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2027-01-01",
-   "tamanho": 3778162
+   "tamanho": 3778129
   },
   {
    "id": "edipo-rei-e-antigona",
