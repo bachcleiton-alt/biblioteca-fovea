@@ -1792,11 +1792,11 @@
    "edicao": "Original latino escrito entre 413 e 426; tradução do latim e notas da Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "Depois do saque de Roma em 410, os pagãos culparam os cristãos. Santo Agostinho responde em 22 livros: mostra que os deuses nunca protegeram Roma e conta a história de duas cidades misturadas desde o começo do mundo, a terrena e a de Deus, da criação dos anjos ao juízo final e à paz eterna dos santos. Tradução completa do latim, em linguagem simples, com notas.",
-   "arquivo": "livros/a-cidade-de-deus-v1.fovea",
+   "arquivo": "livros/a-cidade-de-deus-v2.fovea",
    "capa": "capas/a-cidade-de-deus.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-26",
-   "tamanho": 23913409
+   "tamanho": 24360394
   },
   {
    "id": "consolacao-da-filosofia",
@@ -1807,11 +1807,11 @@
    "edicao": "Original latino (c. 524), traduzido do texto de E. K. Rand (Loeb Classical Library, 1918), conferido com as traduções inglesas de I. T. (1609) e de H. R. James (1897); tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "Escrita na prisão, à espera da morte, a conversa de Boécio com a Filosofia sobre a fortuna, a felicidade, o mal, a providência e a liberdade. Tradução completa do latim, com as prosas e os poemas dos cinco livros, em linguagem simples, com notas.",
-   "arquivo": "livros/consolacao-da-filosofia-v1.fovea",
+   "arquivo": "livros/consolacao-da-filosofia-v2.fovea",
    "capa": "capas/consolacao-da-filosofia.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-26",
-   "tamanho": 1659154
+   "tamanho": 2285743
   },
   {
    "id": "etica-a-nicomaco",
@@ -1852,11 +1852,11 @@
    "edicao": "Original francês (1656-1662; primeira edição, 1670), traduzido da edição de Léon Brunschvicg (Hachette, 1919), conferida com a tradução inglesa de W. F. Trotter; tradução e notas da Fóvea Editorial, 2026",
    "colecao": "Filosofia",
    "sinopse": "As anotações que Pascal deixou para uma grande defesa da fé cristã: 924 fragmentos sobre a grandeza e a miséria do homem, a distração, a aposta, o coração e a razão, Jesus Cristo, as profecias e os milagres. Tradução completa do francês, na ordem de Brunschvicg, em linguagem simples, com notas e posfácio.",
-   "arquivo": "livros/pensamentos-v1.fovea",
+   "arquivo": "livros/pensamentos-v2.fovea",
    "capa": "capas/pensamentos.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2026-12-26",
-   "tamanho": 3088425
+   "tamanho": 3729906
   },
   {
    "id": "a-republica",
