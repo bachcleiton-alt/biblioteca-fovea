@@ -925,6 +925,21 @@
    "tamanho": 3216748
   },
   {
+   "id": "aforismos",
+   "titulo": "Aforismos",
+   "subtitulo": "",
+   "autor": "Hipócrates",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Aforismos, texto grego de Émile Littré (Œuvres complètes d'Hippocrate, vol. 4, Paris, 1844), segundo o Projeto Perseus; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
+   "colecao": "Medicina",
+   "sinopse": "A vida é breve, a arte é longa. As sete seções da obra mais lida da medicina antiga: frases curtas em que os médicos da escola de Hipócrates guardaram o que aprenderam à cabeceira dos doentes. Tradução integral do grego, com notas que dizem o que a medicina sabe hoje, ilustrações e posfácio. É um documento da história da medicina: os tratamentos que descreve não devem ser seguidos.",
+   "arquivo": "livros/aforismos-v1.fovea",
+   "capa": "capas/aforismos.jpg",
+   "versao": 1,
+   "desde": "2027-01-02",
+   "tamanho": 726654
+  },
+  {
    "id": "conselhos-e-ideais",
    "titulo": "Conselhos e Ideais",
    "subtitulo": "Dos escritos de William Osler, reunidos por C. N. B. Camac",
