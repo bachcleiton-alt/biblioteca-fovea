@@ -302,6 +302,21 @@
    "tamanho": 3200246
   },
   {
+   "id": "subindo-o-amazonas-e-o-madeira",
+   "titulo": "Subindo o Amazonas e o Madeira",
+   "subtitulo": "Através da Bolívia e do Peru",
+   "autor": "Edward D. Mathews",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Edição original de Sampson Low, Marston, Searle & Rivington (Londres, 1879), no Projeto Gutenberg (eBook nº 74382); tradução do inglês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
+   "colecao": "História",
+   "sinopse": "Em 1874, o engenheiro residente da Madeira-Mamoré deixa Santo Antônio, sobe de canoa as cachoeiras do Madeira e do Mamoré com remadores índios, atravessa o Beni, Cochabamba, Sucre e Potosí e cruza os Andes até o Pacífico. Tradução integral, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/subindo-o-amazonas-e-o-madeira-v1.fovea",
+   "capa": "capas/subindo-o-amazonas-e-o-madeira.jpg",
+   "versao": 1,
+   "desde": "2027-01-01",
+   "tamanho": 1500818
+  },
+  {
    "id": "through-the-brazilian-wilderness",
    "titulo": "Through the Brazilian Wilderness",
    "subtitulo": "",
