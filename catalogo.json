@@ -196,6 +196,21 @@
    "tamanho": 2106439
   },
   {
+   "id": "a-margem-da-historia",
+   "titulo": "À Margem da História",
+   "subtitulo": "A Amazônia, o continente e o Brasil",
+   "autor": "Euclides da Cunha",
+   "tradutor": "",
+   "edicao": "Primeira edição, Porto, Livraria Chardron, de Lello & Irmão, 1909; texto em ortografia atual, com apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
+   "colecao": "História",
+   "sinopse": "O último livro de Euclides da Cunha, de 1909. A Amazônia dos seringueiros e dos caucheiros, vista na viagem ao Alto Purus; as estradas de ferro do continente, entre elas a Madeira-Mamoré; o rio da Prata e o Pacífico; e a história política do Brasil, da Independência à República. Com notas e posfácio.",
+   "arquivo": "livros/a-margem-da-historia-v1.fovea",
+   "capa": "capas/a-margem-da-historia.jpg",
+   "versao": 1,
+   "desde": "2027-01-02",
+   "tamanho": 349703
+  },
+  {
    "id": "minha-formacao",
    "titulo": "Minha Formação",
    "subtitulo": "",
