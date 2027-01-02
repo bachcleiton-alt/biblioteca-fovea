@@ -1077,6 +1077,21 @@
    "tamanho": 2847314
   },
   {
+   "id": "a-saude-no-rio-madeira",
+   "titulo": "A Saúde no Rio Madeira",
+   "subtitulo": "Dois testemunhos de médicos, 1910 e 1911",
+   "autor": "Oswaldo Cruz e Joaquim Tanajura",
+   "tradutor": "",
+   "edicao": "Originais de 1910 e 1911; textos em ortografia atual, com apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
+   "colecao": "Medicina",
+   "sinopse": "O relatório de Oswaldo Cruz sobre o rio Madeira e as obras da Madeira-Mamoré, de 1910, e o artigo de Joaquim Tanajura sobre Santo Antônio, de 1911: a malária, a água, a comida e a vida de quem morava e trabalhava ali, vistas por dois médicos. Com notas e posfácio.",
+   "arquivo": "livros/a-saude-no-rio-madeira-v1.fovea",
+   "capa": "capas/a-saude-no-rio-madeira.jpg",
+   "versao": 1,
+   "desde": "2027-01-02",
+   "tamanho": 527697
+  },
+  {
    "id": "caminho-para-roma",
    "titulo": "O Caminho para Roma",
    "subtitulo": "",
