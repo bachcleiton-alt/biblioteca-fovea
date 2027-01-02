@@ -424,21 +424,6 @@
    "desde": "2026-12-20"
   },
   {
-   "id": "a-cidade-de-deus",
-   "titulo": "A Cidade de Deus",
-   "subtitulo": "Contra os pagãos",
-   "autor": "Santo Agostinho",
-   "tradutor": "Fóvea Editorial",
-   "edicao": "Original latino escrito entre 413 e 426; tradução do latim e notas da Fóvea Editorial, 2026",
-   "colecao": "Cristianismo",
-   "sinopse": "Depois do saque de Roma em 410, os pagãos culparam os cristãos. Santo Agostinho responde em 22 livros: mostra que os deuses nunca protegeram Roma e conta a história de duas cidades misturadas desde o começo do mundo, a terrena e a de Deus, da criação dos anjos ao juízo final e à paz eterna dos santos. Tradução completa do latim, em linguagem simples, com notas.",
-   "arquivo": "livros/a-cidade-de-deus-v1.fovea",
-   "capa": "capas/a-cidade-de-deus.jpg",
-   "versao": 1,
-   "desde": "2026-12-26",
-   "tamanho": 23913409
-  },
-  {
    "id": "compendio-dottrina-cristiana",
    "titulo": "Compendio della Dottrina Cristiana",
    "subtitulo": "",
@@ -484,21 +469,6 @@
    "versao": 1,
    "desde": "2026-12-25",
    "tamanho": 3770377
-  },
-  {
-   "id": "consolacao-da-filosofia",
-   "titulo": "A Consolação da Filosofia",
-   "subtitulo": "",
-   "autor": "São Severino Boécio",
-   "tradutor": "Fóvea Editorial",
-   "edicao": "Original latino (c. 524), traduzido do texto de E. K. Rand (Loeb Classical Library, 1918), conferido com as traduções inglesas de I. T. (1609) e de H. R. James (1897); tradução e notas da Fóvea Editorial, 2026",
-   "colecao": "Cristianismo",
-   "sinopse": "Escrita na prisão, à espera da morte, a conversa de Boécio com a Filosofia sobre a fortuna, a felicidade, o mal, a providência e a liberdade. Tradução completa do latim, com as prosas e os poemas dos cinco livros, em linguagem simples, com notas.",
-   "arquivo": "livros/consolacao-da-filosofia-v1.fovea",
-   "capa": "capas/consolacao-da-filosofia.jpg",
-   "versao": 1,
-   "desde": "2026-12-26",
-   "tamanho": 1659154
   },
   {
    "id": "contra-as-heresias",
@@ -698,21 +668,6 @@
    "versao": 1,
    "desde": "2026-12-24",
    "tamanho": 3793047
-  },
-  {
-   "id": "pensamentos",
-   "titulo": "Pensamentos",
-   "subtitulo": "",
-   "autor": "Blaise Pascal",
-   "tradutor": "Fóvea Editorial",
-   "edicao": "Original francês (1656-1662; primeira edição, 1670), traduzido da edição de Léon Brunschvicg (Hachette, 1919), conferida com a tradução inglesa de W. F. Trotter; tradução e notas da Fóvea Editorial, 2026",
-   "colecao": "Cristianismo",
-   "sinopse": "As anotações que Pascal deixou para uma grande defesa da fé cristã: 924 fragmentos sobre a grandeza e a miséria do homem, a distração, a aposta, o coração e a razão, Jesus Cristo, as profecias e os milagres. Tradução completa do francês, na ordem de Brunschvicg, em linguagem simples, com notas e posfácio.",
-   "arquivo": "livros/pensamentos-v1.fovea",
-   "capa": "capas/pensamentos.jpg",
-   "versao": 1,
-   "desde": "2026-12-26",
-   "tamanho": 3088425
   },
   {
    "id": "o-que-ha-de-errado",
@@ -1829,6 +1784,36 @@
    "tamanho": 2164416
   },
   {
+   "id": "a-cidade-de-deus",
+   "titulo": "A Cidade de Deus",
+   "subtitulo": "Contra os pagãos",
+   "autor": "Santo Agostinho",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original latino escrito entre 413 e 426; tradução do latim e notas da Fóvea Editorial, 2026",
+   "colecao": "Filosofia",
+   "sinopse": "Depois do saque de Roma em 410, os pagãos culparam os cristãos. Santo Agostinho responde em 22 livros: mostra que os deuses nunca protegeram Roma e conta a história de duas cidades misturadas desde o começo do mundo, a terrena e a de Deus, da criação dos anjos ao juízo final e à paz eterna dos santos. Tradução completa do latim, em linguagem simples, com notas.",
+   "arquivo": "livros/a-cidade-de-deus-v1.fovea",
+   "capa": "capas/a-cidade-de-deus.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 23913409
+  },
+  {
+   "id": "consolacao-da-filosofia",
+   "titulo": "A Consolação da Filosofia",
+   "subtitulo": "",
+   "autor": "São Severino Boécio",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original latino (c. 524), traduzido do texto de E. K. Rand (Loeb Classical Library, 1918), conferido com as traduções inglesas de I. T. (1609) e de H. R. James (1897); tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Filosofia",
+   "sinopse": "Escrita na prisão, à espera da morte, a conversa de Boécio com a Filosofia sobre a fortuna, a felicidade, o mal, a providência e a liberdade. Tradução completa do latim, com as prosas e os poemas dos cinco livros, em linguagem simples, com notas.",
+   "arquivo": "livros/consolacao-da-filosofia-v1.fovea",
+   "capa": "capas/consolacao-da-filosofia.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 1659154
+  },
+  {
    "id": "etica-a-nicomaco",
    "titulo": "Ética a Nicômaco",
    "subtitulo": "Tradução do grego",
@@ -1857,6 +1842,21 @@
    "versao": 5,
    "desde": "2026-12-30",
    "tamanho": 1834190
+  },
+  {
+   "id": "pensamentos",
+   "titulo": "Pensamentos",
+   "subtitulo": "",
+   "autor": "Blaise Pascal",
+   "tradutor": "Fóvea Editorial",
+   "edicao": "Original francês (1656-1662; primeira edição, 1670), traduzido da edição de Léon Brunschvicg (Hachette, 1919), conferida com a tradução inglesa de W. F. Trotter; tradução e notas da Fóvea Editorial, 2026",
+   "colecao": "Filosofia",
+   "sinopse": "As anotações que Pascal deixou para uma grande defesa da fé cristã: 924 fragmentos sobre a grandeza e a miséria do homem, a distração, a aposta, o coração e a razão, Jesus Cristo, as profecias e os milagres. Tradução completa do francês, na ordem de Brunschvicg, em linguagem simples, com notas e posfácio.",
+   "arquivo": "livros/pensamentos-v1.fovea",
+   "capa": "capas/pensamentos.jpg",
+   "versao": 1,
+   "desde": "2026-12-26",
+   "tamanho": 3088425
   },
   {
    "id": "a-republica",
