@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01",
+ "atualizado": "2027-01-02",
  "fonte": "downloads anônimos pelo jsDelivr (inclui downloads repetidos e atualizações)",
  "criterio": "downloads nos últimos 30 dias; empate pelo total",
  "livros": [
@@ -22,22 +22,13 @@
    "posicao": 2
   },
   {
-   "id": "evolucao-da-medicina-moderna",
-   "titulo": "A Evolução da Medicina Moderna",
-   "colecao": "Medicina",
-   "semana": 3,
-   "mes": 12,
-   "total": 12,
-   "posicao": 3
-  },
-  {
    "id": "vida-de-nosso-senhor-1",
    "titulo": "A Vida de Nosso Senhor Jesus Cristo, tomo 1",
    "colecao": "Cristianismo",
    "semana": 3,
    "mes": 9,
    "total": 9,
-   "posicao": 4
+   "posicao": 3
   },
   {
    "id": "medicina",
@@ -46,6 +37,15 @@
    "semana": 0,
    "mes": 8,
    "total": 8,
+   "posicao": 4
+  },
+  {
+   "id": "evolucao-da-medicina-moderna",
+   "titulo": "A Evolução da Medicina Moderna",
+   "colecao": "Medicina",
+   "semana": 0,
+   "mes": 7,
+   "total": 7,
    "posicao": 5
   },
   {
@@ -67,31 +67,22 @@
    "posicao": 7
   },
   {
+   "id": "confissoes-de-santo-agostinho",
+   "titulo": "Confissões",
+   "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 3,
+   "total": 3,
+   "posicao": 8
+  },
+  {
    "id": "o-homem-eterno",
    "titulo": "O Homem Eterno",
    "colecao": "Cristianismo",
    "semana": 3,
-   "mes": 6,
-   "total": 6,
-   "posicao": 8
-  },
-  {
-   "id": "compendio-dottrina-cristiana",
-   "titulo": "Compendio della Dottrina Cristiana",
-   "colecao": "Cristianismo",
-   "semana": 0,
-   "mes": 5,
-   "total": 5,
-   "posicao": 9
-  },
-  {
-   "id": "confissoes-de-santo-agostinho",
-   "titulo": "Confissões",
-   "colecao": "Cristianismo",
-   "semana": 3,
    "mes": 3,
    "total": 3,
-   "posicao": 10
+   "posicao": 9
   },
   {
    "id": "um-estudante-do-alabama",
@@ -100,12 +91,12 @@
    "semana": 3,
    "mes": 3,
    "total": 3,
-   "posicao": 11
+   "posicao": 10
   },
   {
    "id": "a-cidade-de-deus",
    "titulo": "A Cidade de Deus",
-   "colecao": "Cristianismo",
+   "colecao": "Filosofia",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -114,7 +105,7 @@
   {
    "id": "consolacao-da-filosofia",
    "titulo": "A Consolação da Filosofia",
-   "colecao": "Cristianismo",
+   "colecao": "Filosofia",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -132,6 +123,15 @@
   {
    "id": "europa-e-a-fe",
    "titulo": "A Europa e a Fé",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "a-guerra-das-galias",
+   "titulo": "A Guerra das Gálias",
    "colecao": "História",
    "semana": 0,
    "mes": 0,
@@ -157,6 +157,15 @@
    "posicao": null
   },
   {
+   "id": "a-morte-de-ivan-ilitch",
+   "titulo": "A Morte de Ivan Ilitch",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "a-mao-e-a-luva",
    "titulo": "A Mão e a Luva",
    "colecao": "Romance",
@@ -175,9 +184,27 @@
    "posicao": null
   },
   {
+   "id": "a-saude-no-rio-madeira",
+   "titulo": "A Saúde no Rio Madeira",
+   "colecao": "Medicina",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "virgindade-perpetua-de-maria",
    "titulo": "A Virgindade Perpétua de Maria",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "aforismos",
+   "titulo": "Aforismos",
+   "colecao": "Medicina",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -268,6 +295,15 @@
    "id": "com-que-autoridade",
    "titulo": "Com que Autoridade?",
    "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "compendio-dottrina-cristiana",
+   "titulo": "Compendio della Dottrina Cristiana",
+   "colecao": "Cristianismo",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -412,6 +448,15 @@
    "id": "esau-e-jaco",
    "titulo": "Esaú e Jacó",
    "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "exploracao-do-vale-do-amazonas",
+   "titulo": "Exploração do Vale do Amazonas",
+   "colecao": "História",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -574,6 +619,15 @@
    "id": "iliada",
    "titulo": "Ilíada",
    "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "introducao-ao-estudo-da-medicina-experimental",
+   "titulo": "Introdução ao estudo da medicina experimental",
+   "colecao": "Medicina",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -769,6 +823,60 @@
    "posicao": null
   },
   {
+   "id": "os-miseraveis-1",
+   "titulo": "Os Miseráveis I",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "os-miseraveis-2",
+   "titulo": "Os Miseráveis II",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "os-miseraveis-3",
+   "titulo": "Os Miseráveis III",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "os-noivos-1",
+   "titulo": "Os Noivos I",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "os-noivos-2",
+   "titulo": "Os Noivos II",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "os-noivos-3",
+   "titulo": "Os Noivos III",
+   "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
    "id": "os-papas-e-a-ciencia",
    "titulo": "Os Papas e a Ciência",
    "colecao": "Medicina",
@@ -780,6 +888,15 @@
   {
    "id": "os-sertoes",
    "titulo": "Os Sertões",
+   "colecao": "História",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "os-rios-amazonas-e-madeira",
+   "titulo": "Os rios Amazonas e Madeira",
    "colecao": "História",
    "semana": 0,
    "mes": 0,
@@ -807,7 +924,7 @@
   {
    "id": "pensamentos",
    "titulo": "Pensamentos",
-   "colecao": "Cristianismo",
+   "colecao": "Filosofia",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -907,6 +1024,15 @@
    "id": "sermoes",
    "titulo": "Sermões",
    "colecao": "Cristianismo",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "subindo-o-amazonas-e-o-madeira",
+   "titulo": "Subindo o Amazonas e o Madeira",
+   "colecao": "História",
    "semana": 0,
    "mes": 0,
    "total": 0,
@@ -1051,6 +1177,15 @@
    "id": "varias-historias",
    "titulo": "Várias Histórias",
    "colecao": "Romance",
+   "semana": 0,
+   "mes": 0,
+   "total": 0,
+   "posicao": null
+  },
+  {
+   "id": "a-margem-da-historia",
+   "titulo": "À Margem da História",
+   "colecao": "História",
    "semana": 0,
    "mes": 0,
    "total": 0,
