@@ -1032,6 +1032,21 @@
    "tamanho": 3962130
   },
   {
+   "id": "introducao-ao-estudo-da-medicina-experimental",
+   "titulo": "Introdução ao estudo da medicina experimental",
+   "subtitulo": "",
+   "autor": "Claude Bernard",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Introduction à l'étude de la médecine expérimentale (Paris, 1865), segundo o Projeto Gutenberg, n. 16234; tradução do francês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
+   "colecao": "Medicina",
+   "sinopse": "O livro em que Claude Bernard ensina a pensar como cientista: como nasce uma hipótese, como se põe à prova, por que duvidar das teorias e respeitar os fatos. Os exemplos vêm do seu laboratório: os coelhos do mercado, o curare, o monóxido de carbono, o açúcar fabricado pelo fígado. Tradução integral do francês, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/introducao-ao-estudo-da-medicina-experimental-v1.fovea",
+   "capa": "capas/introducao-ao-estudo-da-medicina-experimental.jpg",
+   "versao": 1,
+   "desde": "2027-01-02",
+   "tamanho": 912341
+  },
+  {
    "id": "medicina-magia-e-religiao",
    "titulo": "Medicina, Magia e Religião",
    "subtitulo": "As Conferências FitzPatrick de 1915 e 1916",
