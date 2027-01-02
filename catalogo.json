@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "editora": "Fóvea Editorial",
- "atualizado": "2027-01-01",
+ "atualizado": "2027-01-02",
  "regras": "Cada livro abre com 1 chave 🔑 do app, ou como prêmio ao concluir um livro da Fóvea (O Êxodo da Servidão ou qualquer livro desta biblioteca).",
  "livros": [
   {
@@ -310,11 +310,11 @@
    "edicao": "Edição original de Sampson Low, Marston, Searle & Rivington (Londres, 1879), no Projeto Gutenberg (eBook nº 74382); tradução do inglês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "História",
    "sinopse": "Em 1874, o engenheiro residente da Madeira-Mamoré deixa Santo Antônio, sobe de canoa as cachoeiras do Madeira e do Mamoré com remadores índios, atravessa o Beni, Cochabamba, Sucre e Potosí e cruza os Andes até o Pacífico. Tradução integral, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/subindo-o-amazonas-e-o-madeira-v1.fovea",
+   "arquivo": "livros/subindo-o-amazonas-e-o-madeira-v2.fovea",
    "capa": "capas/subindo-o-amazonas-e-o-madeira.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-01",
-   "tamanho": 1500818
+   "tamanho": 1504668
   },
   {
    "id": "through-the-brazilian-wilderness",
