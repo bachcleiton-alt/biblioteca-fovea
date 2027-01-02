@@ -91,6 +91,21 @@
    "tamanho": 1859494
   },
   {
+   "id": "exploracao-do-vale-do-amazonas",
+   "titulo": "Exploração do Vale do Amazonas",
+   "subtitulo": "Da Bolívia ao rio Madeira (1854)",
+   "autor": "Lardner Gibbon",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Tradução do original inglês, segunda parte do relatório da Marinha dos Estados Unidos, Washington, A. O. P. Nicholson, 1854, com apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
+   "colecao": "História",
+   "sinopse": "O relato do tenente Lardner Gibbon, da Marinha dos Estados Unidos, que em 1851 e 1852 atravessou os Andes do sul do Peru e a Bolívia, desceu o Mamoré, visitou o Forte Príncipe da Beira e passou as cachoeiras do Madeira até o Amazonas. Com as gravuras do original, as tabelas de observações, notas e posfácio.",
+   "arquivo": "livros/exploracao-do-vale-do-amazonas-v1.fovea",
+   "capa": "capas/exploracao-do-vale-do-amazonas.jpg",
+   "versao": 1,
+   "desde": "2027-01-02",
+   "tamanho": 2205194
+  },
+  {
    "id": "historia-da-guerra-do-peloponeso-1",
    "titulo": "História da Guerra do Peloponeso I",
    "subtitulo": "Livros I e II",
