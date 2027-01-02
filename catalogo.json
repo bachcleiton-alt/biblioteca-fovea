@@ -302,6 +302,21 @@
    "tamanho": 3453060
   },
   {
+   "id": "os-rios-amazonas-e-madeira",
+   "titulo": "Os rios Amazonas e Madeira",
+   "subtitulo": "Esboços e descrições do caderno de um explorador",
+   "autor": "Franz Keller",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "The Amazon and Madeira Rivers (Londres, Chapman and Hall, 1874), no Internet Archive; tradução do inglês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
+   "colecao": "História",
+   "sinopse": "Em 1867, os engenheiros Joseph e Franz Keller subiram o Madeira e o Mamoré em canoas, medindo rios e cachoeiras para o projeto da estrada de ferro que daria origem a Porto Velho. Franz conta a viagem: as quedas do Teotônio e do Girau, a vida nos acampamentos, a caça e a pesca, a floresta, a borracha, os caripunas e as antigas missões dos moxos. Tradução integral do inglês, com notas, quadros, ilustrações e posfácio.",
+   "arquivo": "livros/os-rios-amazonas-e-madeira-v1.fovea",
+   "capa": "capas/os-rios-amazonas-e-madeira.jpg",
+   "versao": 1,
+   "desde": "2027-01-02",
+   "tamanho": 1709928
+  },
+  {
    "id": "rondonia",
    "titulo": "Rondônia",
    "subtitulo": "Antropologia e etnografia",
