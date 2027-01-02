@@ -310,11 +310,11 @@
    "edicao": "The Amazon and Madeira Rivers (Londres, Chapman and Hall, 1874), no Internet Archive; tradução do inglês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "História",
    "sinopse": "Em 1867, os engenheiros Joseph e Franz Keller subiram o Madeira e o Mamoré em canoas, medindo rios e cachoeiras para o projeto da estrada de ferro que daria origem a Porto Velho. Franz conta a viagem: as quedas do Teotônio e do Girau, a vida nos acampamentos, a caça e a pesca, a floresta, a borracha, os caripunas e as antigas missões dos moxos. Tradução integral do inglês, com notas, quadros, ilustrações e posfácio.",
-   "arquivo": "livros/os-rios-amazonas-e-madeira-v1.fovea",
+   "arquivo": "livros/os-rios-amazonas-e-madeira-v2.fovea",
    "capa": "capas/os-rios-amazonas-e-madeira.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-02",
-   "tamanho": 1709928
+   "tamanho": 1712791
   },
   {
    "id": "rondonia",
@@ -933,11 +933,11 @@
    "edicao": "Aforismos, texto grego de Émile Littré (Œuvres complètes d'Hippocrate, vol. 4, Paris, 1844), segundo o Projeto Perseus; tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Medicina",
    "sinopse": "A vida é breve, a arte é longa. As sete seções da obra mais lida da medicina antiga: frases curtas em que os médicos da escola de Hipócrates guardaram o que aprenderam à cabeceira dos doentes. Tradução integral do grego, com notas que dizem o que a medicina sabe hoje, ilustrações e posfácio. É um documento da história da medicina: os tratamentos que descreve não devem ser seguidos.",
-   "arquivo": "livros/aforismos-v1.fovea",
+   "arquivo": "livros/aforismos-v2.fovea",
    "capa": "capas/aforismos.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-02",
-   "tamanho": 726654
+   "tamanho": 736421
   },
   {
    "id": "conselhos-e-ideais",
@@ -1055,11 +1055,11 @@
    "edicao": "Introduction à l'étude de la médecine expérimentale (Paris, 1865), segundo o Projeto Gutenberg, n. 16234; tradução do francês, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "Medicina",
    "sinopse": "O livro em que Claude Bernard ensina a pensar como cientista: como nasce uma hipótese, como se põe à prova, por que duvidar das teorias e respeitar os fatos. Os exemplos vêm do seu laboratório: os coelhos do mercado, o curare, o monóxido de carbono, o açúcar fabricado pelo fígado. Tradução integral do francês, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/introducao-ao-estudo-da-medicina-experimental-v1.fovea",
+   "arquivo": "livros/introducao-ao-estudo-da-medicina-experimental-v2.fovea",
    "capa": "capas/introducao-ao-estudo-da-medicina-experimental.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-02",
-   "tamanho": 912341
+   "tamanho": 921017
   },
   {
    "id": "medicina-magia-e-religiao",
