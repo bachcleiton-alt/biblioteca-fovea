@@ -106,6 +106,21 @@
    "tamanho": 3050975
   },
   {
+   "id": "a-guerra-das-galias",
+   "titulo": "A Guerra das Gálias",
+   "subtitulo": "Livros I a VIII",
+   "autor": "Caio Júlio César",
+   "tradutor": "Cleiton Cassio Bach",
+   "edicao": "Texto latino de T. Rice Holmes (Oxford, 1914), na Biblioteca Perseus, da Universidade Tufts; tradução do latim, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
+   "colecao": "História",
+   "sinopse": "César conta as campanhas que comandou na Gália: os helvécios em marcha, Ariovisto, os nérvios, a ponte sobre o Reno, as duas travessias até a Britânia, os druidas e, no fim, Vercingetórix em Alésia. Com o livro VIII, de Aulo Hírcio, que completa a narrativa até 50 antes de Cristo. Tradução integral do latim, com notas, ilustrações e posfácio.",
+   "arquivo": "livros/a-guerra-das-galias-v1.fovea",
+   "capa": "capas/a-guerra-das-galias.jpg",
+   "versao": 1,
+   "desde": "2027-01-02",
+   "tamanho": 872969
+  },
+  {
    "id": "historia-da-guerra-do-peloponeso-1",
    "titulo": "História da Guerra do Peloponeso I",
    "subtitulo": "Livros I e II",
