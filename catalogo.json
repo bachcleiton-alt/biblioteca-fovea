@@ -114,11 +114,11 @@
    "edicao": "Texto latino de T. Rice Holmes (Oxford, 1914), na Biblioteca Perseus, da Universidade Tufts; tradução do latim, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2027",
    "colecao": "História",
    "sinopse": "César conta as campanhas que comandou na Gália: os helvécios em marcha, Ariovisto, os nérvios, a ponte sobre o Reno, as duas travessias até a Britânia, os druidas e, no fim, Vercingetórix em Alésia. Com o livro VIII, de Aulo Hírcio, que completa a narrativa até 50 antes de Cristo. Tradução integral do latim, com notas, ilustrações e posfácio.",
-   "arquivo": "livros/a-guerra-das-galias-v1.fovea",
+   "arquivo": "livros/a-guerra-das-galias-v2.fovea",
    "capa": "capas/a-guerra-das-galias.jpg",
-   "versao": 1,
+   "versao": 2,
    "desde": "2027-01-02",
-   "tamanho": 872969
+   "tamanho": 878906
   },
   {
    "id": "historia-da-guerra-do-peloponeso-1",
@@ -432,11 +432,11 @@
    "edicao": "Texto grego de Bernadotte Perrin (Loeb, 1919); tradução do grego, apresentação e notas de Cleiton Cassio Bach, Fóvea Editorial, 2026",
    "colecao": "História",
    "sinopse": "Dois conquistadores e dois oradores, na glória e na queda. Último de três volumes: Alexandre e César, Demóstenes e Cícero, em português claro e atual, com subtítulos, notas, ilustrações e posfácio.",
-   "arquivo": "livros/vidas-paralelas-3-v2.fovea",
+   "arquivo": "livros/vidas-paralelas-3-v3.fovea",
    "capa": "capas/vidas-paralelas-3.jpg",
-   "versao": 2,
+   "versao": 3,
    "desde": "2026-12-31",
-   "tamanho": 1641685
+   "tamanho": 1641690
   },
   {
    "id": "apologia-pro-vita-sua",
